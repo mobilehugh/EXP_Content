@@ -6,19 +6,19 @@
 
 s|Layer
 s|Defence
-s|Destroyed
+s|Layer Fails
 
 |1
 |Shields (if present)
-|<10% function
+|10% function or less
 
 |2
 |Defence
-|<420
+|420 (armour disabled)
 
 |3
 |Hull
-|<10%
+|10% or less
 
 |4
 |Gravity Control
@@ -42,5 +42,5 @@ s|Destroyed
 
 s|Layer
 s|Defence
-s|Destroyed
+s|Layer Fails
 |===

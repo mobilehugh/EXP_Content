@@ -1,6 +1,6 @@
 .*Life Support Onion*
-. Shields <10% (if present)
-. Armour DEF < 420
-. Hull <10%
+. Shields disabled at 10% or less (if present)
+. Armour disabled at DEF 420
+. Hull disabled at 10% or less
 . Gravity <1%
 . Life Support Vulnerable

@@ -1,19 +1,11 @@
 = Spacecraft Combat
 
-[quote]
-____
-We shall fight them on the beaches. We shall fight them in the troposphere. We shall fight them in the cold, silent darkness of space. 
-____
-
-// attack rolls vs comp rolls vs pilot rolls
-// need a list of attacks and what can assist them and what can defend against them.
-// maybe a better attack defend counter cycle table
-// what the fuck are counters anyways
+include::combat:partial$spacecraft_intro_quote_web.adoc[]
 
 Combat in outer space is very deadly.
 The threat to organic life is total.
 The speeds are incredible.
-The weapons are formidable. 
+The weapons are formidable.
 Life enjoying personas avoid spacecraft combat.
 The spacecraft combat in EXP supports intimate skirmishes between solitary vessels.
 This section is not for battling armadas that can vaporize kilometer-long battle cruisers.
@@ -40,15 +32,15 @@ The spacecraft computers manage maneuvers, generate electronic countermeasures, 
 The organics onboard buckle down while the ship spins to put as much hull between its integral components and incoming attacks.
 
 == Nomenclature
-Exatmo is a contraction for exterior to atmosphere. 
+Exatmo is a contraction for exterior to atmosphere.
 Exatmo is deadly to all personas (anthros, aliens and robots) unless they are specifically protected.
-ECM is an acronym for electronic countermeasures. 
+ECM is an acronym for electronic countermeasures.
 
 A vehicle must have exatmo or special drives to be a spacecraft.
 An airship only has an inatmo drive.
 An airship could be a plane or a dirigible, but not a spacecraft.
 
-include::appendices:partial$space_vehicle_nomenclature.adoc[]
+include::appendices:partial$space_vehicle_nomenclature_web.adoc[]
 
 Spacecraft are created in the xref:hardware:spacecraft.adoc[Spacecraft] section.
 Players and referees should understand spacecraft before blowing them up.
@@ -67,7 +59,7 @@ In general spacecraft combat is agreed upon by both parties.
 
 == Points of Difference
 Exatmo vehicle combat happens at tremendous speed.
-Exatmo vehicle combat happens at tremendous distances. 
+Exatmo vehicle combat happens at tremendous distances.
 There are many ways to attack a spacecraft.
 ECM, ramming, mines, boarding and artillery.
 Most personas will prefer to board and take over a ship due to its value.
@@ -81,12 +73,12 @@ Most personas will prefer to board and take over a ship due to its value.
 === Parameters
 On an astronomical scale, the distances between spacecraft are minuscule.
 For players and their personas, these distances are enormous.
-Battling spacecraft could be tens of kilometres apart. 
-Only when ramming and boarding do spacecraft come close to each other. 
+Battling spacecraft could be tens of kilometres apart.
+Only when ramming and boarding do spacecraft come close to each other.
 
-The speeds are entirely unrealistic. 
-Spacecraft use their exatmo drives to maneuver during combat. 
-Exatmo drives move at up to 0.9 the speed of light. 
+The speeds are entirely unrealistic.
+Spacecraft use their exatmo drives to maneuver during combat.
+Exatmo drives move at up to 0.9 the speed of light.
 Spacecraft must be traveling at almost the same speed to engage.
 
 :art: tell_them_I_love_them.png
@@ -101,7 +93,7 @@ include::ROOT:partial$articulate.adoc[]
 === Computer Controlled
 No lifeforms can balance all that is needed to engage in combat.
 The combat happens at tremendous speeds.
-The combat happens at tremendous distances. 
+The combat happens at tremendous distances.
 The process requires many simultaneous calculations.
 The ship’s computer is not just a calculator.
 The computer integrates with every aspect of the ship.
@@ -117,13 +109,13 @@ Space combat turns are longer and more structured than the free-wheeling 2-secon
 A combat turn lasts 1 minute and involves a stepwise execution of attacks and defences.
 During a turn, the combatant vessels are wildly jockeying for position at half the speed of light.
 The ship computers are firing missiles, dumping mines, calculating ECM, and aiming artillery.
-Most often, the personas will be idle as the players make attack rolls and decisions. 
+Most often, the personas will be idle as the players make attack rolls and decisions.
 However, it is also possible for personas to use every unit of the turn doing other stuff.
 
-Players do not make a lot of decisions during spacecraft combat. 
-The cycle of attack, defend and counter-attack is built into the turn. 
+Players do not make a lot of decisions during spacecraft combat.
+The cycle of attack, defend and counter-attack is built into the turn.
 There are initiative rolls, attack rolls, defence rolls, and damage rolls to be made each turn.
-The process continues until a vessel escapes or achieves victory conditions. 
+The process continues until a vessel escapes or achieves victory conditions.
 
 === Victory Conditions
 The victory conditions of spacecraft combat are unique to the vessel itself.
@@ -144,14 +136,14 @@ A spacecraft battle can be lost by: running out of fuel, a severely damaged grav
 NOTE: *Victory conditions are more like defeated conditions. Glory to the English language.*
 
 The victory conditions indicate when the __space battle__ is over.
-A space battle rarely destroys a spacecraft. 
+A space battle rarely destroys a spacecraft.
 Likely the ship’s crew and cargo will be intact.
 
 ==== Loss of Fuel
 Running out of fuel may be the least glamorous way to lose a battle.
-Combat fuel burn is tremendous, and no fuel means no combat maneuvers. 
+Combat fuel burn is tremendous, and no fuel means no combat maneuvers.
 A ship out of fuel stops spinning and hurtles off in a predictable trajectory.
-The predictable trajectory makes the vessel vulnerable to boarding, ramming and focused attacks. 
+The predictable trajectory makes the vessel vulnerable to boarding, ramming and focused attacks.
 Inadequate fuel for combat does not threaten life support or onboard systems.
 A fuel-depleted spacecraft may not be controlled by the attackers yet, but the exatmo battle is undoubtedly over.
 
@@ -163,13 +155,13 @@ While this may sound like a convenience maintaining constant gravity in combat i
 
 The Sciency Fiction spacecraft combat system involves vessels flipping, twirling and banking using their exatmo drives.
 These maneuvers would obliterate all life without a gravity system, and the ship would tear itself apart.
-Doing a barrel roll at 500 million km/h is not compatible with physics, let alone life. 
+Doing a barrel roll at 500 million km/h is not compatible with physics, let alone life.
 
 Combat is over if the gravity system is functioning at less than 30%.
-The spacecraft cannot use exatmo drives if the gravity system functions at less than 10%.
+The spacecraft cannot use exatmo drives if the gravity system functions at 10% or less.
 
 A ship out of gravity safely stops spinning and hurtles off in a predictable trajectory.
-This predictable trajectory makes the vessel vulnerable to boarding, ramming and targeted attacks. 
+This predictable trajectory makes the vessel vulnerable to boarding, ramming and targeted attacks.
 Inadequate gravity for combat does not threaten life support or onboard systems.
 The crippled spacecraft may not be controlled by the opposition yet, but the exatmo battle is undoubtedly over.
 
@@ -186,9 +178,9 @@ There are several ways to lose control of the bridge: surrendering the bridge, l
 Space combat is aggressive.
 Every attack is happening as fast as possible.
 Each turn has a cycle of attack, defend and counter-attack.
-The first strike is the goal, and initiative is essential. 
+The first strike is the goal, and initiative is essential.
 
-The combat turn cycle goes from fastest to slowest attacks. 
+The combat turn cycle goes from fastest to slowest attacks.
 ECM will always act before naval artillery.
 Defences are automatically activated unless the player chooses not to defend.
 Counter attacks are attacks that double as defences.
@@ -198,7 +190,7 @@ Each spacecraft is randomly created and has a different weapon configuration.
 The attack order only applies to attacks that the spacecraft has.
 1 spacecraft may only have ECM, while another may have ECM and bombs.
 Naval artillery is very rare.
-All spacecraft can ram or board. 
+All spacecraft can ram or board.
 All of these attacks are possible in each combat turn.
 
 include::combat:partial$exatmo_vehicle_turn_order.adoc[]
@@ -219,7 +211,7 @@ An spacecraft battle ensues.
 
 .*Turn order and Initiative*
 . Ship 1 attacks with ECM.
-.. ECM (1) act first, no init. 
+.. ECM (1) act first, no init.
 .. Ship Two has no ECM (1) to counter.
 .. ECM (1) affects Ship Two.
 . Ship Two makes a ramming attempt.
@@ -265,17 +257,17 @@ Ship Two would win initiative on Artillery (3) and would get to make an attack r
 
 == Counter Attacks
 Counterattacks are opportunities offered to a defending ship.
-Counters are specific defences against specific attacks. 
-For example, a ship being rammed or boarded gets to counterattack with mines or artillery. 
+Counters are specific defences against specific attacks.
+For example, a ship being rammed or boarded gets to counterattack with mines or artillery.
 Counters are detailed on the the Attack Defend Counter Attack Table.
 
 
 == Roll Types
 There are 2 roll types in spacecraft combat.
-Attack Rolls and Success Rolls. 
+Attack Rolls and Success Rolls.
 
 === Attack Rolls
-The first kind of roll is an attack roll. 
+The first kind of roll is an attack roll.
 Attack rolls are the same as attack rolls in tactical combat.
 Exatmo combat attack rolls use a kilodie and the player must roll over a Defence.
 Attack Rolls are used with physical attacks like mini-missiles, mines, artillery etc.
@@ -285,7 +277,7 @@ Win an attack roll and damage the target.
 The second kind of roll a success roll.
 Success rolls are most similar to task rolls.
 The player must roll over a calculated number using 1d100.
-Success rolls are used with electronic attacks like ECM, and navigation attacks like ramming and boarding. 
+Success rolls are used with electronic attacks like ECM, and navigation attacks like ramming and boarding.
 Win a success roll and something happens to the target.
 
 A success roll may enjoy persona based bonuses on the fly.
@@ -306,8 +298,8 @@ A mechanic with artillery skill 2 is assisting a level 3 computer.
 This vocation/computer team makes artillery attacks like a level 5 computer.
 
 If the spacecraft is flush with crew members, the computer can work with a research team to pile up bonuses.
-Before a mechanic, a mercenary and a spie must form a research team before assisting the computer. 
-Research teams are located xref:uncombat:task_rolls.adoc#_research_team_composition[somewhere in this book,window=_blank, rel="noopener noreferrer"]. 
+Before a mechanic, a mercenary and a spie must form a research team before assisting the computer.
+Research teams are located xref:uncombat:task_rolls.adoc#_research_team_composition[somewhere in this book,window=_blank, rel="noopener noreferrer"].
 
 === Ship Repairs
 There is enough time during combat turns to accomplish ship repairs.
@@ -317,7 +309,7 @@ The personas can form research teams depending on which system they are repairin
 
 NOTE: *Personas cannot repair destroyed systems during combat.*
 
-These are not maintenance repairs. 
+These are not maintenance repairs.
 These are bubble gum and duct tape repairs to get through combat.
 Most of these repairs will fall apart once combat ends.
 
@@ -335,7 +327,7 @@ The drive is still damage and once it is used to escape or ram it will likely fa
 The mechanic could also repair an airlock that is only opening 40%.
 The expedition needs it to open 60% to get the bomb off the spacecraft.
 This would be a non-drive patch, normal (42 + 20) difficulty task.
-The repair allows the expedition to jettison the ticking bomb. 
+The repair allows the expedition to jettison the ticking bomb.
 
 == Table Co-Location
 For your surfing convenience.
@@ -346,5 +338,5 @@ include::combat:partial$exatmo_vehicle_damage_amount.adoc[]
 
 include::combat:partial$exatmo_system_dysfunction.adoc[]
 
-== Attack and Defend 
+== Attack and Defend
 Jump to the next section xref:combat:combat_and_spacecraft_weapons.adoc[Spacecraft Weapons]

@@ -94,7 +94,7 @@ Suiting up for battle is can be time-consuming.
 The more restrictive the armour type, the longer it takes to put on the armour.
 Without help and under no pressure, mundane armour takes 1.5 minutes per point of Binding to put on.
 Biomech uses its own xref:hardware:biomech.adoc#_suiting_up[Suiting Up] rules.
-A suit of chain mail would take about 8 minutes to put on.
+A suit of chain mail would take about 6 minutes to put on.
 
 === Maintenance
 Well-maintained armour should never wear out.

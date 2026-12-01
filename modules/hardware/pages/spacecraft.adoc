@@ -44,7 +44,7 @@ Special drives defy existing physics to transport the expedition across the vast
 * inatmo - interior to atmosphere
 * special - an engine that outside of space and time
 
-include::appendices:partial$space_vehicle_nomenclature.adoc[]
+include::appendices:partial$space_vehicle_nomenclature_web.adoc[]
 
 == The Build 
 Spacecraft are neither accurate in detail nor aerospace specifications.

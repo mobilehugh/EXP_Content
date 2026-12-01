@@ -9,10 +9,10 @@ s|Function Descriptor
 |100
 |Fully Operational
 
-|91-99
+|90-99
 |Minor Damage
 
-|31-90
+|31-89
 |Major Damage
 
 |11-30
@@ -26,5 +26,5 @@ s|Function Descriptor
 
 s|Percent Function
 s|Function Descriptor
-2+<|Hull DEF is destroyed when DEF < 420.
+2+<|Hull armour is disabled at Hull DEF 420.
 |===

@@ -1,0 +1,36 @@
+.*Nomenclature of Spacecraft*
+[width="100%",cols="<1,<2",frame="all",stripes="even"]
+|===
+2+<|Nomenclature denotes function.
+
+s|Name
+s|Drives
+
+|Starship
+|Exatmo, Inatmo, Special
+
+|Starcruiser
+|Exatmo, Special
+
+|Starjumper
+|Special
+
+|Spaceship
+|Exatmo, Inatmo
+
+|Spacecruiser
+|Exatmo
+
+|Airship
+|Inatmo
+
+|===
+
+Exatmo drive::
+Works exterior to an atmosphere, like outer space.
+
+Inatmo drive::
+Works inside an atmosphere, like in air.
+
+Special drive::
+Works outside of reality, like for plot purposes.

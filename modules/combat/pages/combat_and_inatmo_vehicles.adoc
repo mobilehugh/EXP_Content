@@ -191,16 +191,16 @@ A vehicle system can become disabled over several attacks.
 A system taking 2 major damage (40% performance drop) is now functioning at 36%.
 For example, a vehicle’s speed would be reduced from 100 kmh to 36 kmh.
 
-A system is disabled when it is reduced to less than 10% function.
+A system is disabled when its remaining function is 10% or less.
 
-Instantaneous destruction occurs when an attack destroys a system in a single blow.
-The attack must drop the system from 100% to <1% function in a single attack.
+A system is destroyed when damage reduces its remaining function below 1%.
+This may result from accumulated damage or a single attack against an already damaged system.
 
 === Damage Descriptors
 Each time a system is damaged, its performance decreases.
 The damage descriptors offer another way to describe net damage.
 A system with minor damage is functioning at 90% capacity.
-A system with less than 10% of capacity if disable.
+A system with 10% or less of its capacity is disabled.
 
 include::combat:partial$exatmo_system_dysfunction.adoc[]
 

@@ -77,20 +77,23 @@ An artifact can become disabled over several attacks.
 An artifact suffering 2 major damage incidents (40% performance drop) is now functioning at 36%.
 For example, a rifle’s range would be reduced from 100 hexes. to 36 hexes.
 
-A system is disabled when it is reduced to less than 10% function.
+An artifact is disabled when its remaining function is 10% or less.
 
-=== Instantaneous Destruction
-Instantaneous destruction occurs when an attack destroys a system in a single blow.
-The attack must drop the system from 100% to <1% function in a single attack.
-Destroying an artifact in 1 blow may lead to additional consequences.
-Often players will expect a destroyed bomb or grenade to activate accidentally.
-Accidental activation is usually determined by a xref:uncombat:sphincter_rolls.adoc[Sphincter Roll,window=_blank, rel="noopener noreferrer"]
+[[_instantaneous_destruction]]
+=== Destruction
+A system is destroyed when damage reduces its remaining function below 1%.
+This may result from accumulated damage or a single attack against an already damaged system.
+
+Destroying an artifact may lead to additional consequences.
+A destroyed bomb or grenade may activate accidentally.
+Destruction does not automatically cause accidental activation.
+Accidental activation is usually determined by a xref:uncombat:sphincter_rolls.adoc[Sphincter Roll,window=_blank, rel="noopener noreferrer"].
 
 === Damage Descriptors
 Each time an artifact is damaged, its performance decreases. 
 The damage descriptors offer another way to describe net damage.
 An artifact with minor damage is functioning at 90% capacity.
-An artifact with less than 10% of capacity is disabled. 
+An artifact with 10% or less of its capacity is disabled.
 
 include::combat:partial$exatmo_system_dysfunction.adoc[]
 

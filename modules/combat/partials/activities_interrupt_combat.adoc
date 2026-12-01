@@ -19,7 +19,7 @@ s|Duration
 |1-4 (d4)
 
 |Armour, apply
-|90 per Binding (mundane armour; biomech uses its suiting rules)
+|45 per Binding (mundane armour)
 
 |Armour, remove
 |3-30 (3d10)

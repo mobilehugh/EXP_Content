@@ -15,7 +15,7 @@ s|Defence
 |Weak
 |-50
 
-|2-4
+|3-4
 |Normal
 |0
 

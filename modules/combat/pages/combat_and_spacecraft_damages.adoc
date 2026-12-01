@@ -87,23 +87,25 @@ In combat this can mean the difference between being boarded or not.
 Consider another hit to the exatmo drives dealing a Critical blow (70% performance drop)
 They are now functioning at 11% and the exatmo drive level is reduced to 1
 
-A system is disabled when it is reduced to less than 10% function.
+A system is disabled when its remaining function is 10% or less.
+Below 1% function, it is destroyed.
 
 === Damage Descriptors
 Each time a system is damaged, its performance decreases.
 The damage descriptors offer another way to describe net damage.
 A system with minor damage is functioning at 90% capacity.
-A system with less than 10% of capacity if disable.
+A system with 10% or less of its capacity is disabled.
 
 include::combat:partial$exatmo_system_dysfunction.adoc[]
 
-== Instantaneous Destruction
-Instantaneous destruction occurs when an attack destroys a system in a single blow.
-Naval artillery, mine or missile may have hit the location.
-The attack must drop the system from 100% to <1% function in a single attack.
+[[_instantaneous_destruction]]
+== Destruction
+A system is destroyed when damage reduces its remaining function below 1%.
+This may result from accumulated damage or a single attack against an already damaged system.
 
-The effects of instantaneous destruction are cataclysmic.
-A destroyed hull would explosively decompress, a destroyed drive will melt down, fuel could explode, etc.
+Destruction may cause additional consequences depending on the system and circumstances.
+The referee determines whether the damage also causes explosive decompression, a drive meltdown or a fuel explosion.
+Destruction alone does not automatically cause an explosion or explosive decompression.
 There is no chance for repair, and a replacement system will be required.
 
 == Hull Damage
@@ -121,26 +123,27 @@ The hull’s Defence decreases as it takes damage.
 If a mini-mine explodes against the hull and delivers 75 HPS of damage, the hull Defence decreases by 75.
 The hull Defence can absorb massive amounts of damage, protecting the systems below.
 
-Reducing Defence to 420 disables the hull’s Defence.
+Reducing Defence to 420 (or less) disables the hull’s Defence.
 Disabling Defence allows damage to pass directly to the hull or the contents below it.
-The Hull DEF cannot drop below 420.
+Record Hull DEF as 420; it cannot fall further, but the hull is now vulnerable to damage.
 
 include::combat:partial$life_support_onion.adoc[]
 
 === Hull Compromise
 Hull only becomes a damage location once the Hull Defence is exhausted.
 The hull begins to fail like any other system on the spacecraft.
-The hull is disabled once the level of function drops below 10%.
+The hull is disabled once its remaining function is 10% or less.
 The hull is destroyed once the level of function drops below 1%.
 
 When the hull has been disabled or destroyed, further hull damage applies to another ship system.
 If a player rolls a disabled hull as her damage location, she must roll again to determine which system is affected.
 For example, she could hit the exatmo drives through the compromised hull.
 
-A disabled hull (<10%) represents a manageable escape of its inatmo contents.
+A disabled hull (1% to 10% function) represents a manageable escape of its inatmo contents.
 A destroyed hull (<1%) represents an unmanageable escape of its inatmo contents.
 Both of these hull compromises allow for usual evacuation procedures for the area.
-Instantaneous destruction (<1% in 1 attack) represents explosive decompression.
+Explosive decompression is a separate consequence of a sudden hull breach.
+Reducing hull function below 1% does not automatically cause explosive decompression.
 Explosive decompression is lethal to personas and equipment in the damaged location.
 
 The ship can partition off a damaged location using its automated bulkheads.
@@ -159,13 +162,13 @@ Drive damage is cumulative.
 
 === Inatmo Drive Damage
 Reduce the drive level of the in atmosphere drive by the percentage indicated.
-This system is disabled when its level of function is less than 10%.
+This system is disabled when its remaining function is 10% or less.
 A ship with a disabled inatmo drive cannot maneuver in the atmosphere of a planet.
 The pilot may beach the ship planetside or remain in orbit until repaired.
 
 === Exatmo Drive Damage
 A damaged exatmo drive will have its drive level reduced by the percentage indicated.
-Exatmo drives are disabled when their function is <10%.
+Exatmo drives are disabled when their remaining function is 10% or less.
 The exatmo drives are the ship’s combat drives.
 Without exatmo drives, it cannot maintain combat spin.
 When disabled, the ship drops out of combat and starts floating towards the nearest star.
@@ -342,7 +345,7 @@ Shields are the technomagical standard that indicates the health of a spacecraft
 The shields’ effectiveness drops by the percentage indicated on the extent of damage roll.
 Shields are immune to damage bonuses on the Extent of Damage Table.
 If a shield could absorb 400 HPS damage and has sustained major damage (40% lost, 60% remaining), it would only be able to absorb 240 HPS per attack until repaired.
-The shield is disabled at <10% of capacity, and attacks on the shield move to the Hull DEF.
+The shield is disabled at 10% or less of its capacity, and attacks on the shield move to the Hull DEF.
 
 === Guns
 Gun damage represents damage to the airlock defence guns.
@@ -390,7 +393,7 @@ The artillery’s area of effect decreases from 20 to 12 hexes.
 Every damage roll would be multiplied by 0.6.
 Disabled artillery stops working.
 
-Instantaneously destroyed (reduced to <1% in 1 attack), artillery may explode inside the spacecraft.
+Destroyed artillery may explode inside the spacecraft.
 Whether the artillery battery explodes in the ship or not should be decided by plot and a sphincter roll.
 An artillery explosion inside the ship delivers 1 location damage roll to the ship.
 
@@ -415,7 +418,7 @@ The damage impairs the guidance systems and connectivity to the ship’s compute
 The extent of damage decreases the number of mini-missiles and mini-mines deployable per turn.
 For example, a grenade system reduced to 60% could only drop six mini-mines instead of 10.
 
-Instantaneously destroyed (reduced to <1% in 1 attack), grenades may explode inside the spacecraft.
+Destroyed grenades may explode inside the spacecraft.
 Whether the grenade system explodes in the ship or not should be decided by plot and a sphincter roll.
 A grenade detonation inside the ship delivers 1 location damage roll to the ship.
 
@@ -427,7 +430,7 @@ The damage impairs the guidance systems and connectivity to the ship’s compute
 The extent of damage decreases the number of missiles and mines deployable per turn.
 For example, a bomb system reduced to 60% could only drop 6 mines instead of 10.
 
-Instantaneously destroyed (reduced to <1% in 1 attack), bomb systems may explode inside the spacecraft.
+Destroyed bomb systems may explode inside the spacecraft.
 Whether the bomb system explodes in the ship or not should be decided by plot and a sphincter roll.
 A bomb detonation inside the ship delivers 2 location damage rolls to the vessel.
 
@@ -442,7 +445,7 @@ The artillery’s area of effect decreases from 200 to 120 hexes.
 Every damage roll would be multiplied by 0.6.
 Disabled artillery stops working.
 
-Instantaneously destroyed naval artillery may explode inside the spacecraft.
+Destroyed naval artillery may explode inside the spacecraft.
 Accidental detonation depends on the plot and Sphincter Roll.
 Detonated naval artillery will inflict 3 damage rolls on itself.
 

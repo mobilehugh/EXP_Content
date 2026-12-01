@@ -445,7 +445,7 @@ ECM Control Attacks are an irritation manipulating the gravity to confound, not 
 
 .*Damage to Gravity System*
 . Gravity at <30% No combat
-. Gravity at <10% No exatmo or inatmo movement 
+. Gravity at 10% or less No exatmo or inatmo movement
 . Gravity at <1% No gravity
 . Life Support vulnerable
 
@@ -453,7 +453,7 @@ At less than 30% function, gravity control cannot maintain safety during combat 
 Without the protection of gravity control, the vessel must drop out of combat.
 Loss of gravity control is a victory condition.
 
-At less than 10% function, gravity control cannot maintain safety during standard exatmo drive maneuvers.
+At 10% function or less, gravity control cannot maintain safety during standard exatmo drive maneuvers.
 Without the protection of gravity control, the vessel must crawl through space with limited acceleration.
 
 == Hull
@@ -470,7 +470,7 @@ The hull supplies the spacecraft’s Defence used in combat.
 The hull and Defence have an intimate relationship.
 In combat, the hull absorbs damage decreasing Defence.
 
-NOTE: *The Hull Defence (DEF) protects the Hull. Once the Hull DEF is is less than 420, the Hull takes direct damage rolls.*
+NOTE: *The Hull Defence (DEF) protects the Hull. Once Hull DEF reaches 420, its armour is disabled and the hull becomes vulnerable to damage.*
 
 Defensive ECM can increase the spacecraft’s DEF against attack rolls.
 The increase in DEF is a transient electronic deception and does not alter the Hull DEF.
