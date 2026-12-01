@@ -347,4 +347,4 @@ include::combat:partial$exatmo_vehicle_damage_amount.adoc[]
 include::combat:partial$exatmo_system_dysfunction.adoc[]
 
 == Attack and Defend 
-Jump to the next section xref:combat:combat_and_exatmo_vehicle_weapons.adoc[Spacecraft Weapons]
+Jump to the next section xref:combat:combat_and_spacecraft_weapons.adoc[Spacecraft Weapons]

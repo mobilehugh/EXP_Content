@@ -682,7 +682,7 @@ Gravity control must fail before life support can be damaged.
 include::hardware:partial$spacecraft_onion_of_life.adoc[]
 
 To learn how defensive systems work in combat jump to 
-xref:combat:combat_and_exatmo_vehicle_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
+xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 
 === Life Support
@@ -806,7 +806,7 @@ There is no official EXP military spacecraft.
 A vessel that has naval artillery, mines, or missiles becomes a military spacecraft.
 
 To learn how offensive systems work in combat jump to 
-xref:combat:combat_and_exatmo_vehicle_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
+xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 The player rolls decidice (1d100) for every attack on the list.
 The referee goes down the list rolling once for each attack type.

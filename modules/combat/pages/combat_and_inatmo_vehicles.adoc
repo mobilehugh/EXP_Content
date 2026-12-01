@@ -11,7 +11,7 @@ Jump to xref:hardware:vehicles.adoc[Inatmo Vehicle,window=_blank, rel="noopener 
 Inatmo vehicle combat works best for land-based combat.
 These rules can accommodate air, water and submariner combat.
 This section does not apply to combat taking place exterior to the atmosphere.
-For spacecraft combat, jump  to xref:combat:combat_and_exatmo_vehicle_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
+For spacecraft combat, jump  to xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 This section is *not* for expeditions driving from one place to another.
 This section is *not* for expeditions racing cars for fun.

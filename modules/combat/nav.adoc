@@ -18,9 +18,9 @@
 * xref:combat:combat_and_robots.adoc[Robot Combat]
 ** xref:combat:damage_and_demolition.adoc[Robot Damage]
 * xref:combat:zone_combat.adoc[Zone Combat]
-* xref:combat:combat_and_exatmo_vehicle_intro.adoc[Spacecraft Combat]
-** xref:combat:combat_and_exatmo_vehicle_weapons.adoc[Spacecraft Weapons]
-** xref:combat:combat_and_exatmo_vehicle_damages.adoc[Spacecraft Damage]
+* xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat]
+** xref:combat:combat_and_spacecraft_weapons.adoc[Spacecraft Weapons]
+** xref:combat:combat_and_spacecraft_damages.adoc[Spacecraft Damage]
 * xref:combat:combat_and_inatmo_vehicles.adoc[Vehicle Combat]
 * xref:combat:non_lethal_combat.adoc[Non Lethal Combat]
 

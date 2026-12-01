@@ -788,7 +788,7 @@ The levitation movement rate is determined by either her MND or DEX score.
 Levitation can be used to counter the effect of gravity changes.
 When levitation is active, the mutant has no penalties for any gravity between 0 and 8 G.
 She can absorb an additional gravity per 2 levels.
-Levitation cannot overcome a failed gravity system in xref:combat:combat_and_exatmo_vehicle_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
+Levitation cannot overcome a failed gravity system in xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 Levitation can be used to assist in lifting heavy objects.
 The mutant can counter her own wate and add it to a dead lift.
