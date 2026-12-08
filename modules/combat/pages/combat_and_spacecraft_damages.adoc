@@ -1,4 +1,4 @@
-= Spacecraft Combat Damage
+= Spacecraft Damage
 
 Here are the details for how space vessels break down in combat.
 Damage Report!
@@ -29,7 +29,7 @@ include::combat:partial$life_support_onion.adoc[]
 Damage location indicates which of the spacecraft’s systems is targeted by an attack.
 Damage location in spacecraft combat is entirely random.
 The damage location is random because of spacecraft diversity, the chaos of combat maneuvers, and mystery juice.
-Space vehicle damage is similar to damage location for robots and vehicles.
+Spacecraft damage is similar to damage location for robots and vehicles.
 Every successful attack generates a random damage location.
 
 The damage location is not the same as a hit location.
@@ -37,7 +37,7 @@ Power surges, electric disruptions, shields, and ship structure send damage anyw
 Even a spacecraft that is immobilized cannot have damage locations chosen.
 Automatic hitting does not affect damage location.
 
-include::combat:partial$exatmo_vehicle_damage_location.adoc[]
+include::combat:partial$spacecraft_damage_location.adoc[]
 
 === Location Not Found
 A spacecraft may not have the damage location rolled.
@@ -54,14 +54,14 @@ A system is destroyed when its function is <1%.
 
 == Damage Extent
 The Extent of Damage Table determines how badly the system is damaged.
-Space vehicle weapons inflict damage in HPS, but spacecraft do not have hit points.
+Spacecraft weapons inflict damage in HPS, but spacecraft do not have hit points.
 Damage inflicts a decrease in function to the location.
 The extent of damage roll reduces the performance of onboard equipment.
 If an exatmo drive is reduced by 50% functionality, the spacecraft loses half its speed and range.
 If the exatmo drive is damaged by 50% again, the new functionality would be 25% fully operational.
 For example, an exatmo drive level of 8 would be reduced to 4 by 50% damage and then to 2 by another 50% damage.
 
-include::combat:partial$exatmo_vehicle_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount.adoc[]
 
 === Force Bonus
 Force Bonus is an optional rule that increases the severity of damage by hit points of damage.
@@ -505,8 +505,8 @@ include::ROOT:partial$articulate.adoc[]
 == Table Co-Location
 For your surfing convenience.
 
-include::combat:partial$exatmo_vehicle_damage_location.adoc[]
+include::combat:partial$spacecraft_damage_location.adoc[]
 
-include::combat:partial$exatmo_vehicle_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount.adoc[]
 
 include::combat:partial$exatmo_system_dysfunction.adoc[]

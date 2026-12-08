@@ -445,7 +445,7 @@ Neither the Theatrical Combat System nor the tactical combat rules use hit locat
 Hit locations are a descriptive element in both systems. 
 
 === Vehicle Combat
-There are neither exatmo nor inatmo vehicle combat systems in the Theatrical Combat System.
+The Theatrical Combat System has no spacecraft or vehicle combat systems.
 Space ships and terrestrial vehicles should work as needed for the expedition.
 Both are tools to propel the story.
 If transportation shenanigans become part of the story, the players may use the 4D2 Mechanic to determine the outcome.

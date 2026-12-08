@@ -186,7 +186,7 @@ Movement Rate is the designated amount that a persona can move during a combat u
 There are some movement choices that the player can make that affect attack rolls.
 In persona versus persona combat natural movement rates do not affect attack rolls.
 For personas naturally moving greater than 15 h/u the referee, and table, may wish to treat them like a vehicle.
-Vehicle speed differentials found in xref:combat:combat_and_inatmo_vehicles.adoc[Vehicle Combat,window=_blank, rel="noopener noreferrer"].
+Vehicle speed differentials found in xref:combat:combat_and_vehicles.adoc[Vehicle Combat,window=_blank, rel="noopener noreferrer"].
 
 
 == Flanking

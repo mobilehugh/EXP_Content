@@ -8,14 +8,15 @@ ____
 Non-lethal combat is cinema-style punch pulling, shin-kicking, chair swinging, all-out brawling.
 The goal of non-lethal combat is not to kill the opponent but to subdue the opponent.
 Subdual occurs when a persona fails a Damage System Shock Roll and is unable to continue.
-Non-lethal does not mean benign. 
+Non-lethal does not mean benign.
 Each attack still does some damage, and accidental death can occur.
 The players can use non-lethal and lethal personal combat simultaneously.
 
 .*Pugilistic Parameters*
-. Strike attacks only (fists, clubs, feet, sticks)
-. Anthros and advanced aliens only.
-. Subduer must be of comparable size.
+* Strike attacks: fists, clubs, feet, sticks, not swords
+* Fling attacks: rocks, plates, cheese wheels, not bows or axes
+* Anthros and advanced aliens only.
+* Subduer must be of comparable size.
 
 The attacker can use only certain attacks in non-lethal combat.
 Strike attacks like Fists, feet, hooves and flippers are allowed.
@@ -47,7 +48,7 @@ Combatants in non-lethal combat are not eye-gouging, throat punching, or intenti
 They attack non-lethal but sensitive body locations.
 The attacker is not trying to kill the target, and she will be pulling her punch at the last millisecond.
 
-Strike weapons can be used in non-lethal combat. 
+Strike weapons can be used in non-lethal combat.
 When using a Strike weapon (club, hammer, etc) the player must add the Force Bonus to the damage rolled.
 Only personas with hand-to-hand combat skill can hold back the Force Bonus when using a normally lethal weapon.
 
@@ -60,15 +61,15 @@ She is attacking a Level 2 Nothing with a CON of 8 and HPS of 40.
 This unlucky nothing’s name is Socmob.
 Let’s follow that damage bolus through the next 3 steps.
 
-== Stun Check 
+== Stun Check
 A damage system shock check determines if the persona is stunned by the non-lethal blow.
-The target must win a damage system shock roll (DSS) against the non-lethal damage value or be stunned. 
+The target must win a damage system shock roll (DSS) against the non-lethal damage value or be stunned.
 The stun could either be a knock-out blow or a collapse from compounded hammering.
 Either way failing the DSS Check is a losing condition.
 
 When the target is hit she must win a DSS Roll __as if__ her HPS were reduced by the Non-Lethal Damage.
 A target with 44 HPS being delivered 22 HPS of Non-Lethal Damage would use the DSS check with 22 HPS remaining.
-Her HPS total does not change at this point. 
+Her HPS total does not change at this point.
 
 [discrete]
 === Damage System Shock Roll (DSS)
@@ -79,7 +80,7 @@ If Socmob DSS Check = 8 (1d20) + 20 (HPS - Non-Lethal Damage) + 8 (CON) + 2 (Lev
 ****
 
 == Actual Damage
-Every non-lethal damage roll inflicts a smaller amount of actual damage. 
+Every non-lethal damage roll inflicts a smaller amount of actual damage.
 10 percent of the non-lethal damage causes actual damage to the target.
 The target’s hit point total (HPS) loses that amount for every successful attack roll.
 Eventually, non-lethal combat will drop the target.
@@ -96,26 +97,26 @@ Her next DSS Check is with 38 HPS, so she is softened a bit.
 Non-lethal attacks are not as easy as they appear in the movies.
 Personas may accidentally deliver a lethal blow instead of a non-lethal attack.
 Unskilled at non-lethal combat, a persona may accidentally deliver a lethal blow.
-Personas with hand-to-hand combat skill can avoid oops damage. 
+Personas with hand-to-hand combat skill can avoid oops damage.
 
 There is a 1% chance per HPS of damage that the non-lethal attack will convert to an accidental lethal attack.
 For example, 15 HPS of non-lethal damage has a 15% chance of becoming 15 HPS of oops lethal damage.
 
 [discrete]
-=== Oops Damage 
+=== Oops Damage
 .Chance Lethal = 1% per point of Non-Lethal Damage
 ****
 Angry pugilist’s 20 HPS of Non-Lethal Damage has a 20% of converting to 20 HPS full damage.
 ****
 
 If the player running the angry pugilist rolls 20 or less on deci-die Socmob would take 20 HPS of damage.
-This would drop her HPS to 20. 
+This would drop her HPS to 20.
 Socmob would be very softened by this blow.
 Later in the brawl such a blow could be lethal.
 
 == Victory Conditions
 A persona may have had enough and calls it quits.
-A persona may be stunned by a failed DSS Roll. 
+A persona may be stunned by a failed DSS Roll.
 A persona may be knocked unconscious by an accidental damage bolus.
 A persona may die from accidental damage.
 
@@ -126,33 +127,47 @@ Like any attack, a grapple requires an attack roll against the target’s Defenc
 The attacking player can add whatever adjustments are appropriate to her attack roll.
 Only personas with hand-to-hand skills can use their Skilled Bonus when grappling.
 
-If the attack roll is successful, the grapple is successful.
-A grappled target can try to break free, attack, or reverse the grapple.
-Personas can use only close-range weapons like daggers and pistols in grapple combat.
+Size matters and a persona that is more than 2 size categories smaller than its target cannot grapple.
+For example, a Tiny persona cannot grapple a Gigantic persona.
 
-Defence values apply as combatants are in combat and doin’ the jiggly wiggly combat dance.
+If the attack roll is successful, the grapple is not immediately successful.
+The attacker must overpower the target.
+A grappled target can try to break free in the next unit.
+
 
 .*Grasping the Grapple*
 . Attack roll
-. Overpower 
+. Overpower
 . Break Check
 
 === Attack Roll
 The player makes a usual attack roll made against the target’s Defence.
+Defence values apply as combatants are in combat and doin’ the jiggly wiggly combat dance.
 Grappling is a Strike attack.
 The player must use her Raw Bonus unless she has hand-to-hand combat skill.
 
 === Overpower
 The player must overpower the target to have the grapple stick.
 Overpowering is determined by a Strength Challenge between the personas.
-If the player wins the Strength Challenge the target is incapacitated by the grapple.
-The target cannot accomplish anything other than psionic attacks and yelling while grappled.
-The successful grappler has slightly more freedom and may undertake the simplest of tasks.
+If the player wins the Strength Challenge the target is successfully grappled.
+While grappled the victim can yell or use psionics.
+Otherwise they are immobilized until they break free.
+The successful grappler is also immobilized, but has the option to cleanly break free if they want.
 
 === Break Checks
 The target can make a break check every unit.
 Per unit break checks may seem too frequent, but the assumption is that the grappling parties are writhing back and forth, rolling around, etc.
-If the target wins the Strength Challenge, they can break free, move and attack.
+If the target wins the Strength Challenge they can break free.
+
+A successful break check frees the persona from the grapple.
+The two personas are considered to be tangled, but the target is no longer immobilized.
+The target may attack with a close range weapon, try to grapple back, yell or use psionics.
+The target may not move until the next unit, provided they do not get grappled again.
+To re-establish the grapple the attacker must win an attack roll, and overpower the target again in the next unit.
+
+If the grappled persona does not succeed to break free they remain grappled.
+The grappler does not need to make another attack roll.
+The grappled persona can try to break free again next unit.
 
 == Weapon Snatching
 Weapons snatching is a classic cinema trick to turn the tables on dastardly pikers!
@@ -160,7 +175,7 @@ Weapon snatching is part of non-lethal personal combat.
 Often players want to snatch an opponent’s weapon.
 Grappling someone’s weapon is impossible in most situations and extremely difficult in those situations where it is possible.
 Weapon snatching is part of our cinematic culture, and if the referee is going to allow it, the tactical system has an approach.
-The player must win an attack roll, a Dexterity competition and a Strength competition to wrestle a weapon from the target. 
+The player must win an attack roll, a Dexterity competition and a Strength competition to wrestle a weapon from the target.
 
 .*Grappling a Weapon*
 . Attack roll
@@ -173,22 +188,21 @@ Weapon grappling is a Strike attack.
 The player must use her Raw Bonus unless she has hand-to-hand combat skill.
 
 === Dexterity Challenge
-The gun grabber must win a Dexterity competition to get ahold of the weapon. 
+The gun grabber must win a Dexterity competition to get ahold of the weapon.
 If the grabber fails this Dexterity competition, they have placed themselves in grave danger.
 If the target persona has an attack remaining, they get a +242 attack roll bonus on their attacker.
 
 === Strength Challenge
-The attacking persona must now overpower the persona holding the weapon. 
+The attacking persona must now overpower the persona holding the weapon.
 If this attribute challenge fails the persona is open to an attack with the weapon regardless of the combat unit cycle.
 
 == Tripping
 Tripping a target before they get to the giant red activation switch is more common than one would expect.
 Tripping is another non-lethal attack.
-The player must win an attack roll and a Strength competition to get a chance to trip.
-The target then has a chance to dodge the trip by winning a normal Dexterity roll. 
-Too bad the target is not an European soccer player.
+The target then has a chance to dodge the trip by winning a Dexterity Challenge.
+If the target is a soccer player they will automatically go to ground.
 
-For trips to work, the target and the attacker should be about the same size. 
+For trips to work, the target and the attacker should be about the same size.
 The target must also be tippable.
 The attacker cannot trip a robot with treads.
 
@@ -198,24 +212,19 @@ The player misses the attack roll the target does not even notice the attempted 
 
 === Dodge the Trip
 The attacker must win a Dexterity Challenge, or the target dodges the trip attempt.
-If the target dodges they are not impeded by the trip attempt at all. 
-
-=== Overpower
-The player must overpower the target to trip them.
-The attacker must win a Strength Challenge to down the target.
-If the attacker loses this challenge the target is stopped, but not tripped.
+If the target dodges they are not impeded by the trip attempt at all.
 
 == Table Convenience
-Strength and Dexterity challenge rolls are listed here 
+Strength and Dexterity challenge rolls are listed here
 
 === Strength Challenge
 .attacker 1d20 + STR + Level vs target 1d20 + STR + Level
 ****
-Whichever total is higher wins. 
+Whichever total is higher wins.
 ****
 
 === Dexterity Challenge
 .attacker 1d20 + DEX + Level vs target 1d20 + DEX + Level
 ****
-Whichever total is higher wins. 
+Whichever total is higher wins.
 ****

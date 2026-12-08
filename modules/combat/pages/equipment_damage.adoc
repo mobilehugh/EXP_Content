@@ -69,7 +69,7 @@ The extent of damage can vary from trivial (cosmetic only) to the destruction of
 === Extent
 The extent of damage is determined randomly and modified by the hit points of the damage delivered.
 
-include::combat:partial$exatmo_vehicle_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount.adoc[]
 
 === Cumulative Damage
 The damaging effects of artifact injuries are cumulative.

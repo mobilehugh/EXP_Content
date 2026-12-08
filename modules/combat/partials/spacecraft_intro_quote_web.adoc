@@ -1,4 +1,6 @@
 [quote]
 ____
-We shall fight them on the beaches. We shall fight them in the troposphere. We shall fight them in the cold, silent darkness of space.
+We shall fight them on the beaches. +
+We shall fight them in the troposphere. +
+We shall fight them in the cold, silent darkness of space.
 ____

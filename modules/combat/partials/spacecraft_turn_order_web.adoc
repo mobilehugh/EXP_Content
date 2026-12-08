@@ -1,14 +1,14 @@
 .*Attack Defend Counter Attack Table*
 [width="75%",cols="^1,<2,<1,<1",frame="all", stripes="even"]
 |===
-4+<|If both actions have the same order use initiative. 
+4+<|If both actions have the same order use initiative.
 
 s|Turn Order
 s|Attacks
 s|Defences
 s|Counters
 
-|1 
+|1
 |ECM
 |ECM
 |ECM
@@ -68,7 +68,8 @@ Shields
 
 |7
 |Naval Artillery
-|ECM
+|ECM +
+Shields
 |Naval Artillery +
 Naval missiles
 

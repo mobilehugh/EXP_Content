@@ -1,14 +1,14 @@
-= Inatmo Vehicle Combat
+= Vehicle Combat
 
 Vehicles are the atypical vehicles that one finds planetside.
 This section covers using vehicles in the tactical combat rules.
-Inatmo vehicle combat covers how to shoot from, shoot at, and destroy vehicles in battle.
-Inatmo vehicle combat is cinematic vehicle combat and is persona centered.
+Vehicle combat covers how to shoot from, shoot at, and destroy vehicles in battle.
+Vehicle combat is cinematic vehicle combat and is persona centered.
 This section is for when lethal personal combat combines with driving.
 Before destroying vehicles, you should learn how to create them first.
-Jump to xref:hardware:vehicles.adoc[Inatmo Vehicle,window=_blank, rel="noopener noreferrer"].
+Jump to xref:hardware:vehicles.adoc[Vehicles,window=_blank, rel="noopener noreferrer"].
 
-Inatmo vehicle combat works best for land-based combat.
+Vehicle combat works best for land-based combat.
 These rules can accommodate air, water and submariner combat.
 This section does not apply to combat taking place exterior to the atmosphere.
 For spacecraft combat, jump  to xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
@@ -44,7 +44,7 @@ Players with flying vehicles must keep track of their elevation.
 EXP is not responsible for misuse of the https://en.wikipedia.org/wiki/Pythagorean_theorem[Pythagorean theorem,window=_blank, rel="noopener noreferrer"].
 
 == Typical Use Cases
-Inatmo vehicle combat is an extension of the tactical combat rules.
+Vehicle combat is an extension of the tactical combat rules.
 Attack rolls, movement, and damage parallel the tactical system.
 The ruleset here is for tactical combat, including moving vehicles.
 The main challenge for vehicle combat is accommodating relative movement rates.
@@ -163,7 +163,7 @@ The premise of the random location is the same for all inorganic damage location
 The system damaged may be some distance from the damage point.
 Ricochets, power surges and force distribution essentially make the damage location random.
 
-include::combat:partial$damage_location_inatmo_vehicle.adoc[]
+include::combat:partial$damage_location_vehicle.adoc[]
 
 If the vehicle does not have the location generated the player can roll again, or move to nearest damageable hit location.
 
@@ -171,7 +171,7 @@ If the vehicle does not have the location generated the player can roll again, o
 The extent of damage is determined randomly and modified by the hit points of the damage delivered.
 Since vehicles and vehicle components don’t have HPS, they suffer reduced efficiency when damaged.
 
-include::combat:partial$exatmo_vehicle_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount.adoc[]
 
 === Force Bonus
 The extent of damage is modified upwards by the HPS of damage inflicted on the system.
@@ -283,7 +283,7 @@ Some military vehicles may offer specific protections to Zone Effect attacks for
 
 
 === Vehicle Weapons
-These are bespoke combat accessories baked into the inatmo vehicle.
+These are bespoke combat accessories baked into the vehicle.
 Vehicle weapons are generated during vehicle fabrication.
 Built-in vehicular weapons may have gimbals, servos, and software to compensate for high-speed combat.
 These components significantly reduce the penalties suffered due to drag and speed differential.

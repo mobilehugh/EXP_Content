@@ -95,10 +95,10 @@ include::ROOT:partial$articulate.adoc[]
 EXP has its own language for differentiating vehicle types.
 The primary separation is planetary versus extraplanetary.
 Planetary vehicles are mundane terra ones like cars, trucks and planes.
-Inatmo vehicle is another term for a planetary vehicle because they are constrained to being “in the atmosphere.”
+Planetary vehicles operate within an atmosphere.
 Extraplanetary vehicles are the staple of Sciency Fiction and are capable of traversing the stars.
-Exatmo vehicle is another term for an extraplanetary vehicle are because they can function “exterior to the atmosphere.”
-Exatmo vehicles have a host of different identifiers based on what they can do in outer space.
+Spacecraft are extraplanetary vehicles that can function exterior to an atmosphere.
+Spacecraft have a host of different identifiers based on what they can do in outer space.
 
 :art: planets_swirling.png
 :width: 350px

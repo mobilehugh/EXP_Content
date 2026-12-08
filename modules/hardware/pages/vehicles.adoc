@@ -395,7 +395,7 @@ For example, a set of jet engines may move around a vehicle with wheels.
 
 include::hardware:partial$vehicle_locomotion_complementary.adoc[]
 
-:art: Inatmo_vehicle_industrial.png
+:art: Vehicle_industrial.png
 :width: 450px
 :snark: Antigrav does not mean sleek.
 :artist: JEShields
@@ -559,7 +559,7 @@ The table will have to dive into that one themselves.
 
 === Exatmo
 Out of atmosphere vehicles are called spacecraft, and have their own section.
-For more info about exatmo vehicles jump to xref:hardware:spacecraft.adoc[Spacecraft,window=_blank, rel="noopener noreferrer"]
+For more info about spacecraft, jump to xref:hardware:spacecraft.adoc[Spacecraft,window=_blank, rel="noopener noreferrer"].
 
 == Fuel
 The fuel type determines the engine type as well
