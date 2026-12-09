@@ -1,6 +1,12 @@
 .*Life Support Onion*
-. Shields disabled at 10% or less (if present)
-. Armour disabled at DEF 420
-. Hull disabled at 10% or less
-. Gravity <1%
-. Life Support Vulnerable
+. Shields (if present)
+** disabled at 10% or less
+. Armour
+** disabled at DEF 420
+. Hull
+** disabled at 10% or less
+. Gravity
+** disable at <1% or less
+. Life Support
+** Vulnerable after 1-4 destroyed
+** Any further damage destroys it

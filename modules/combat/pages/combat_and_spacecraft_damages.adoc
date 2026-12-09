@@ -174,7 +174,7 @@ Without exatmo drives, it cannot maintain combat spin.
 When disabled, the ship drops out of combat and starts floating towards the nearest star.
 Disabling the exatmo drives is a victory condition.
 
-Exatmo drives power defence shields, active defences, and boarding evasion.
+Exatmo drives power defence shields, Actives, and boarding evasion.
 Damage to the exatmo drives also impairs these ancillary functions.
 Exatmo drives are not affected by exposure exatmo.
 However, personas running the drives can be.
@@ -356,11 +356,11 @@ Every damage roll would be multiplied by 0.6.
 A disabled gun stops working.
 
 === Actives
-Active defences can look after themselves.
-The active defence will get 1 chance to stop an attack from damaging the active defence system.
-This active self-defence is an automatic counterattack regardless of recent activity.
-Depleted active defences cannot defend themselves.
-The active defence has its effectiveness reduced by the percentage indicated by the extent of damage.
+Actives can look after themselves.
+The Actives system gets 1 chance to stop an attack from damaging it.
+This self-defence is an automatic Defend regardless of recent activity.
+Depleted Actives cannot defend themselves.
+The Actives system has its effectiveness reduced by the percentage indicated by the extent of damage.
 
 == Attack Damage
 This indicates some part of the vessel’s attack system has received damage
@@ -399,7 +399,7 @@ An artillery explosion inside the ship delivers 1 location damage roll to the sh
 
 === Boarding System
 Boarding success drops by the percentage indicated by the extent of damage.
-The physical plant, sensors, and machinery of ramming become damaged.
+The physical plant, sensors, and machinery of boarding become damaged.
 
 Calculating the reduction in boarding effectiveness is a pain in the butt.
 The player must make a successful pilot roll for a successful boarding attack.
@@ -424,7 +424,7 @@ A grenade detonation inside the ship delivers 1 location damage roll to the ship
 
 === Bombs
 The number of bomb attacks drops by the amount indicated by the extent of damage.
-This reduction in function impacts both naval missiles and naval mines.
+This reduction in function impacts both missiles and mines.
 The damage impairs the guidance systems and connectivity to the ship’s computer.
 
 The extent of damage decreases the number of missiles and mines deployable per turn.

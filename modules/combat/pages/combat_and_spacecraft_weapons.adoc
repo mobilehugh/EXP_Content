@@ -5,12 +5,12 @@ The actual devices are brought into being when the spacecraft is generated.
 Spacecraft are created in the xref:hardware:spacecraft.adoc[Spacecraft] section.
 Players and referees should understand spacecraft before blowing them up.
 
-== Attacks
+== Offensive Systems
 Attacks are a collection of electronic, kinetic, and energy weapons that 1 ship uses to control or damage another ship.
 Some attacks work as defences as well.
 
 .*List of Attacks*
-. xref:combat:combat_and_spacecraft_weapons.adoc#_attack_ecm[ECM,window=_blank]
+. xref:combat:combat_and_spacecraft_weapons.adoc#_ecm_offensive["ECM, Offensive",window=_blank, rel="noopener noreferrer"]
 . <<_ramming,Ramming>>
 . <<_artillery,Artillery>>
 . <<_boarding,Boarding>>
@@ -18,66 +18,71 @@ Some attacks work as defences as well.
 . <<_bombs,Bombs>>
 . <<_naval_artillery,Naval Artillery>>
 
-== Attack ECM
-*Electronic Counter Measures is Turn Order 1*
+== ECM, Offensive
+*ECM is Turn Order 1*
 
 ECM is an abbreviation for electronic countermeasures, and it is pronounced “easy em.”
 ECM is the battle for control over the electromagnetic spectrum.
 In spacecraft combat, ECM is the battle for control over the electronics of the target ship.
-Attack ECM can confuse the target ship’s defences with false data and manipulate the target ship’s essential components.
+Offensive ECM can confuse the target ship’s defences with false data and manipulate the target ship’s essential components.
 ECM can be used defensively instead.
-An ECM is only capable of doing one of each per turn.
-The pilot must choose between Attack Assist, Attack Control or Defense each turn.
+An ECM unit can operate in only 1 mode per turn.
+The pilot must choose offensive ECM using Attack Assist or Attack Control, or defensive ECM each turn.
 
 ECM only applies to the turn it is utilized for.
 
+Keep in mind that ECM goes both ways.
+ECM can be used offensively or defensively.
+The particulars are divided between the Attacks and Defences sections for organizational reasons.
+For details of defensive ECM, jump to xref:combat:combat_and_spacecraft_weapons.adoc#_ecm_defensive["ECM, Defensive",window=_blank, rel="noopener noreferrer"].
+
 .*ECM Choices*
-. Attack Assist
-. Attack Control
-. Defence
+. Attack Assist (offensive ECM)
+. Attack Control (offensive ECM)
+. Defense (defensive ECM)
 
 === Attack Assist
-When ECM is being used to assist its own ship’s attacks, it will attempt to deceive the target by creating inaccurate or false data for the target ship.
+When offensive ECM assists its own ship’s attacks, it attempts to deceive the target by creating inaccurate or false data for the target ship.
 ECM does this by making single attacks appear as multiple attacks, altering the apparent course of incoming attacks, or confusing the estimated arrival time of an attack.
 All such falsified data will increase the chance of success of a ship’s attack.
 
 .*Attack Assist*
-* Attack Rolls (physical) +150 per Computer Level
-* Success Rolls (electronic) *3% per Computer Level
+* Attack Rolls +150 per Computer Level
+** usually physical attacks like missiles or mines
+** Comp Level 3 would get a +450 on an attack roll
+* Success Rolls +3% per Computer Level
+** usually electronic like offensive ECM
+** Comp Level 3 would get +9 on Ramming or Boarding
 
-Consider a spacecraft with a level 2 computer employing ECM Attack Assist.
+Consider a spacecraft with a level 2 computer employing offensive ECM for Attack Assist.
 The player would get +300 on Attack Rolls when attacking with physical elements like missiles, mines and artillery.
 When making Success Rolls for electronic or navigational elements like Attack Control or Ramming Attempts the player would a bonus of +6.
 
 === Attack Control
-ECM control manipulates a target ship’s onboard systems.
+Offensive ECM using Attack Control manipulates a target ship’s onboard systems.
 The chance of successfully controlling another ship’s systems is 8% per level of the attacking spacecraft’s computer.
-If an ECM Control Attack should fail, that particular control attack cannot be re-attempted during the combat session.
-However, a different ECM Control Attacks are still possible.
-If an attempt to reduce drive effectiveness fails, the ECM Control Attack can attack the ship’s gravity in the next turn.
+If an ECM Attack Control attempt fails, that particular control attack cannot be re-attempted during the combat session.
+However, different ECM Attack Control attempts are still possible.
+If an attempt to reduce drive effectiveness fails, offensive ECM can target the ship’s gravity in the next turn.
 The pilot can choose to use control attacks until something clicks.
 
-If control ECM is successful, the targeted component’s capacity decreases.
+.*Offensive ECM Target*
+* *100 - (8% per Comp Level)*
+** target = 100 - 24 (comp level 3) = 76.
+** Player must meet, or beat, 76.
+
+If ECM Attack Control succeeds, the targeted component’s capacity decreases.
 An ECM unit cannot do anything else while controlling the target ship’s components.
 This effect will last until the target ship breaks the ECM, the target ship uses its special drives, or the attacking ship ceases the attack.
 
-The referee will often need to improvise the effect of an ECM control attack.
-When improvising, the ref should remember that a successful ECM attack will not destroy a ship.
-An ECM control attack reduces a particular ship component’s effectiveness and increases the ship’s vulnerability to other attacks.
+The referee will often need to improvise the effect of offensive ECM using Attack Control.
+When improvising, the ref should remember that a successful offensive ECM attack will not destroy a ship.
+An ECM Attack Control attempt reduces a particular ship component’s effectiveness and increases the ship’s vulnerability to other attacks.
+
+Offensive electronic countermeasures can have the following effects on a target.
+This list is not exhaustive.
 
 include::combat:partial$spacecraft_ecm_control_web.adoc[]
-
-=== Defence
-ECM goes both ways.
-ECM can be used for both attack and defence.
-The particulars are divided between the Attacks and Defences sections for organizational reasons.
-To go over all the details of ECM defence jump to <<_defensive_ecm, Defensive ECM>>
-
-
-.*ECM Success Target*
-* *100 - (8% per ECM Computer Level)*
-** target = 100 - 24 (comp level 3) = 76. Player must beat 76.
-
 
 == Ramming
 *Ramming is Turn Level 2*
@@ -91,7 +96,7 @@ Once attached, the invading party may breach the hull to gain entry into the shi
 
 ECM can assist ramming.
 Using ECM as an attack assist for ramming gives a +3 bonus per computer level on the Ramming Pilot Roll.
-ECM cannot assist ramming while carrying out other ECM attacks or defences.
+The same ECM unit cannot assist ramming while carrying out another offensive or defensive ECM action.
 
 === Smash or Lash
 The players must decide whether they are smashing and running or lashing onto the rammed vessel.
@@ -105,63 +110,80 @@ The Damage Location Roll also indicates where the attacking ship will breach the
 For example, if the damage location is the target ship’s drives, the boarding party will enter the vessel at the drives.
 
 .*Ramming Checklist*
-. Determine the number of ram attempts
-. Determine Ramming Pilot Roll
-. Assess Damage Location on target.
-. Extent of Damage to target vessel (max Major)
-. Damage (1 level less) to ramming vessel
-.. Lash and board 0-3 (1d4 - 1) turns
-.. Smash and run
+. Ramming Attempts
+. Pilot Roll
+** Failure
+** Success
 
-=== Attempts
+=== Ramming Attempts
 An attacking vessel only has so many opportunities to ram a target.
 The target ship’s pilot and computer make avoidance maneuvers using the exatmo drives.
 Eventually, the target vessel will become immune to the ramming attacks.
-
-Maximum number of attempts is
+An attacking spacecraft may re-attempt ramming if the target's exatmo drives are damaged.
 
 [[_calculate_attempt_number]]
-.*Calculate Attempt Number*
-* *Attempts = (attacker drive + computer + pilot levels) - (defender drive + pilot levels)*
-** attempts = 5 (drive 5) + 3 (computer 3) + 1 (pilot 1) - 4 (drive 4) - 2 (pilot 2) = 3
+.*Ramming Attempts*
+* This value can be less than 1
+* Attacker = Exatmo Drive + Comp Level + Pilot Level
+* Defender = Exatmo Drive + ECM Level + Pilot Level
+* *Attempts = Attacker - Defender*
+** Attacker = drive 5 + comp 3 + pilot 1 = 9
+** Defender = drive 4 + ecm 0 + pilot 2 = 6
+** Attempts = Attacker 9 - Defender 6 = 3
 
-==== Positive Ramming Attempts
+==== Positive Attempts
 If the number of ramming attempts is positive, the attacker gets that many ram attempts.
 An attacking vessel cannot have more than 4 ramming attacks per turn.
 If the number of ram attempts is 2, the attacker can make 2 ram attempts during the turn.
 If the number of ram attempts is 6, the attack can make 4 ram attempts during the turn.
 
 [[_zero_ramming_attempts]]
-==== 0 Ramming Attempts
-The ships are at equipoise and the ramming ship gets 1 ramming attempt that turn.
-
-==== Negative Ramming Attempts
-The ramming vessel is inferior to the target vessel and is only allowed 1 single ramming attempt for the entire battle.
+==== Less Than One Attempt
+Zero ramming attempts means that the two ships are at a ramming __equipoise__.
+The attacking spacecraft may make 1 single ramming attempt for the entire battle.
+There are no special penalties for making a single ramming attempt if the Ramming Attempt number is 0.
 In some cultures this is called a Hale Mary.
-The ramming vessel suffers a penalty equal to the ramming attempts number.
-The penalty is not built into the Ramming Success Roll, and cause the ramming vessel to lose pilot and computer levels.
 
-If the ramming attempt number is -3, the attacker must remove 3 levels from her pilot level.
-This can often lead to a success roll >100.
-In this instance the player must roll 100 to successfully ram.
+If the Ramming Attempts number is less than 0 the ramming ship cannot ram or board the target vessel.
+If target vessel were to have its exatmo drives damaged the attacking spacecraft may attempt to ram again.
+
+
+=== Pilot Roll
+Ram attempts allow the attacking vessel a chance to ram the target vessel.
+This can lead to damage, boarding opportunities or mutual assured destruction.
 
 [[_ramming_success_target]]
-.*Ramming Success Target*
+.*Ramming Pilot Roll*
 * *100 - (12% + pilot level) x computer level*
-** success = (12 + 3 (pilot 3)) times 6 (comp 6) = 15 * 6 = 90
+** success = (12 + pilot 3) x comp 6 = 15 * 6 = 90
 ** target = 100 - success = 10.
 ** Player must roll 10 or higher to ram.
 
-=== Ram Begets Ram
+If the target ship is using ECM defensively they add their ECM bonus to the target.
+So if the target ship had an ECM defensive bonus of +12 target would be 112, not 100.
+So the above rammer would have to meet, or beat, 22 to successfully ram.
+
+An attacker can add their offensive ECM using attack assist as a counter to the defensive ECM.
+
+==== Failure
+Ramming begets ramming.
 Each time an attacker has a failed ram, the target gets a chance to ram in return.
 The target spacecraft gets 1 ram attempt per failure.
 If an attacker fails 3 ramming attempts, the target ship gets 3 ram attempts.
+The target ship can also just __ignore__ the attacker and prepare for boarding or something else.
 
-=== Ram Location
+=== Success
+A successful pilot roll indicates that the attacker has successfully smashed into the other spacecraft.
+The attacker rolls the hit location on the target spacecraft.
+This will determine what gets damaged by the ram.
+
 Ram location is randomly determined as both ships are writhing at nearly light speed.
 The ram location determines where the ram connects.
 This location determines vessel damage or boarding location.
 How to determine the location of a successful ram jump to xref:combat:combat_and_spacecraft_damages.adoc#_damage_location[Damage Location,window=_blank].
+
+A successful ram precludes further ramming in that combat turn.
+While the attacker may get many attempts to ram they can only enjoy one success.
 
 == Artillery
 The purpose of ship artillery is to damage the target ship so that it ceases to function.
@@ -207,10 +229,7 @@ The attacker can only use boarding to force airlocks together while exatmo (exte
 Once connected, the attacking crew will breach the airlock of the target ship and then board.
 Boarding is a preferred attack because it preserves the target spacecraft, hostages, cargo and is a lot more fun.
 
-.*Boarding Checklist*
-. Determine the number of board attempts
-. Make Boarding Pilot Roll.
-. Prepare to board
+Boarding is very similar to ramming, but just a lot harder to do.
 
 === Mutual Boarding
 If 2 ships are trying to board each other, they will be automatically successful.
@@ -218,25 +237,35 @@ Since the goal of both ships is to connect airlocks.
 ECM will recognize that both ships want to connect, and it will happen automatically.
 If either the attacker or target vessel wants to direct the mutual boarding to a specific airlock, they must win a boarding roll.
 
-=== Attempts
-The number of boarding attempts equals the number of ramming attempts, and the same calculations apply.
-Table is included here for convenience.
-There is a maximum of 1 attempt at boarding per turn.
+.*Boarding Checklist*
+. Boarding Attempts
+. Pilot Roll
+** Failure
+** Success
+
+=== Boarding Attempts
+The number of Boarding Attempts is calculated exactly the same as the number of Ramming Attempts
+However, there is a maximum of 1 attempt at boarding per turn.
+If there are 4 Boarding Attempts calculated the attacker may only make 1 boarding attempt that turn.
 If the number of boarding attempts is less than 1 the vessel *CANNOT* board.
 
-[[_calculate_attempt_number_2]]
-.*Calculate Attempt Number*
-* *Attempts = (attacker drive + computer + pilot levels) - (defender drive + pilot levels)*
-** attempts = 5 (drive 5) + 3 (computer 3) + 1 (pilot 1) - 4 (drive 4) - 2 (pilot 2) = 3
+=== Pilot Roll
+Boarding is slightly more difficult than Ramming.
+Therefore the chance of success is lower.
 
-[[_boarding_success_target]]
-.*Boarding Success Target*
-* *100 - (4% + pilot level) * computer level*
-** success = (4 + 3 (pilot 3)) times 6 (comp 6) = 7 * 6 = 42
-** target = 100 - success = 58.
-** Player must roll 58 or higher to board.
+.*Boarding Pilot Roll*
+* *100 - (8% + pilot level) x computer level*
+** success = (8 + pilot 3) x comp 6 = 11 * 6 = 66
+** target = 100 - success = 34.
+** Player must roll 34 or higher to board.
 
-=== Once Connected
+If the target ship is using ECM defensively they add their ECM bonus to the target.
+So if the target ship had an ECM defensive bonus of +12 target would be 112, not 100.
+So the above boarder would have to meet, or beat, 46 to successfully board.
+
+An attacker can add their offensive ECM using attack assist as a counter to the defensive ECM.
+
+=== Success
 If the player wins the boarding roll, the two vessels attach via airlocks.
 Once connected to the target ship, there are a few options.
 The attacking vessel can stay docked, and the boarding party can work on opening the airlock.
@@ -268,7 +297,7 @@ Proper missiles and mines deliver bombs.
 === Mini-Missiles
 Mini-missiles are rocket-propelled space grenades.
 Each mini-missile must win an attack roll to damage their target.
-Attack Assist ECM can be used to help the Attack Roll.
+Offensive ECM using Attack Assist can be used to help the Attack Roll.
 The mini-missile attack lands in same turn as launched.
 It is acceptable to have mini-missiles land in the following turn.
 
@@ -283,7 +312,7 @@ The targeted vessel must have a exatmo drive that is 2 levels higher than the at
 When outrunning mini-missiles the targeted vessel cannot make any physical attacks, boarding or ramming.
 
 Targeted vessels can use ECM to impair mini-missiles.
-Defensive ECM, or Attack Control ECM can mess up mini-missile targeting and drive power.
+Defensive ECM or offensive ECM using Attack Control can mess up mini-missile targeting and drive power.
 
 === Mini-Mines
 Mini-mines are thruster powered space grenades.
@@ -303,18 +332,19 @@ The ability to detect the tiny camouflaged mini-mines in space requires a bizarr
 == Bombs
 *Bombs are Turn Order 6*
 
-Spacecraft bombs function the same as their inatmo counterparts, but the delivery is a mine or missile.
-The prefix naval is used to reflect the military nature of these weapons and their vessel destroying purpose.
+Spacecraft bombs function the same as their inatmo counterparts, but the delivery is by mine or missile.
+Any spacecraft with bombs on board would be considered a military vessel.
+The optional prefix naval does not change the function of the mine or missile, but adds colour and drama.
 
 Bombs need only explode near the ship’s hull to inflict damage to the contents within.
 A bomb is guaranteed to damage a target with a successful attack roll.
 Every bomb gets a second chance to damage a vessel just by getting close enough.
-If the raw roll of a missile or mine is better than 442, the target is still damaged.
+If the raw roll of a missile or mine meets or beats 442, the target is still damaged.
 Dangerous, destructive weapons.
 
 === Missile
 A missile delivering a bomb is a bespoke weapon for destroying target vessels.
-The term naval missile, bomb missile and missile are interchangeable.
+The terms naval missile, bomb missile and missile are interchangeable.
 Using a missile is about destroying a target vessel.
 
 *A vessel can control 1 missile per 3 computer levels.*
@@ -326,26 +356,26 @@ ECM can impair a missile’s ability to function.
 
 [[_time_to_impact]]
 .*Time to Impact*
-* *Target’s Exatmo Drive Level - Attacker’s Exatmo Drive Level*
-** impact time = 5 (target drive 5) - 2 (attackers’ drive 2) = 3 turns of tension
+* *Target Drive Level - Attacker Drive Level*
+** impact time = target drive 5 - attacker drive 2 = 3 turns of tension
 
 The time to impact is the minimum time to impact.
 The attacking vessel can hold off impact longer than the time to impact if so desired.
 This could be done for negotiation, dramatic, or some other dirty reason.
 If the attacker’s drive exceeds the target’s drive the time to impact can be in the same turn as launch.
 
-NOTE:*time to impact is a wonderful Sciency Fiction plot device*
+NOTE: Time to impact is a plot device
 
 An attack roll is still required to damage the target.
 However even a miss can still damage the target.
-If the raw roll of the kilodie is higher than 442 the bomb still damages the target.
+If the raw roll of the kilodie meets or beats 442, the bomb still damages the target.
 
 Missiles cannot function inatmo.
-A target vessel may escape a missile by hiding inatmo or by jumping with the special drives.
+A target vessel may escape a missile by diving inatmo or by jumping with the special drives.
 
 === Mine
 A mine delivering a bomb is a bespoke weapon for destroying target vessels.
-The term naval mine, bomb mine and mine are interchangeable.
+The terms naval mine, bomb mine and mine are interchangeable.
 Using a mine is about destroying a target vessel.
 
 Mines have minimal drive capabilities and are meant be dumped into the path of a pursuing vessel, or dropped from space onto planetside targets.
@@ -381,7 +411,7 @@ Shields can only absorb damage from 1 damage roll in the case of a direct hit.
 Naval artillery only works exatmo and cannot cross or be used in the atmosphere.
 Keeping in mind that a vessel cannot escape into the atmosphere in time to avoid this attack.
 
-== Defences
+== Defensive Systems
 A spacecraft’s defences both defend against attacks and the hostile environment of outer space.
 Defences are a mix of combat defences and essential exatmo life support protections.
 
@@ -403,8 +433,8 @@ Life support is impossible to disable because it is both distributed and self-co
 The ship’s computer depends on an intact life support system.
 Life support functions correctly unless directly damaged by combat.
 
-ECM Control Attacks can manipulate life support and make the inhabitants uncomfortable.
-Control ECM cannot turn off life support or threaten the well-being of the ship’s contents.
+Offensive ECM using Attack Control can manipulate life support and make the inhabitants uncomfortable.
+ECM Attack Control cannot turn off life support or threaten the well-being of the ship’s contents.
 
 include::combat:partial$life_support_onion.adoc[]
 
@@ -425,8 +455,6 @@ Decompression destroys all organic materials (personas) and delicate inorganic d
 The gravity system is a crucial component of the life support system.
 The gravity control, life support and the ship’s hull have an intimate level of integration.
 
-include::combat:partial$life_support_onion.adoc[]
-
 Gravity control maintains gravity at a constant attraction of 1g.
 The gravity is uniform across walkways, workspaces, cargo holds, cabins, and hull exterior.
 The ship’s computer can adjust the gravity from 0.5 to 1.5 gravities.
@@ -437,9 +465,9 @@ Almost any maneuver performed by a spacecraft would destroy all organic material
 
 NOTE: *Gravity control is a Sciency Fiction mechanism designed for role-playing fun.*
 
-The gravity system can be manipulated by control attack ECM.
-However, control ECM cannot turn off gravity or make life dangerous for the vessel’s contents.
-ECM Control Attacks are an irritation manipulating the gravity to confound, not kill, the crew.
+The gravity system can be manipulated by offensive ECM using Attack Control.
+However, ECM Attack Control cannot turn off gravity or make life dangerous for the vessel’s contents.
+ECM Attack Control attempts manipulate gravity to confound, not kill, the crew.
 
 .*Damage to Gravity System*
 . Gravity at <30% No combat
@@ -458,8 +486,6 @@ Without the protection of gravity control, the vessel must crawl through space w
 The hull is a crucial component of the life support system.
 The ship’s hull, gravity control and life support have an intimate level of integration.
 
-include::combat:partial$life_support_onion.adoc[]
-
 The hull is the containment and physical defence system of the ship.
 The hull also defends against both hostile environments and attacks.
 The star cruiser’s hull is the last line of defence.
@@ -468,43 +494,57 @@ The hull supplies the spacecraft’s Defence used in combat.
 The hull and Defence have an intimate relationship.
 In combat, the hull absorbs damage decreasing Defence.
 
+The Defence value of the hull can be destroyed while the hull continues to protect the craft from exatmo.
+
+== Armour
+Armour is the protection offered by a spacecraft's hull above and beyond that of the life support onion.
+This is characterized in spacecraft creation as xref:hardware:spacecraft.adoc#_strength[Hull Strength,window=_blank, rel="noopener noreferrer"].
+
 NOTE: *The Hull Defence (DEF) protects the Hull. Once Hull DEF reaches 420, its armour is disabled and the hull becomes vulnerable to damage.*
 
 Defensive ECM can increase the spacecraft’s DEF against attack rolls.
 The increase in DEF is a transient electronic deception and does not alter the Hull DEF.
 
-== Defensive ECM
+== ECM, Defensive
 Electronic countermeasures (ECM) deceptively manipulate the electromagnetic spectrum to defend the ship.
 ECM is more effective as the ship’s computer level increases.
 If any personas have skill in ECM, they can add that skill level to the computer level used for the ECM.
 So if a mechanic has ECM level 2 and the computer level is 3, then the ECM will function as a level 5.
 
 ECM is an accessory unit of the ship’s computer.
-Electronic countermeasures are both attack ECM and defence ECM.
-An ECM unit cannot be both at the same time.
+Electronic countermeasures can be offensive or defensive.
+An ECM unit cannot operate offensively and defensively at the same time.
 If the spacecraft has only 1 ECM unit, the players must decide how to use it each combat turn.
 
-ECM can be used to attack or defend.
-For more info about attack ECM jump to <<_attack_ecm,Attack ECM>>
+ECM can be used offensively or defensively.
+For more info about offensive ECM, jump to xref:combat:combat_and_spacecraft_weapons.adoc#_ecm_offensive["ECM, Offensive",window=_blank, rel="noopener noreferrer"].
 
-=== DEF Boost
+=== Defence Assist
 Most often, defensive ECM will be used to make the ship harder to attack.
 ECM creates false images of velocity, trajectory, rotation, size, etc.
 All of this electronic tom-foolery results in a +200 bonus to the ship’s Defence per computer level.
 
-=== Break Control
-Defensive ECM is essential when the ship is under attack from control ECM.
-Defensive ECM can identify whether a ship’s component is malfunctioning or whether it is malfunctioning due to control ECM.
-Defensive ECM will use the ship’s computer to re-route communications channels and alter security, to defend against ECM Control Attacks.
+.*Defence Assist*
+* +200 per Comp Level vs Attack Rolls
+** usually physical attacks like artillery, missiles or mines
+** Comp Level 3 would get a +600 on Defence vs an attack roll
+* Success Rolls +3% per Computer Level
+** usually electronic like offensive ECM
+** Comp Level 3 would get +9 vs Ramming or Boarding
 
-For example, if a control ECM attack had reduced the effectiveness of the ship’s drives, defensive ECM could be used to break this control.
+=== Break Control
+Defensive ECM is essential when the ship is under attack from offensive ECM using Attack Control.
+Defensive ECM can identify whether a ship’s component is malfunctioning or whether it is malfunctioning due to ECM Attack Control.
+Defensive ECM will use the ship’s computer to re-route communications channels and alter security, to defend against ECM Attack Control.
+
+For example, if an ECM Attack Control attempt had reduced the effectiveness of the ship’s drives, defensive ECM could be used to break this control.
 Successfully breaking this control restores the drives to their previous level.
 The chance of success is 15% per computer level.
 
 [[_break_control_success_roll_target]]
 .*Break Control Success Roll Target*
-* *100 - 15 * (computer + skill level)*
-** success = 15 times (comp 3 + engineer 2) = 75
+* *100 - 15 x (computer + skills)*
+** success = 15 x (comp 3 + engineer 2) = 75
 ** target = 100 - success = 100 - 75 = 25.
 ** Player must roll 25 or higher to break control.
 
@@ -515,10 +555,10 @@ This aspect of ECM will not hide the ship from a visual inspection, but it will 
 
 [[_ecm_camouflage_roll_target]]
 .*ECM Camouflage Roll Target*
-* *success = 100 - 9 * (computer + skill level)*
-** success = 9 times (comp 3 + engineer 2) = 45
+* *success = 100 - 9 x (computer + skills)*
+** success = 9 x (comp 3 + engineer 2) = 45
 ** target = 100 - success = 100 - 45 = 55.
-** Player must roll 55 or higher to break control.
+** Player must roll 55 or higher to hide from sensors.
 
 === Damaged ECM
 Damaged ECM drops its effectiveness by the percentage indicated on the Extent of Damage table.
@@ -528,27 +568,26 @@ For example, ECM at 50% efficiency can only offer +100 per computer level to the
 The shields protect the hull DEF and hull from energy and kinetic attacks.
 A defensive shield may be a force field or a structural mechanism.
 Both mechanisms work by distributing the destructive force across the entire hull.
-This faux scientific diffusion effectively dampers the damage.
-The shields have an active mode that the players turn on to thwart intentional damage.
-Shields also have a passive mode, and when present, they are part of the life support system.
+This faux scientific diffusion effectively dampens the damage.
+
+The shields absorb damage from mini-missiles, missiles, artillery, and naval artillery attacks.
+Shields do not affect ECM, boarding, ramming, mini-mines or mines.
+
+For shields to work the crew must Raise them.
+Raising the shields is optional and crew may choose to save fuel and take damage instead.
+The ship's computer will always offer to Raise the shields, and the crew cannot "forget" to Raise the shields.
+If the crew includes an engineer it is possible to only partially raise the shield to save energy.
 
 Shields require energy to distribute attack damage and are powered directly by the exatmo drives.
 The shields can absorb 100 HPS of damage for every level of exatmo drive.
 For example, a ship with a level 4 drive could absorb 400 HPS of damage.
 An attack with 429 HPS of damage against a 400 HPS shield would only deliver 29 HPS damage to the ship.
 
-The shields absorb damage from mini-missiles, naval-missiles, artillery, and naval artillery attacks.
-Shields do not affect ECM, boarding, ramming, mini-mines or naval mines.
+Every time the shield is Raised and absorbs damage it uses 1 week of fuel per level of examto drive used.
+So the shield above would use 4 weeks of fuel to absorb 400 HPS of damage.
 
-Active shield use doubles fuel consumption.
-Shields usage is optional.
-Players may choose to turn off their shields to conserve fuel.
-
-Passive shielding becomes part of the life support system.
-Damage must disable the shields before the Hull DEF can be damaged.
-This passive protection does not use any extra fuel.
-
-include::combat:partial$life_support_onion.adoc[]
+Shields are also part of the Life Support Onion and the Shields must be destroyed before armour can be reduced.
+This role is passive for shields and is unchanged if they are Raised, or not, and reflected direct damage to the shields system.
 
 == Guns
 A gun is a purely defensive element in spacecraft combat.
@@ -560,25 +599,20 @@ However, to prevent boarding or airlock intrusion, a mounted gun can be very eff
 .*Airlock Defensive Guns*
 * operate inside or outside of the airlock
 * operate inatmo or exatmo
-* operates autonomously with software
-* Can be controlled by personas
-** mercenaries do this best
+* operates autonomously or by personas
 * has unlimited ammo to defend against boarding
 ** ammo can be limited to forward plot
-* has a DEF equal to the ship’s hull
-** including ECM and shields
-* damaged by Hull DEF damage or airlock damage location
+* damaged by Airlock damage location
 
-== Active Defenses
-Active defences intercept incoming attacks.
-Active defences are sometimes called actives.
+== Actives
+Actives are automated defensive systems that intercept incoming attacks.
 They can eject micro-missiles, shrapnel, energy blasts, lazer matrices, or crystalline discharges.
 The goal is to dissipate, prematurely detonate, or destroy incoming attacks.
-All active defences function equally.
-Active defences can stop grenades, bombs, or artillery.
-Actives defences cannot stop boarding, ramming, ECM, or naval artillery.
+All Actives function equally.
+Actives can stop grenades, bombs, or artillery.
+Actives cannot stop boarding, ramming, ECM, or naval artillery.
 
-.*Active Defence Types
+.*Types of Actives*
 * micro-missiles
 * shrapnel clouds
 * ceramic bullets
@@ -587,27 +621,18 @@ Actives defences cannot stop boarding, ramming, ECM, or naval artillery.
 * energy hoses
 * phalanx
 
-[[_active_defence_success_roll_target]]
-.*Active Defence Success Roll Target*
+[[_actives_success_roll_target]]
+.*Actives Success Roll Target*
 * *success = 100 - 9 * (computer + exatmo drive + skill levels)*
 ** success = 9 times (comp 5 + drive 3 + skill 0) = 72
 ** target = 100 - success = 100 - 72 = 28.
-** Player must beat 28 to actively defend.
+** Player must meet or beat 28 to intercept the attack.
 
 A ship can attempt to thwart 1 attack per level of computer per turn.
 
-.*Notes about active defences*
-* Active defences are not part of the Life Support Onion
-* Active defences are automated
+.*Notes about Actives*
+* Actives are not part of the Life Support Onion
+* Actives are automated
 ** Gunnery skilled personas can help
-* Active defences work inatmo and exatmo
+* Actives work inatmo and exatmo
 * *Actives cannot be weaponized*
-
-== Counter Attacks
-Counter attacks are not defences per se, but they do offer defensive capacity to a vessel.
-Counters are specific defences against specific attacks.
-For example, a ship being rammed or boarded gets to counterattack with mines or artillery.
-Counters are detailed on the the Attack Defend Counter Attack Table.
-Said table is repeated here for convenience.
-
-include::combat:partial$spacecraft_turn_order_web.adoc[]

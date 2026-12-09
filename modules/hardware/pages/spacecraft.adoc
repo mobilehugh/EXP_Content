@@ -28,7 +28,7 @@ The spacecraft creation system is complex and does not lend itself to on-the-spo
 == Nomenclature
 The type of spacecraft reflects its function.
 The spacecraft types starship and airship indicate different functions.
-A starship does it all. 
+A starship does it all.
 A starship can travel between stars, between planets and enter an atmosphere.
 An airship can only maneuver within a planet’s atmosphere and gravity well.
 An airship could be a plane or a dirigible, but not a spacecraft.
@@ -36,7 +36,7 @@ An airship could be a plane or a dirigible, but not a spacecraft.
 Exatmo is a contraction of “exterior to the atmosphere.”
 Exatmo is deadly to all life forms unless they are specifically protected.
 Inatmo is a contraction of “in the atmosphere.”
-Inatmo is usually safe for lifeforms with ground, gravity and atmosphere. 
+Inatmo is usually safe for lifeforms with ground, gravity and atmosphere.
 Special drives defy existing physics to transport the expedition across the vastness of space.
 
 * drive - fancy word for engine
@@ -46,16 +46,16 @@ Special drives defy existing physics to transport the expedition across the vast
 
 include::appendices:partial$space_vehicle_nomenclature_web.adoc[]
 
-== The Build 
+== The Build
 Spacecraft are neither accurate in detail nor aerospace specifications.
-A spacecraft is a tool for role-playing. 
+A spacecraft is a tool for role-playing.
 The build creates random spacecraft that supply the basic necessities of space travel.
 The only guarantees are a hull, drives, computers, and life support.
 The layout and appearance depend on the referee and players.
 
 == Hull
 The first assumption about spacecraft is that they have hulls.
-A hull is like the outer covering of a seed. 
+A hull is like the outer covering of a seed.
 A spacecraft hull encases the ship’s contents, protecting them from exatmo.
 The ship’s hull is an intimate part of the ship’s life support and gravity systems.
 The shape of the hull is determined entirely for dramatic effect.
@@ -75,7 +75,7 @@ Spacecraft shaped like pirate ships are acceptable if this fits the referee’s 
 :description: Space vehicle docking at space station with planet in background.
 include::ROOT:partial$articulate.adoc[]
 
-=== Size 
+=== Size
 Hull size determines the spacecraft size.
 The bigger the hull size, the bigger the spacecraft.
 Hull size represents the amount of volume displaced by the spacecraft.
@@ -84,16 +84,16 @@ Metric tonnes of displacement sounds lends a Sciency Fiction maritime feel to hu
 
 include::hardware:partial$spacecraft_hull_size.adoc[]
 
-=== Composition 
+=== Composition
 Hull Composition is more of a descriptor.
 Most spacecraft will be composed of metal, plastix, and ceramic alloys.
 Smart hulls are self-maintaining and slowly repair themselves.
-Smart hulls offer no combat benefit at all. 
+Smart hulls offer no combat benefit at all.
 They allow the expedition to avoid the expenses of hull refitting.
 
 include::hardware:partial$spacecraft_hull_composition.adoc[]
 
-=== Strength 
+=== Strength
 Hull strength determines the hull’s ability to prevent damage to the ship’s interior components.
 It is a mix of composition strength, shape and redundancy.
 The hull strength is also the hull Defence (DEF).
@@ -170,7 +170,7 @@ The exatmo drive maneuvers the ship through the vacuum of space and is the defin
 The exatmo drives are a Sciency Fiction core trope.
 The larger the drive size, the more powerful the exatmo drive.
 The exatmo drives are essential in spacecraft combat.
-They can maneuver a ship well beyond survivable physics in combat. 
+They can maneuver a ship well beyond survivable physics in combat.
 
 Exatmo drives will be one of 2 types: fusion or gravetics.
 The player creating the spacecraft may choose between the two.
@@ -181,9 +181,9 @@ Fusion and gravetics drives require an absence of gravity and atmosphere to func
 Both the exatmo drives function equally well.
 
 === Inatmo
-The inatmo drive maneuvers the ship through the atmosphere and gravity of planets. 
+The inatmo drive maneuvers the ship through the atmosphere and gravity of planets.
 These are the in-atmospheric drives of the ship.
-Inatmo drives require both atmosphere and gravity to function, and they do not work in space. 
+Inatmo drives require both atmosphere and gravity to function, and they do not work in space.
 A spacecraft that does not have an inatmo drive cannot enter an atmosphere (safely).
 A spacecraft with both inatmo and exatmo drives can enter and exit a planet’s atmosphere.
 
@@ -290,13 +290,13 @@ The more powerful the drive, the more hull space it occupies.
 The larger the spacecraft, the larger the drive that moves it.
 The tonnage of a drive is 1% of the hull size per level of drive power.
 Each drive has its own power level, and therefore each drive occupies a unique amount of hull.
-These individual drive wates are cumulative. 
+These individual drive wates are cumulative.
 A spacecraft with a 100-tonne hull has a power level 10 exatmo drive (zoom zoom) and a power level 5 special drive.
 The drives occupy 15 tonnes of hull space.
 
 Performance::
 Each drive has a metric that each drive’s power level multiplies.
-A level 5 exatmo drive can move at 0.5 C (speed of light) and pull 5 G maneuvers. 
+A level 5 exatmo drive can move at 0.5 C (speed of light) and pull 5 G maneuvers.
 A level 5 inatmo drive can move at Mach 5 through the sky of a 5 G planet.
 A level 5 special drive can jump 100 light-years.
 
@@ -370,7 +370,7 @@ If this were a 100-tonne spaceship, a fuel level of 20 would occupy 20 tonnes of
 Range::
 The range indicates how long the spacecraft can run until it runs out of fuel.
 The fuel level indicates the number of months that the ship can operate with a full tank.
-A vessel with a fuel level of 20 would have a range of 20 months. 
+A vessel with a fuel level of 20 would have a range of 20 months.
 The following section on fuel consumption explains the concept of fuel range as months.
 
 === Consumption
@@ -485,7 +485,7 @@ The persona works directly with the ship’s computer to plot special drive jump
 When an astrogator uses this software, she can reduce fuel usage for jumps (2 weeks) or decrease the duration of time in hyperspace.
 
 Engineering::
-This software title allows any persona to carry out ship maintenance and repairs. 
+This software title allows any persona to carry out ship maintenance and repairs.
 The ship’s computer directs personas what needs doing, where it needs doing and how to do it.
 Combining engineering crew replacement with a robot can make for nearly seamless spacecraft operations.
 A mechanic working with this software gets bonuses on her task rolls for ship-related maneuvers.
@@ -499,7 +499,7 @@ Combat fuel usage is unaffected by this teamwork.
 
 Piloting::
 This programme allows any persona to hand over all maneuvers to the ship’s computer completely.
-Piloting includes navigation, astrogation and combat maneuvers. 
+Piloting includes navigation, astrogation and combat maneuvers.
 Piloting software is very advanced, and it may have its own personality that interacts with the personas and ship’s computer.
 
 === Operations
@@ -509,7 +509,7 @@ The programmes allow the ship’s computer to carry out the task and help person
 
 When a persona can use the ship’s computer for a task roll, she enjoys a bonus of +4 per computer level.
 For instance, a persona who can use the etiquette programme to help cater a fancy dinner.
-If the computer level is 5, the persona gets a +20 bonus when making the meal. 
+If the computer level is 5, the persona gets a +20 bonus when making the meal.
 
 The player makes 1 roll per level of the ship’s computer.
 
@@ -519,8 +519,8 @@ include::hardware:partial$spacecraft_programmes_operational.adoc[]
 Spacecraft vary in size from personal craft to city-sized leviathans.
 They can have fantastical drives that flit them across the stars and computers that weigh tonnes.
 An essential element is still the crew.
-EXP is about personas and has a persona focus. 
-Spacecraft are tools to help tell stories by moving personas and cargo from place to place. 
+EXP is about personas and has a persona focus.
+Spacecraft are tools to help tell stories by moving personas and cargo from place to place.
 
 
 TIP: Rules assist game balance and creativity. +
@@ -536,8 +536,8 @@ A spacecraft will have the essential crew on board or the software programmes to
 . Astrogator (for special drive)
 . Engineer
 
-Some spacecraft will require even more crew. 
-Some spacecraft will require multiple engineers. 
+Some spacecraft will require even more crew.
+Some spacecraft will require multiple engineers.
 These three are the essential crew needed.
 
 :art: crude_replacement.png
@@ -549,14 +549,14 @@ These three are the essential crew needed.
 :description: Spaceship cockpit with humanoid robot pilot and humanoid navigator.
 include::ROOT:partial$articulate.adoc[]
 
-=== Pilot 
+=== Pilot
 The pilot is an essential crew member, and a spacecraft cannot function without one.
 The pilot is the overseer of all the ship’s functions.
 She is responsible for executing planetary maneuvers, star system maneuvers, combat maneuvers, ship procedures, and ship authority.
 All of these tasks require the intimate cooperation of the ship’s computer and the pilot.
 Without a pilot, the ship is a motionless piece of space opera potential.
 No ship can travel without a pilot.
-Spacecraft can have personalities and attitudes, but they are *not* autonomous lifeforms. 
+Spacecraft can have personalities and attitudes, but they are *not* autonomous lifeforms.
 
 Every 10000 tonnes of displacement requires an additional pilot (co-pilot).
 
@@ -565,7 +565,7 @@ Every 10000 tonnes of displacement requires an additional pilot (co-pilot).
 . Nothing vocation with pilot skill
 . Exatmo transport bot
 
-=== Astrogator 
+=== Astrogator
 The astrogator is an essential crew member if the ship has a special drive.
 The astrogator operates the ship’s special drive, and a special drive cannot function without one.
 The astrogator works with the ship’s computer to coordinate a safe special drive jump.
@@ -574,7 +574,7 @@ The astrogator works with the ship’s computer to coordinate a safe special dri
 . Nomad vocation
 . Knite vocation
 . Mechanic vocation with astrogation skill
-. Nothing vocation with astrogation skill 
+. Nothing vocation with astrogation skill
 . Exatmo transport bot
 
 === Engineer
@@ -584,7 +584,7 @@ A spacecraft may jump once or engage in combat once without an engineer.
 Afterwards, it will not function.
 Without maintenance, the spacecraft will cease to operate.
 
-The engineer maintains tonnes of drives, complicated airlocks. 
+The engineer maintains tonnes of drives, complicated airlocks.
 There is a lot that will go wrong.
 It is the responsibility of the ship’s mechanic to monitor the computer’s maintenance programs, to program repairs, and to pick up the wrench herself occasionally.
 
@@ -594,8 +594,8 @@ A spacecraft requires an extra engineer for every 9000 tonnes of hull displaceme
 . Mechanic vocation
 . Maintenance robot
 
-=== Gunner 
-Gunners operate the combat equipment: artillery, naval artillery, mines, active defences, missiles, and shields.
+=== Gunner
+Gunners operate the combat equipment: artillery, naval artillery, mines, Actives, missiles, and shields.
 None of the listed equipment will function without a gunner or a software replacement.
 Combat robots can replace a gunner without the need for a gunnery program.
 Combat robots can operate one active combat device for every 4 points of Intelligence.
@@ -605,7 +605,7 @@ Combat robots can operate one active combat device for every 4 points of Intelli
 . Spie vocation
 . Combot
 
-=== Doctor 
+=== Doctor
 Any spacecraft that has organic passengers requires a ship’s doc.
 Guests, soldiers, cattle without proper vet attention will get sick in deep space.
 
@@ -622,7 +622,7 @@ Guests, soldiers, cattle without proper vet attention will get sick in deep spac
 :description: Luxury cruise liner space ship orbiting a planet.
 include::ROOT:partial$articulate.adoc[]
 
-=== Steward 
+=== Steward
 Guest laden spacecraft require a ship’s steward.
 The steward changes linen, washes clothes, and generally makes space travel bearable for guests.
 Without a steward, guests will undoubtedly be in a bad temper and may even rebel during a long trip.
@@ -634,7 +634,7 @@ A spacecraft requires one steward for every 50 passengers.
 . Social robot
 . Domestic janitorial robot
 
-=== Administrator 
+=== Administrator
 One optional crew member who the expedition may actively shun is the ship’s administrator.
 The ship’s administrator will arrange docking papers, interpret cartage laws, balance accounts, designate cargo allotments, and fill in as the ship’s legal advisor.
 
@@ -643,7 +643,7 @@ The ship’s administrator will arrange docking papers, interpret cartage laws, 
 . Transport robot
 . Datalyzer robot
 
-=== Diplomat 
+=== Diplomat
 The diplomat is good at being excruciatingly polite, even to the most horrific of alien species.
 A diplomat will attempt to keep the crew, the guests, (and especially the personas) from offending rarely encountered cultures.
 
@@ -657,31 +657,31 @@ A diplomat will attempt to keep the crew, the guests, (and especially the person
 A ship’s defences comprise anything that protects the contents of the spacecraft.
 The defences include computer programmes and structural protections.
 For example, the computer assists with evasive maneuvers, the hull is fortified, and there is a force field.
-Life support, gravity and hull are considered defensive systems. 
+Life support, gravity and hull are considered defensive systems.
 Life support works together to defend against the harshness of exatmo.
 Intentional defences, like ECM and shields, are designed to protect the ship in combat.
 
 The player rolls decidice (1d100) for every defence on the list.
-A level 3 computer has a 30% chance of electronic countermeasures and a 6% chance of active defences.
+A level 3 computer has a 30% chance of electronic countermeasures and a 6% chance of Actives.
 The player rolls once for every item on the chance table, i.e., she makes a separate roll for ECM, Shields etc.
 
 include::hardware:partial$spacecraft_defensive_systems.adoc[]
 
 === Life Support Onion
 The life support onion is the layering of the spacecraft defences that protect the contents of the hull.
-The innermost part of the onion is life support itself. 
-Before anything can damage or impair life support, it must work its way through all the outer layers. 
+The innermost part of the onion is life support itself.
+Before anything can damage or impair life support, it must work its way through all the outer layers.
 
-Before damaging life support, the outer layers of the onion must be disabled or destroyed. 
-The outermost layer of the onion is the ship’s shields. 
+Before damaging life support, the outer layers of the onion must be disabled or destroyed.
+The outermost layer of the onion is the ship’s shields.
 If the ship does not have shields, the outermost layer of the onion is the hull Defence.
 The hull Defence must fail before the hull can be damaged.
-The hull must fail before gravity control can be damaged. 
+The hull must fail before gravity control can be damaged.
 Gravity control must fail before life support can be damaged.
 
 include::hardware:partial$spacecraft_onion_of_life.adoc[]
 
-To learn how defensive systems work in combat jump to 
+To learn how defensive systems work in combat jump to
 xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 
@@ -714,20 +714,20 @@ Every spacecraft system is part of the hull, and the hull contains every spacecr
 The hull also determines the shape of the spacecraft.
 The players decide the shape of their spacecraft.
 Most often, the hull is an oblong spheroid that contains the spacecraft’s contents.
-A spacecraft that can enter the atmosphere may have a more streamlined appearance. 
+A spacecraft that can enter the atmosphere may have a more streamlined appearance.
 
 The hull is the structure that maintains the ship’s gravity and life support.
 Life support, gravity, Defence, hull and shield (if present) are all part of the <<_life_support_onion,Life Support Onion>>.
 
-=== Armour 
+=== Armour
 Armour indicates the strength of the spacecraft’s hull.
-Armour is in addition to the shape and structure that the hull offers. 
+Armour is in addition to the shape and structure that the hull offers.
 The hull and Armour have an intimate relationship.
 The Armour protects the hull and makes its appearance as the hull strength during hull creation.
 
 NOTE: Armour is hull strength is defence.
 
-The Armour of the hull determines the structural resilience of the hull during combat. 
+The Armour of the hull determines the structural resilience of the hull during combat.
 Attack rolls must be higher than the hull’s Armour to damage the vessel.
 Damage reduces Defence.
 Once the Armour drops to 420, it no longer protects the hull.
@@ -753,11 +753,12 @@ Electronic countermeasures are not part of the life support onion.
 === Shields
 The shields protect the hull Defence from energy and kinetic attacks.
 These are the classic Sciency Fiction shields that handsome captains raise just before combat.
-The defensive shield can be a force field or a structural mechanism. 
+The defensive shield can be a force field or a structural mechanism.
 Both mechanisms work by distributing the destructive force across the entire hull.
-This faux scientific diffusion effectively dampers the damage.
-The shields have an active mode that the players turn on to thwart intentional damage.
-Shields also have a passive mode, and when present, they are part of the life support onion.
+This faux scientific diffusion effectively dampens the damage.
+
+The crew must Raise the shields to direct energy from the Exatmo Drives to absorb kinetic and energy damage.
+Shields are also part of the Life Support Onion and must be damaged before the Armour can be worn away.
 Life support, gravity, Defence, hull and shield (if present) are all part of the <<_life_support_onion,Life Support Onion>>.
 
 === Guns
@@ -779,24 +780,23 @@ Guns are not part of the life support onion.
 * has an DEF equal to the ship’s hull
 * damaged by Hull DEF damage or airlock damage
 
-=== Active
-Active defences are fancy mechanisms that attack incoming attacks.
-Active defences are sometimes called actives.
-They can eject missiles, shrapnel, energy blasts, lazer matrices, or crystalline discharges. 
-All active defences function equally, and the description is the player’s choice.
+=== Actives
+Actives are fancy mechanisms that attack incoming attacks.
+They can eject missiles, shrapnel, energy blasts, lazer matrices, or crystalline discharges.
+All Actives function equally, and the description is the player’s choice.
 Their goal is to dissipate, prematurely detonate, or destroy incoming attacks.
-Active defences work against grenades, mines, or artillery.
+Actives work against grenades, mines, or artillery.
 Actives do not work against boarding, ramming, ECM, or naval artillery.
 
-.*Notes about active defences*
-* Active defences are automated
+.*Notes about Actives*
+* Actives are automated
 ** Gunnery skilled personas can help
-* Active defences work inatmo and exatmo
+* Actives work inatmo and exatmo
 * Actives cannot be weaponized
 
 == Offensive Systems
 Space vehicle combat is highly discouraged due to the high probability of persona mortality.
-Offensive systems are for damaging and disabling spacecraft. 
+Offensive systems are for damaging and disabling spacecraft.
 Due to the value of spacecraft, they rarely suffer intentional destruction.
 The offensive systems are tools for weakening a vessel in preparation for boarding.
 
@@ -805,7 +805,7 @@ A spacecraft may have offensive systems to fight pirate scum.
 There is no official EXP military spacecraft.
 A vessel that has naval artillery, mines, or missiles becomes a military spacecraft.
 
-To learn how offensive systems work in combat jump to 
+To learn how offensive systems work in combat jump to
 xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 The player rolls decidice (1d100) for every attack on the list.
@@ -831,7 +831,7 @@ Ramming is similar to boarding, except that ramming has lots of crunching and sc
 === ECM
 ECM is the acronym for electronic countermeasures.
 ECM units battle for control over the electromagnetic spectrum.
-In spacecraft combat, ECM is the battle for control over the electronics of the other vessel. 
+In spacecraft combat, ECM is the battle for control over the electronics of the other vessel.
 
 ECM uses all kinds of electronic deception to both defend or attack.
 So the personas can use the ECM unit to defend the ship or attack another ship.
@@ -848,30 +848,31 @@ Grenades launch their attack by mini-missile or mini-mine.
 They do not enjoy the Zone Attack of their terrestrial counterparts.
 Grenades require a successful attack roll to inflict damage.
 If the attack roll is unsuccessful, the grenade detonates ineffectively and silently in space.
-Grenade delivery systems have diminutive titles because they only deliver grenades. 
-Naval missiles and naval mines deliver bombs.
+Grenade delivery systems have diminutive titles because they only deliver grenades.
+On spacecraft bombs are delivered by missiles and mines.
+These can optionally be called naval missiles and naval mines, but they must deliver bombs.
 
 include::hardware:partial$spacecraft_grenades.adoc[]
 
 === Bombs
 Bombs are lethal attack weapons.
 Bombs are both dangerous and destructive.
-Bombs delivery systems are either missiles or mines.
-Missiles and mines can also be called naval missiles or naval mines.
-Having this type of offensive system indicates a combat vessel of some fashion.
+Bombs are delivered by missiles or mines.
+Missiles and mines can optionally be called naval missiles or naval mines.
+Having this type of offensive system indicates a __combat vessel__ of some fashion.
 
 In space, bombs are an area of effect weapon.
 Bombs need only explode near the ship’s hull to inflict damage to the contents within.
 A bomb is guaranteed to damage a target with a successful attack roll.
-Every bomb gets a second chance to damage a vessel just by getting close enough. 
-If the raw attack roll of a missile or mine is higher than 500, the target is still damaged.
+Every bomb gets a second chance to damage a vessel just by getting close enough.
+If the raw attack roll of a missile or mine meets or beats 442, the target is still damaged.
 
 include::hardware:partial$spacecraft_bombs.adoc[]
 
 === Artillery
 The purpose of ship artillery is to damage the target ship so that it ceases to function.
 This goal is to wear down shields and armour and directly damaging the hull if necessary.
-In space combat terms, artillery is very tiny and is only in range when vessels are boarding or ramming. 
+In space combat terms, artillery is very tiny and is only in range when vessels are boarding or ramming.
 This offensive system is NOT naval artillery.
 
 In space combat (exatmo), artillery must win an attack roll to damage the target vessel.
@@ -902,37 +903,37 @@ The player rolls on the spacer artillery table above and then does arithmetic as
 include::hardware:partial$spacecraft_naval_artillery.adoc[]
 
 == Baked-in Systems
-Spacecraft are not guaranteed to have an airlock, cabins, or sickbays. 
+Spacecraft are not guaranteed to have an airlock, cabins, or sickbays.
 These are all choices made by the referee or player generating the spacecraft.
 Every spacecraft will have the required baked-in systems below.
 None of the required systems occupy, or need, cargo space and are built into the spacecraft.
 
 === Access Port
-Allows access to the spacecraft when inatmo. 
-If the spacecraft has an airlock, the airlock can function as the inatmo access portal. 
+Allows access to the spacecraft when inatmo.
+If the spacecraft has an airlock, the airlock can function as the inatmo access portal.
 A spacecraft may have one access port per 20 tonnes of hull size.
-Access ports are not limited by hull space or cargo space. 
+Access ports are not limited by hull space or cargo space.
 
 === Workspaces
-Every crew member requires a workspace. 
-A workspace is __not__ a cabin or an office. 
-The workspace may be a chair with, or without, a console. 
+Every crew member requires a workspace.
+A workspace is __not__ a cabin or an office.
+The workspace may be a chair with, or without, a console.
 Each crew member (pilot, engineer, astrogator) requires a half tonne of workspace.
 
 === Utility Corridors
 The entire ship is accessible by utility corridors.
-Utility corridors connect workspaces, drives, computers and fuel systems. 
+Utility corridors connect workspaces, drives, computers and fuel systems.
 They are cramped, claustrophobic and slow to navigate.
 Utility corridors occupy no significant amount of hull space.
 However, they are cramped, claustrophobic and slow to navigate.
 
-=== Datalocks 
+=== Datalocks
 Datalocks are also called hardpoints.
 Data locks are electronic accesses to the exterior of the hull.
 Every external contraption requiring exatmo access (guns, missiles, viewers, etc.) requires a datalock.
 A ship has ten datalocks per computer level.
 
-=== OSHA 
+=== OSHA
 Outer Space Habitat Assurance is an extension of the life support system.
 OSHA will temporarily repair minor air leaks, and suppress small fires.
 OSHA may also close off bulkheads to contain larger fires, depressurization or radiation leaks.
@@ -948,18 +949,18 @@ Major hull repair, radiation clean up and passenger rescue need actual personas 
 :artist: JEShields
 :date: 2016-2021
 :license: Copyright JEShields Stock Art. jeshields.com
-:description: Pointy alien looking spaceship. 
+:description: Pointy alien looking spaceship.
 include::ROOT:partial$articulate.adoc[]
 
 == Accessory Systems
-The accessory systems are the non-essential, but fun Sciency Fiction components of spacecraft. 
+The accessory systems are the non-essential, but fun Sciency Fiction components of spacecraft.
 They include airlocks, cold storage, workspaces, cabins, sickbays, and corridors.
-The types of accessories available depend on hull space. 
+The types of accessories available depend on hull space.
 
-=== Hull Space 
-Hull space determines what can be attached to or built into the spacecraft. 
-Hull space is the remaining tonnage available after drives, computer and fuel is taken into account. 
-Accessories are limited to available hull space. 
+=== Hull Space
+Hull space determines what can be attached to or built into the spacecraft.
+Hull space is the remaining tonnage available after drives, computer and fuel is taken into account.
+Accessories are limited to available hull space.
 
 Let’s walk through an example 100 tonne spacecruiser (space bus).
 Exatmo drives level 10.
@@ -978,7 +979,7 @@ Airlocks work perfectly well inatmo.
 Airlocks are simple, secure and safe.
 Any tool using life form can use an airlock.
 They usually employ pictograms and may even have language assist.
-Airlocks are secure. 
+Airlocks are secure.
 The ship will only allow the identified crew to enter the spacecraft.
 Airlocks are safe.
 It would be nearly impossible to eject a life form from a functioning airlock.
@@ -1002,20 +1003,20 @@ The cargo airlock can move cargo in and out without depressurizing the spacecraf
 A cargo airlock requires at least 500 tonnes of hull space.
 Cargo airlocks are rated by how many tonnes of cargo they can move at once.
 For example a cargo airlock may need to allow a 10 tonnes spacecraft to pass through it.
-For every 2 tonnes of capacity 1 tonne of hull space is required. 
-So a cargo airlock that allows 10 tonnes of spacecraft to exit exatmo would eat 5 tonnes of hull space. 
+For every 2 tonnes of capacity 1 tonne of hull space is required.
+So a cargo airlock that allows 10 tonnes of spacecraft to exit exatmo would eat 5 tonnes of hull space.
 
 There are no open hull force field protected cargo airlocks in EXP.
 Development is ongoing, and EXP users may reach this milestone with expected technological advances.
 
-=== Cabins 
+=== Cabins
 
 * Requires: 1 tonnes
 * Occupies: 1 tonnes
 
 Cabins are a space luxury.
 If a spacecraft has passengers, other than in cold storage, it must have cabin space.
-If a spacecraft has cabins it must have corridors connecting them. 
+If a spacecraft has cabins it must have corridors connecting them.
 Each cabin requires 1 tonne of hull space and can comfortably house 2 passengers.
 
 === Cargo Lock
@@ -1024,7 +1025,7 @@ Each cabin requires 1 tonne of hull space and can comfortably house 2 passengers
 * Occupies: 0 tonnes
 
 A larger ship may prefer a cargo lock.
-A cargo lock is not pressurized and can only work inatmo. 
+A cargo lock is not pressurized and can only work inatmo.
 It is like a big access portal.
 A cargo lock requires a minimum of 50 tonnes of hull space.
 A cargo lock does not occupy any cargo space.
@@ -1033,7 +1034,7 @@ A cargo lock is more than just a door; it is a system.
 A typical cargo lock has a capacity of 10 tonnes.
 A 10-tonne cargo lock can load/unload 10 tonnes of cargo per hour or a day or whatever.
 
-=== Cold Storage 
+=== Cold Storage
 
 * Requires: 0.25 tonnes
 * Occupies: 0.25 tonnes
@@ -1044,7 +1045,7 @@ The freezers will maintain life, with no drain on life support, and will continu
 Cold storage will work until the cold storage box itself is destroyed.
 Each cold storage space occupies a quarter tonne of cargo space.
 
-=== Corridors 
+=== Corridors
 
 * Requires: 0.2 tonnes
 * Occupies: 0.2 tonnes per hex
@@ -1066,7 +1067,7 @@ However, they are cramped, claustrophobic and slow to navigate.
 External drives are self-explanatory.
 Exatmo or inatmo drives are bolted onto the outside of the hull freeing up hull space.
 The drawback of this system is that the drive units are more vulnerable to attack during combat.
-Any attack that damages the hull of the spacecraft would damage the external drives. 
+Any attack that damages the hull of the spacecraft would damage the external drives.
 External drives are accessed directly through the hull or via an airlock.
 
 Special drives are delicate and can never be external.
@@ -1102,7 +1103,7 @@ The machine shop is a mechanic’s place of operation and personal respite.
 A machine shop requires two cabins (2 tonnes) worth of space.
 There is a 5% chance per robot on board of having a machine shop.
 
-=== Mess 
+=== Mess
 
 * Requires: 1 tonnes
 * Occupies: 1 tonnes (1 per 10 guests)
@@ -1115,11 +1116,11 @@ Because of their potential for comic relief, all ships will have a food machine.
 Food machines are also known as compu-cooks and auto chefs.
 If the food machine is busy enough, it would be reasonable to give it a personality.
 
-=== Robots 
+=== Robots
 Robots are a common occurrence on long-haul spacecraft.
 The use of robots must reflect the referee’s milieu.
 The robots can be on board to replace crew, to aid crew, or as paying guests.
-The chance of a ship sporting a particular robot has many factors. 
+The chance of a ship sporting a particular robot has many factors.
 The depth of persona fabrication that goes into spacer robots depends on the referee’s resources and story needs.
 
 The player rolls decidice (1d100) for every robot type.
@@ -1129,7 +1130,7 @@ The player rolls once for every item on the chance table, i.e., she makes a sepa
 
 include::hardware:partial$spacecraft_robots.adoc[]
 
-=== Sickbay 
+=== Sickbay
 
 * Requires: 2 tonnes
 * Occupies: 2 tonnes
@@ -1139,7 +1140,7 @@ A sickbay can hold four patients and takes up two cabins (2 tonnes) worth of spa
 There is a 1% chance per organic persona that the spacecraft will include a sickbay.
 If the spacecraft has a ship’s doc (veterinarian), there will automatically be a sickbay.
 
-=== Vac Suits 
+=== Vac Suits
 
 * Requires: 0 tonnes
 * Occupies: 0 tonnes
@@ -1200,7 +1201,7 @@ Maintenance carried out by the ship’s engineer costs nothing and is completed 
 Replacing destroyed parts costs the same as the calculated value of the part.
 Upgrading parts cost the same as the calculated value of the new part.
 The cost of parts includes parts and labour.
-Refitting takes weeks to months. 
+Refitting takes weeks to months.
 
 :art: busy_bow_prop_repair.png
 :width: 450px
@@ -1217,5 +1218,3 @@ Not refitting the spacecraft will lead to mechanical failure.
 The refitting will cost between 0.01% and 0.1% (rolled on 1d10) of the ship’s total value.
 Woah, it takes a lot of cargo haulage to refit a big spacecraft.
 If the refitting costs were .05% of the ship’s value, then a spacecraft worth 500000000 would cost 250000 to refit.
-
-

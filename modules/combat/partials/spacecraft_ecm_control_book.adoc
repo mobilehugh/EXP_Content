@@ -1,31 +1,28 @@
-An electronic countermeasures attack can have the following effects on a target.
-This list is not exhaustive.
-
 .*ECM Attack Control Examples*
-Computer::
-*Effect:* Drop 0-3 levels (1d4 - 1).
-*Examples:* Get info, slow down or confuse.
+* *Computer*
+** *Effect:* Drop 0-3 levels (1d4 - 1).
+** *Example:* Get info, slow down or confuse.
 
-Drives::
-*Effect:* Drop 1-4 levels (1d4).
-*Examples:* Decrease range or speed.
+* *Drives*
+** *Effect:* Drop 1-4 levels (1d4).
+** *Example:* Decrease range or speed.
 
-Fuel::
-*Effect:* Drop 1-6 months (1d6).
-*Examples:* Cut access, drain fuel or confuse gauges.
+* *Fuel*
+** *Effect:* Drop 1-6 months (1d6).
+** *Example:* Cut access, drain fuel or confuse gauges.
 
-Gravity::
-*Effect:* Mess with g forces.
-*Examples:* Increase or decrease gravity; cannot turn it off.
+* *Gravity*
+** *Effect:* Mess with g forces.
+** *Example:* Increase or decrease gravity; cannot turn it off.
 
-Robots::
-*Effect:* Oh oh.
-*Example:* Control a robot.
+* *Robots*
+** *Effect:* Oh oh.
+** *Example:* Control a robot.
 
-Airlocks::
-*Effect:* Control them.
-*Example:* Lock personas in or out.
+* *Airlocks*
+** *Effect:* Control them.
+** *Example:* Lock personas in or out.
 
-Life Support::
-*Effect:* Mess with comfort.
-*Examples:* Make it hot or cold; cannot turn it off.
+* *Life Support*
+** *Effect:* Mess with comfort.
+** *Example:* Make it hot or cold; cannot turn it off.

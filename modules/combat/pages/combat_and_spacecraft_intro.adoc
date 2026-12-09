@@ -87,10 +87,10 @@ They all involve the inability of the defeated ship to function.
 A spacecraft battle can be lost by: running out of fuel, a severely damaged gravity system, destruction of the exatmo drive, or loss of bridge control.
 
 .*Victory Conditions*
-* Loss of Fuel
-* Loss of Gravity
-* Loss of Exatmo Drive
-* Loss of Bridge Control
+* Fuel Failure
+* Gravity Gone
+* Drive Destruction
+* Bridge Breakdown
 
 NOTE: *Victory conditions are more like defeated conditions. Glory to the English language.*
 
@@ -98,7 +98,7 @@ The victory conditions indicate when the __space battle__ is over.
 A space battle rarely destroys a spacecraft.
 Likely the ship’s crew and cargo will be intact.
 
-=== Loss of Fuel
+=== Fuel Failure
 Running out of fuel may be the least glamorous way to lose a battle.
 Combat fuel burn is tremendous, and no fuel means no combat maneuvers.
 A ship out of fuel stops spinning and hurtles off in a predictable trajectory.
@@ -106,7 +106,7 @@ The predictable trajectory makes the vessel vulnerable to boarding, ramming and 
 Inadequate fuel for combat does not threaten life support or onboard systems.
 A fuel-depleted spacecraft may not be controlled by the attackers yet, but the exatmo battle is undoubtedly over.
 
-=== Loss of Gravity
+=== Gravity Gone
 A spacecraft’s gravity system is an essential part of the life support system.
 The gravity system allows personas to enjoy normal gravity within the spacecraft.
 The gravity system keeps the persona’s feet or flippers comfortably on the deck of the space vessel.
@@ -124,12 +124,12 @@ This predictable trajectory makes the vessel vulnerable to boarding, ramming and
 Inadequate gravity for combat does not threaten life support or onboard systems.
 The crippled spacecraft may not be controlled by the opposition yet, but the exatmo battle is undoubtedly over.
 
-=== Loss of Exatmo Drive
+=== Drive Destruction
 If the drives are dead, the spacecraft is unable to engage in space combat.
 In combat, the exatmo drives are potent units that swing the ship madly around, deflecting kinetic attacks, and aligning weapons.
 If the exatmo drives are out of commission, the spacecraft has come second place in space combat.
 
-=== Loss of Bridge Control
+=== Bridge Breakdown
 The final pathway at the end of all spacecraft combat is losing control of the bridge.
 There are several ways to lose control of the bridge: surrendering the bridge, losing the bridge to personal combat or destroying the bridge during space combat.
 
@@ -237,8 +237,8 @@ The first strike is the goal, and initiative is essential.
 The combat turn cycle goes from fastest to slowest attacks.
 ECM will always act before naval artillery.
 Defences are automatically activated unless the player chooses not to defend.
-Counter attacks are attacks that double as defences.
-Counter attacks are not automatically activated and require a decision by the player.
+Defends and Counters happen simultaneously to the attacks that trigger them.
+They must be activated the crew.
 
 Each spacecraft is randomly created and has a different weapon configuration.
 The attack order only applies to attacks that the spacecraft has.
@@ -249,26 +249,37 @@ All of these attacks are possible in each combat turn.
 
 include::combat:partial$spacecraft_turn_order_web.adoc[]
 
-== Counter Attacks
+
+=== Defend
+Defend are Defensive and Offensive systems that can be used against that attack type.
+So a spacecraft can use ECM against ECM.
+There are specific rules for this interaction.
+When being attacked by Artillery the defending ship can ECM, Shields and Actives against the artillery attack.
+These could dampen or defeat the actual attack.
+
+There are some Offensive Systems that can be used to defend against other Offensive Systems.
+For Example, Naval Artillery could Defend against a missile, but not a mini-missile or any mine.
+
+=== Counter
 Counterattacks are opportunities offered to a defending ship.
-Counters are specific defences against specific attacks.
 For example, a ship being rammed or boarded gets to counterattack with mines or artillery.
 Counters are detailed on the the Attack Defend Counter Attack Table.
+A Counter is an attack on the attacking ship.
+A Defend is an attack on the attacking attack.
+
+
+
+
+
 
 == Initiative
 Initiative is only needed when both vessels have the same attack type.
 For example, if both combatants have ECM, the pilots roll initiative to see which vehicle’s ECM acts first.
 If only 1 combatant has ECM, this pilot would automatically act first.
 
-=== Initiative for Space Combat
-.Init = 1d20 + Computer Level + Pilot Level + Other
-****
-Init = 9 (1d20) + 4 (computer level) + 3 (pilot level) = 16
-****
-
-.*Spacecombat Initiative*
-* *Initiative = 1d20 + Computer Level + Pilot Level + Others*
-** Init = 9 (1d20) + 4 (computer level) + 3 (pilot level)  + 0 (others) = 16
+.*Space Combat Initiative*
+* *init = 1d20 + Computer + Pilot + Other*
+** Init = 9 (1d20) + 4 (computer level) + 3 (pilot level) = 16
 
 :art: space_combat_missiles.png
 :width: 450px
@@ -283,50 +294,74 @@ include::ROOT:partial$articulate.adoc[]
 == Example
 Ship One and Ship Two are unable to talk it out.
 A spacecraft battle ensues.
+Each ship has 1 ECM unit, and each crew chooses how to use it for the turn.
 
 [[_example]]
 === Attack Order
-.*Ship 1 Attacks*
+.*Ship One Systems*
 * ECM
 * Ramming
 * Artillery
+* Mines
+* Shields
+* Actives
 
-.*Ship 2 Attacks*
+.*Ship Two Systems*
+* ECM
 * Ramming
 * Artillery
-* Mini-Missile (Grenades)
+* Mini-missiles
 
-.*Turn order and Initiative*
-. Ship 1 attacks with ECM.
-.. ECM (1) act first, no init.
-.. Ship Two has no ECM (1) to counter.
-.. ECM (1) affects Ship Two.
-. Ship Two makes a ramming attempt.
-.. Ram (2) attempt, no init.
-.. Ship One has used ECM (1), no counter.
-.. Success would convert to onboard battle.
-. Both fire their artillery.
-.. Artillery (3) are equal.
-.. Initiative rolls required.
-.. Winner make Artillery attack first.
-. Neither ship is boarding (4).
-. Ship 2 attacks with  Mini-Missiles (5).
-.. Ship One has used ECM (1) and Artillery (3), no counter.
-.. Ship Two makes Mini-Missile attack on Ship One
+Ship One has a level 2 computer, and its crew chooses defensive ECM using Defence Assist.
+Ship Two has a level 4 computer, and its crew chooses offensive ECM using Attack Assist.
+Neither ECM unit can switch modes during this turn.
+
+.*Attack, Defend and Counter*
+. *ECM is turn order 1.*
+.. Ship Two uses Attack Assist to support its attacks rather than attempting Attack Control against Ship One.
+.. Ship One uses Defence Assist to protect itself rather than making an offensive ECM attack.
+.. Ship Two gains +600 on its attack rolls, while Ship One gains +400 Defence against eligible attack rolls.
+.. These choices do not require an initiative roll because the ships are not making competing ECM attacks.
+. *Ramming is turn order 2.*
+.. Ship Two makes a ramming attempt.
+.. Ship One chooses not to ram, so no initiative roll is needed for ramming.
+.. Ship Two’s offensive ECM assists its Ramming Pilot Roll, while Ship One’s defensive ECM makes the ram harder.
+.. Ship One dumps mines as a Counter against Ship Two, resolving the counter simultaneously with the ramming attack.
+.. Artillery or mini-mines would also be permitted counters if available, but missiles and mini-missiles would not.
+.. The mine counter attacks Ship Two, while defensive ECM opposes the ramming attack itself.
+.. For this example, the ram fails and neither ship is disabled by the mine counter.
+. *Artillery is turn order 3.*
+.. Both fire their artillery.
+.. Both ships are making the same attack type, so the pilots roll initiative.
+.. Ship Two wins the initiative roll shown below and resolves its artillery attack first.
+.. Ship One can defend with ECM, Shields and Actives, and its crew chooses not to make a Counter against the artillery attack.
+.. Both ships remain able to fight, and Ship One resolves its artillery attack next.
+. *Boarding is turn order 4.*
+.. Neither ship attempts boarding.
+. *Grenades is turn order 5.*
+.. Ship Two attacks with mini-missiles.
+.. Ship Two’s offensive ECM assists the attack roll.
+.. Ship One can defend with ECM, Shields and Actives.
+.. Ship One’s crew chooses not to make a counterattack.
+.. Mines cannot counter a mini-missile attack, even though they could counter the earlier ramming attack.
+
 
 [[_example_2]]
 === Initiative
-They both have Artillery, which is turn level 3.
+Both ships choose to fire artillery at turn order 3.
+The pilots roll initiative to determine which ship resolves its artillery attack first.
 
-.*Ship 1 Combat Team*
+.*Ship One Combat Team*
 * Computer Level 2
 * Pilot Level 3
 * Combat Software Level 1
-* Init = 9 (1d20) + 2 (computer level) + 3 (pilot level) + 1 (other) = 15
+* Init = 9 (1d20) + comp 2 + pilot 3 + other 1 = 15
 
-.*Ship 2 Team*
+.*Ship Two Combat Team*
 * Computer Level 4
 * Pilot Level 1
-* Init = 11 (1d20) + 4 (computer level) + 1 (pilot level) = 16
+* Init = 11 (1d20) + comp 4 + pilot 1 + other 0 = 16
 
-Ship Two would win initiative on Artillery (3) and would get to make an attack roll and possible damage Ship One first.
+Ship Two wins initiative with 16 against Ship One’s 15.
+Ship Two makes its artillery attack roll first, and Ship One can use the listed defences or choose an available counterattack.
+Any chosen defence or counter resolves simultaneously with the attack that triggers it.

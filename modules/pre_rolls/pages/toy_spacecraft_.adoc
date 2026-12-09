@@ -352,7 +352,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 . Armour
 . ECM
 . Shields
-. Active
+. Actives
 * *OFFENSIVE*
 . Boarding
 . Ramming

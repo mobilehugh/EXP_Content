@@ -1,32 +1,32 @@
 If both actions have the same order, use initiative.
 
-.*Attack Defend Counter Attacks*
+.*Attack Defend Counter Turn List*
 . *ECM*
-* Defences: ECM
-* Counters: ECM
+* Defend: ECM
+* Counter: ECM
 . *Ramming*
-* Defences: ECM
-* Counters: Mini-mines, Mines, Artillery
+* Defend: ECM
+* Counter: Mini-mines, Mines, Artillery
 . *Artillery*
-* Defences: ECM, Shields, Active
-* Counters: Mini-missiles, Missiles, Artillery
+* Defend: ECM, Shields, Actives
+* Counter: Mini-missiles, Missiles, Artillery
 . *Boarding*
-* Defences: ECM
-* Counters: Mini-mines, Mines, Artillery
+* Defend: ECM
+* Counter: Mini-mines, Mines, Artillery
 . *Grenades*
-* *Mini-missile (grenade)*
-** Defences: ECM, Shields, Active
-** Counters: Missiles, Artillery
-* *Mini-mine (grenade)*
-** Defences: Active
-** Counters: Missiles, Artillery
+* *Mini-missile*
+** Defend: ECM, Shields, Actives
+** Counter: Missiles, Artillery
+* *Mini-mine*
+** Defend: Actives
+** Counter: Missiles, Artillery
 . *Bombs*
-* *Missile (bomb)*
-** Defences: ECM, Active, Shields
-** Counters: --
-* *Mine (bomb)*
-** Defences: Active
-** Counters: --
+* *Missile*
+** Defend: ECM, Actives, Shields, Naval
+** Counter: --
+* *Mine*
+** Defend: Actives
+** Counter: --
 . *Naval Artillery*
-* Defences: ECM, Shields
-* Counters: Naval Artillery, Naval missiles
+* Defend: ECM, Shields
+* Counter: Naval Artillery, Missiles
