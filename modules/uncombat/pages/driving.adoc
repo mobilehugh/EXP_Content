@@ -320,7 +320,7 @@ Major damage to the speed system would reduce the vehicle’s speed to 60% of th
 The vehicle’s maximum speed of 30 h/u drops to 18 h/u.
 Vehicle system damage is cumulative.
 
-include::combat:partial$spacecraft_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount_web.adoc[]
 
 The Collision Wate Modifier should modify the extent of the damage.
 The referee may multiply the extent of damage roll by the multiplier.

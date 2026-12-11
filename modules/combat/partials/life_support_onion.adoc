@@ -1,4 +1,6 @@
 .*Life Support Onion*
+Each layer protects the layer below it until disabled.
+
 . Shields (if present)
 ** disabled at 10% or less
 . Armour
@@ -6,7 +8,10 @@
 . Hull
 ** disabled at 10% or less
 . Gravity
-** disable at <1% or less
+** disabled at 10% or less
 . Life Support
-** Vulnerable after 1-4 destroyed
-** Any further damage destroys it
+** disabled at 10% or less
+
+The ship's computer and organic crew require Life Support.
+Disabling Life Support removes their protection from exatmo.
+Disabling Life Support disables the vessel.

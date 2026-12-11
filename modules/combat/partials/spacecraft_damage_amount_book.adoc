@@ -1,0 +1,36 @@
+.*Extent of Damage Table*
+[width="75%",cols="^1,^2,^1",frame="all", stripes="even"]
+|===
+3+<|How severe a blow did the system receive?
+
+s|Roll 1d100
+s|Severity (DMG)
+s|Mult
+
+|01-10
+|Trivial (0%)
+|1
+
+|11-60
+|Minor (10%)
+|0.9
+
+|61-90
+|Major (40%)
+|0.6
+
+|91-99
+|Critical (70%)
+|0.3
+
+|>99
+|Cataclysmic (99%)
+|0.01
+
+s|Roll 1d100
+s|Severity
+s|Mult
+
+3+<|Adding HPS damage as a Damage Modifier is an optional rule.
+
+|===

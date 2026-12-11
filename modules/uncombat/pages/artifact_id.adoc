@@ -132,7 +132,7 @@ include::ROOT:partial$articulate.adoc[]
 The referee can announce arrival at this endpoint with horrible crunching noises or tragic beeping.
 The artifact suffers an artifact damage roll, and the persona returns to Start.
 
-include::combat:partial$spacecraft_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount_web.adoc[]
 
 Artifact damage requires the subtle intervention of the referee.
 Some artifacts just can’t be broken.

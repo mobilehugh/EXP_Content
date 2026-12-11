@@ -171,7 +171,7 @@ If the vehicle does not have the location generated the player can roll again, o
 The extent of damage is determined randomly and modified by the hit points of the damage delivered.
 Since vehicles and vehicle components don’t have HPS, they suffer reduced efficiency when damaged.
 
-include::combat:partial$spacecraft_damage_amount.adoc[]
+include::combat:partial$spacecraft_damage_amount_web.adoc[]
 
 === Force Bonus
 The extent of damage is modified upwards by the HPS of damage inflicted on the system.

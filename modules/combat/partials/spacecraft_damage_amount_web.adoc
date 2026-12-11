@@ -4,8 +4,8 @@
 4+<|How severe a blow did the system receive?
 
 s|Roll 1d100
-s|Descriptor
-s|Drop
+s|Severity
+s|Damage
 s|Multiplier
 
 |01-10
@@ -28,16 +28,16 @@ s|Multiplier
 |70%
 |0.3
 
-|100 or more
+|>99
 |Cataclysmic
 |99%
 |0.01
 
 s|Roll 1d100
-s|Descriptor
-s|Drop
+s|Severity
+s|Damage
 s|Multiplier
 
-4+<|Force bonus rules make cataclysmic system damage rolls more common.
+4+<|Adding HPS damage as a Damage Modifier is an optional rule.
 
 |===
