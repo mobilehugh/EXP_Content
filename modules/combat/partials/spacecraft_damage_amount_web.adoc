@@ -1,7 +1,7 @@
 .*Extent of Damage Table*
 [width="75%",cols="^1,^2,^2,^2",frame="all", stripes="even"]
 |===
-4+<|How severe a blow did the system receive?
+4+<|How severe is the damage?
 
 s|Roll 1d100
 s|Severity
@@ -38,6 +38,6 @@ s|Severity
 s|Damage
 s|Multiplier
 
-4+<|Adding HPS damage as a Damage Modifier is an optional rule.
+4+<|Adding HPS to roll is optional.
 
 |===

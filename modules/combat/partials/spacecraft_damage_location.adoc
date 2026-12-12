@@ -1,5 +1,5 @@
-.*Spacecraft Damage Location Table*
-[width="75%",cols="^1,<2,<2",frame="all", stripes="even"]
+.*Spacecraft System Damage Table*
+[width="75%",cols="^1,<1,<2",frame="all", stripes="even"]
 |===
 3+<|Damage report!
 
@@ -7,111 +7,111 @@ s|Roll 1d100
 s|Primary
 s|Secondary
 
-|01-11
-s|Hull
-|
+|01-04
+s|Life Support Onion
+|Shields
 
-|12-15
+|05-13
+|
+|Armour
+
+|14-18
+|
+|Hull
+
+|19-20
+|
+|Gravity
+
+|21
+|
+|Life Support
+
+|22
+s|Quarters
+|Bridge
+
+|23
+|
+|Rooms
+
+|24-27
 s|Drives
 |Inatmo
 
-|16-19
+|28-31
 |
 |Exatmo
 
-|20-23
+|32-35
 |
 |Special
 
-|24-28
+|36-40
 s|Fuel
-|Inatmo
-
-|29-33
-|
-|Exatmo
-
-|34-38
-|
-|Special
-
-|39-43
-|
 |Amount
 
-|44-48
+|41-45
 |
-|Consumption
+|Inatmo
 
-|49
+|46-55
+|
+|Exatmo
+
+|56-60
+|
+|Special
+
+|61
 s|Computer
 |Level
 
-|50-51
+|62-63
 |
-|Robot Control
+|Robots
 
-|52-53
+|64-65
 |
 |Software
 
-|54-60
-s|Cargo
-|
-
-|61-62
-s|Crew
-|
-
-|63
-s|Defences
-|Gravity
-
-|64-67
-|
-|Hull DEF
-
-|68-71
+|66-69
 |
 |ECM
 
-|72-75
-|
-|Shields
+|70-76
+s|Cargo
+|Storage
 
-|76-79
+|77-79
 |
-|Guns
+|Missiles
 
-|80-81
+|80-82
+s|Externals
+|ECM
+
+|83-85
 |
 |Actives
 
-|82-83
-s|Attacks
-|ECM
-
-|84-86
+|86-88
 |
-|Ramming
+|Guns
 
-|87-89
+|89-91
 |
 |Artillery
 
-|90-92
+|92-94
 |
 |Boarding
 
-|93-95
+|95-97
 |
-|Grenades
+|Mines
 
-|96-98
-|
-|Bombs
-
-|99
+|98-99
 |
 |Naval Artillery
 
