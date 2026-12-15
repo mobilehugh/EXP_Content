@@ -9,18 +9,18 @@ Other times these effects are from Offensive ECM impairing a targeted system.
 By the time you are here the attack roll, ECM roll, Defend actions, and systems like Shields or Actives have been decided.
 
 == Damage
-Every successful attack will damage a specific part of the Spacecraft (Location) a certain amount (Severity).
+Every successful attack will damage a specific part of the Spacecraft (System) a certain amount (Severity).
 As these damages accrue the spacecraft becomes weaker, and must eventually withdraw from battle.
 It would be unusual for a spacecraft to be destroyed outright, like in the movies, but it is not impossible.
 
 .*Spacecraft Damage*
 . xref:_severity[Damage Severity]
-. xref:_damage_location[Damage Location]
+. xref:_system[Damaged System]
 
 === Severity
 The Extent of Damage Table determines how badly the system is damaged.
 Spacecraft weapons inflict damage in HPS, but spacecraft do not have hit points.
-Damage inflicts a decrease in function to the location.
+Damage inflicts a decrease in function to the affected system.
 The extent of damage roll reduces the performance of onboard equipment.
 If an exatmo drive is reduced by 50% functionality, the spacecraft loses half its drive power.
 If the exatmo drive is damaged by 50% again, the new functionality would be 25%.
@@ -79,109 +79,148 @@ To gather any damage report info from an opponent requires a successful attack E
 Some referees will keep all spacecraft damage behind the screen and only letting players know a bit.
 Other groups will have the players keeping track of their own vessel’s demise.
 
-=== Crew
-Exatmo spacecraft combat is lethal.
-Personas are fleas perched on battling elephants, squashable at any moment.
-Players must be aware that spacecraft combat can kill personas in an instant.
-Personas caught in damaged locations will undoubtedly feel the ship’s pain as well.
-For example, if there is a mechanic repairing the exatmo drives when they are hit is at risk taking damage.
-Minor damage to a spacecraft may be lethal to the anthros, aliens and robots in the wrong place at the wrong time.
 
-Hull penetration is not the cause of persona damage.
-Destructive forces are communicated into the damage location by shock waves, debris, and energy leaks.
-Most persona damage is delivered when they throw themselves around as the camera shakes.
+== System
+The System Roll determines which of the spacecraft’s systems is affected by an attack.
+The damaged system in spacecraft combat is determined randomly.
+The damaged system is determined randomly because of spacecraft diversity, the chaos of combat maneuvers, and mystery juice.
+Spacecraft system damage is similar to system damage for robots and vehicles.
 
-Damage from a bomb or naval artillery will certainly annihilate any persona caught in the hit location.
-A direct hit from naval artillery to the crew’s quarters would end up with every persona dead.
-As the hull armour deteriorates, the risk to crew members increases.
-
-[discrete]
-=== Persona Damage Mitigation by Hull Armour
-.HPS Damage = Attack HPS - (Hull DEF / 10)
-****
-110 HPS of damage against a Hull DEF of 800 would deliver 30 HPS of damage to personas.
-****
-
-
-== Location
-Damage location indicates which of the spacecraft’s systems is targeted by an attack.
-Damage location in spacecraft combat is entirely random.
-The damage location is random because of spacecraft diversity, the chaos of combat maneuvers, and mystery juice.
-Spacecraft damage is similar to damage location for robots and vehicles.
-
-The damage location is not the same as a hit location.
+The damaged system is not necessarily at the hit location.
 Power surges, electric disruptions, shields, and ship structure send damage anywhere in the spacecraft.
-Even a spacecraft that is immobilized cannot have damage locations chosen.
-Automatic hitting does not affect damage location.
+The damaged system cannot be chosen even when the spacecraft is immobilized.
+Automatic hitting does not affect which system is damaged.
 
 include::combat:partial$spacecraft_damage_location.adoc[]
 
+=== System Missing
+A spacecraft may not have the system rolled.
+The system may have never existed on the spacecraft.
+For example, a spacecraft may not have a special drive system.
 
-Damage to the interior of the ship does not necessarily indicate hull damage.
-Power surges, from one point to another can account for random damage locations.
-Keep in mind the Life Support Protective Onion when inflicting damage on spacecraft.
+There are several approaches to missing systems.
+The player can simply roll again to find a different system.
+The referee can move the damage to another system within the same primary group.
+For example, a hit on the special drives becomes a hit on the exatmo drives.
+
+In the case of a previously destroyed system, the attack falls on useless space junk.
+A system is destroyed when its function is <1%.
+
+=== Life Support Onion
+The life support onion is an integrated collection of systems that protect organic, and inorganic, life on spacecraft.
+Armour, Hull, Gravity and Life Support are inexorably connected and layered to protect Life Support.
+This will include Shields if the spacecraft has shields.
+
+Any damage that lands within the life Support Onion is protected to the working layer above it.
+For example, major damgage to Life Support would move all the way up to Armour if Armour is still is still intact.
+Only once the layer above is disabled can the layer below be damaged.
+This is the only spacecraft system that functions like this.
+
+The Life Support Onion does __not__ protect the entire spacecraft from damage.
+If the Drives are hit for damage and the Life Support Onion is intact then the drives are damage, and Life Support remains intact around that system.
 
 include::combat:partial$life_support_onion.adoc[]
 
-=== Hull
-The hull is an integral component of the life support and gravity systems.
-The hull helps contain the atmosphere generated by the life support system.
-The hull also acts as the substrate for the gravity system.
-Hull, life support and gravity are intimately integrated.
+=== Actives
+When damaged this automated defensive system drops the success portion of the xref:combat:combat_and_spacecraft_weapons.adoc#_actives_success_roll_target[Actives Success Roll Target,window=_blank, rel="noopener noreferrer"].
+Consider an undamaged lazer matrix active defence with a success of 72 calculated from it's computer, drives and skills.
+This intact system would require 28, or higher, be rolled by the player to successfully thwart an incoming missile attack.
+If Actives are at 50% effectiveness (major damage) the success portion becomes 36 and the player must meet, or beat, 64 to thwart a missile attack.
+As the spacecraft's computer and drives are damaged the actives become less effective even if they are undamaged.
+At 10% or less function Actives are disabled.
 
-==== Hull as Armour
-The hull cannot take damage until the ship’s Armour (Hull DEF) has been disabled.
-The defence values of hulls are very high.
-The average Defence of a spacecraft’s hull is 1100.
+Actives can look after themselves.
+The Actives system gets 1 chance to stop an attack from damaging it.
+This self-defence is an automatic Defend regardless of recent activity.
 
-The hull’s Defence decreases as it takes damage.
-If a mini-mine explodes against the hull and delivers 75 HPS of damage, the hull Defence decreases by 75.
-The hull Defence can absorb massive amounts of damage, protecting the systems below.
+=== Armour
+The armour of the spacecraft is protected afforded it beyong the Hull.
+Consider Hull the chassis and the armour is attached to, and integrated with.
+Armour is part of the Life Support Onion and cannot be damaged until Shields are disabled.
 
-Reducing Defence to 420 (or less) disables the hull’s Defence.
-Disabling Defence allows damage to pass directly to the hull or the contents below it.
-Record Hull DEF as 420; it cannot fall further, but the hull is now vulnerable to damage.
+Damage to Armour reduces it Defence.
+So Armour with a Defence of 900 that suffers Minor Severity Damage (10%) would now have a Defence of 810.
+When Armour is reduced to 420 it is disabled and the Hull is exposed to damage.
 
-include::combat:partial$life_support_onion.adoc[]
+=== Artillery
+As artillery is damaged it first loses its Targeting (Attack Roll) and then its lethality (Damage Roll).
+For play efficiency it is fine to reduce Targeting and Lethality simultaneously.
+If a lazer artillery has an Attack Roll bonus of +400, it would be reduced to +200 at 50% damage.
+This decrease occurs regardless of the computer level, gunnery programs, or gunnery crew.
+At 50% efficiency a damage roll of 80 HPS would be reduced to 40 HPS.
 
-==== Hull Compromise
-Hull only becomes a damage location once the Hull Defence is exhausted.
-The hull begins to fail like any other system on the spacecraft.
-The hull is disabled once its remaining function is 10% or less.
-The hull is destroyed once the level of function drops below 1%.
+Artillery will likely become ineffective before it is completely disabled.
+If the Targeting drops below +50 the artillery is disabled and can no longer fire.
+Keep in mind that computer damage also decreases artillery targeting.
+So artillery can be disabled if the computer becomes disabled.
 
-When the hull has been disabled or destroyed, further hull damage applies to another ship system.
-If a player rolls a disabled hull as her damage location, she must roll again to determine which system is affected.
-For example, she could hit the exatmo drives through the compromised hull.
+If Artillery is destroyed in a single attack it may explode within the spacecraft.
+This is bad luck.
+To determine if autodetonation on destruction occurs the player manning the artillery must lose a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+Autodestructing artillery makes Damage Roll on a random system within the spacecraft.
+It is considered plot positive to have a referee persona enemy spacecraft always autodestruct it's artillery.
 
-A disabled hull (1% to 10% function) represents a manageable escape of its inatmo contents.
-A destroyed hull (<1%) represents an unmanageable escape of its inatmo contents.
-Both of these hull compromises allow for usual evacuation procedures for the area.
-Explosive decompression is a separate consequence of a sudden hull breach.
-Reducing hull function below 1% does not automatically cause explosive decompression.
-Explosive decompression is lethal to personas and equipment in the damaged location.
+=== Boarding
+When boarding is damaged the specialized equipment that allows the spacecraft to connect has been damaged.
+As Boarding is damaged the success portion of the xref:combat:combat_and_spacecraft_weapons.adoc#_boarding_pilot_roll[Boarding Pilot Roll,window=_blank, rel="noopener noreferrer"] decreases.
+The success portion of the roll is determined by Pilot Skill and Computer Level, in this case let's make it 66.
+This would give the player a target roll of 34 to successfully connect for Boarding.
+At 50% damage to the Boarding system the success portion would be reduced to 33, and the target roll would increase to 67.
 
-The ship can partition off a damaged location using its automated bulkheads.
-Naval architecture does not recommend open-concept spacecraft.
-The personas can repair a disabled hull during combat.
-Life support and gravity systems will replenish repaired hull locations.
-Repairing a hull section does not restore its Defence.
-The personas cannot repair a destroyed hull during combat.
+Boarding is disabled when it is at 10%, or less, effectiveness.
+At this point the spacecraft can no longer use Boarding as an offensive system.
+The airlock used for boarding will likely still function, and congenial connections are still possible.
+Disabled, or damaged Boarding has no effect on the Ramming offensive system.
+
+Keep in mind that damage to the computer will also decrease the effectiveness of Boarding, but that does not reflect damage to the Boarding system.
+
+=== Bridge
+Damage to Bridge portion of the spacecraft's Quarters indicates that damage has been delivered to the systems and crew in those quarters.
+The Bridge will be disabled if it's efficiency is reduced to 10% or less.
+This would be considered a victory condition and the spacecraft would cease combat operations (and prepare for boarding).
+
+The greater question is whether the personas on the bridge are also damaged by the attack?
+A single artillery strike to the Bridge could easily annihilate an entire expedition.
+While this does reflect the dangers of spacecraft combat it is not a very plotful decision.
+If Life Support and Gravity are still intact it is recomended that Bridge damage be "referred" damage.
+Referred damage destroys the systems without delivering the full damage force to the personas in that location.
+This will allow for the dramatic sciency fiction trope of the crew being harmlessly tossed about while the Bridge systems shoot sparks all over.
+
+
+=== Computer
+Direct damage to the computer is rare and devastating.
+This means that the entire life support onion has been bypassed and the ship's computer has been harmed.
+Most often this will be due to "referred" damage from another system accidentally transferring damage to the computer.
+
+Computer damage impairs nearly every function of the spacecraft.
+If a level 6 computer suffers 40% damage, it retains 60% function: 6 x 0.6 = 3.6 effective levels before rounding.
+Regular rounding rules should apply, and the new computer level would be 4.
+ECM, boarding, defences, ramming, targeting are all impaired by this decrease in function.
+
+A disabled ship’s computer puts everything into a non-functional hibernation state.
+Personas may try to operate a ship with a disabled computer manually.
+Usually, a destroyed ship’s computer leads to an immobilized hulk drifting towards the nearest star.
+
+The ship’s computer is not part of the life support onion.
+Gravity and life support remain operational in the face of a disabled or destroyed ship’s computer.
+
 
 === Drives
 Drives are the whole point of the spacecraft.
 The higher the drive level, the better the spacecraft.
 The extent of damage inflicted reduces drive levels.
 If a level 10 exatmo takes major damage (40% reduction), it becomes a level 6 drive.
-Drive damage is cumulative.
 
-==== Inatmo Drive Damage
+If a drive does not exist then the next drive up the Spacecraft System Damage Table is affected.
+So if there is no Special Drive the Exatmo Drive has been damaged.
+
+==== Inatmo
 Reduce the drive level of the in atmosphere drive by the percentage indicated.
 This system is disabled when its remaining function is 10% or less.
 A ship with a disabled inatmo drive cannot maneuver in the atmosphere of a planet.
 The pilot may beach the ship planetside or remain in orbit until repaired.
 
-==== Exatmo Drive Damage
+==== Exatmo
 A damaged exatmo drive will have its drive level reduced by the percentage indicated.
 Exatmo drives are disabled when their remaining function is 10% or less.
 The exatmo drives are the ship’s combat drives.
@@ -194,25 +233,27 @@ Damage to the exatmo drives also impairs these ancillary functions.
 Exatmo drives are not affected by exposure exatmo.
 However, personas running the drives can be.
 
-==== Special Drive Damage
+==== Special
 Reduce the drive level of the special drive by the percentage indicated.
 A disabled special drive keeps the spacecraft from making any long voyages.
 Special drives are so delicate they resemble a life form.
 Exatmo is very unhealthy for a special drive.
 
+=== ECM
+Any damage to ECM reduces it's function by the percentage of damage.
+So ECM at 50% will have 50% of the ECM benefits whether it is offensive or defensive ECM.
+There is a differentiation between External and Computer ECM damage.
+
+If the ECM is damaged via a Computer ECM roll it may be repaired from within the spacecraft.
+If the ECM is damaged by and Externals ECM roll it can only be repaired via a walk in exatmo.
+This means that Externals ECM damage cannot be repaired during spacecraft combat.
+
 === Fuel
-Damage to the fuel system represents the drive’s inability to access the necessary fuel to function.
-Disabling fuel systems can disable a particular drive or all drives.
-Sometimes the fuel itself is destroyed or lost in space.
-Other times the fuel is still present but cannot be accessed.
-During combat, there is no difference.
+Damage to the Fuel System is divided into two parts.
+If the amount of fuel is damaged the ship has both lost and lost access to that fuel amount.
+This has no effect on the function of the Drives unless the ship runs out of fuel.
 
-When a specific fuel system is disabled or destroyed, then that specific __drive__ is disabled.
-A fuel system will continue to deliver adequate fuel for the drive to function until it is disabled.
-The drive is not damaged, but it cannot work without fuel.
-In the case of exatmo drives, this is a victory condition.
-
-==== Storage
+==== Amount
 The spacecraft’s total fuel storage is damaged.
 Fuel storage damage indicates a loss of actual fuel
 The global fuel loss is non-denominational as all drives access the same fuel type.
@@ -228,232 +269,92 @@ Combat maneuvers burn fuel at the rate of 1 week per turn of spacecraft combat.
 So the spacecraft can now only fuel 24 turns of space combat before dropping out.
 Running out of fuel for combat is a victory condition.
 
-==== Consumption
-Consumption damage impairs the system that divides fuel between the drives.
-The fuel is intact, the drives are intact, and the fuel system is intact.
-All fuel systems drop by the extent of damage, but no fuel is lost.
-Unless destroyed in combat, the consumption system is repairable.
+==== Drive Fuels
+When the fuel of a specific drive is damaged that drive's fuel access system has been damaged.
+This does not alter to total amount of fuel on the spacecraft.
 
-=== Computer
-The computer is the spacecraft, and the spacecraft is the computer.
-The ship’s computer is the most important and most delicate system on the spacecraft.
-Computer damage impairs nearly every function of the spacecraft.
-If a level 6 computer suffers 40% damage, it retains 60% function: 6 * 0.6 = 3.6 effective levels before rounding.
-Regular rounding rules should apply, and the new computer level would be 4.
-ECM, boarding, defences, ramming, targeting are all impaired by this decrease in function.
+When a drive's fuel system is disabled (10% or less) that drive is also disabled.
+So if the Inatmo Fuel is disabled that spacecraft cannot fly inside an atmosphere.
+The inatmo drive is fine.
+The fuel amount is fine, but pipes and technomagical connectors between the fuel and the drive are disabled.
+If examtmo drives become fuel choked that is a victory condition.
 
-A disabled ship’s computer puts everything into a non-functional hibernation state.
-Personas may try to operate a ship with a disabled computer manually.
-Usually, a destroyed ship’s computer leads to an immobilized hulk drifting towards the nearest star.
+If the drive type is missing (not present or disabled) the next drive up the Spacecraft System Damage Table is damaged.
 
-The ship’s computer is not part of the life support onion.
-Gravity and life support remain operational in the face of a disabled or destroyed ship’s computer.
-
-==== Robots
-The ship’s robots cease to function or follow the computer’s commands.
-The computer loses control of robots by the percentage indicated.
-The ship’s control over the robot is damaged.
-The robot is not damaged at all.
-Robots will perform gunnery skills, or veterinary care, at a reduced skill level.
-Mechanics can try and get the robots functioning through priority commands or robot overrides.
-
-If robot control is disabled or destroyed, the robots stop functioning altogether.
-It would be more fun the robots acquired free will with their newfound freedom.
-Robot self-awareness could range from irritating behaviours to a well-deserved robot mutiny.
-
-==== Software
-While the computer level remains intact, its software loses function.
-Ship software has both hardware and software components representing a tight integration with the ship.
-
-The decrease in function is not only programming data but essential peripherals and sensors as well.
-Software damage does not affect the computer level or ECM.
-Only the extra software packages are damaged.
-For example, crew replacement software damage may remove the ship’s galley and cook.
-The software packages can be reduced in effectiveness or simply disabled.
-Players should be able to choose which software packages are lost.
-They may wish to preserve astrogation or gunnery over the entertainment system.
-
-=== Cargo
-The cargo hold and any elements related to cargo are damaged.
-Cargo elements include storage capacity, contents, airlocks, cargo locks and more.
-Contents include any cargo or personas in the cargo bay.
-
-Major (decrease by 40%) damage from an attack delivering 42 HPS in damage hits the cargo bay.
-The cargo airlock can only open to 60% of the previous opening.
-All personas in the cargo area would take 42 HPS in damage.
-The damage would reduce the value of the Profulcinating Hygromodulators (TM) to 60% of previous.
-
-=== Crew
-Crew quarters damage is the most dangerous of all the damage locations.
-Crew damage includes the crew’s quarters and all crew presently within it.
-Crew damage is the expedition killer of spacecraft combat.
-
-Apart from the hapless crew in their quarters, the decrease in function reduces berths, food production, hygiene facilities, and entertainment.
-For example, the number of televid channels may decrease from 100 to a mere 60.
-
-=== Defensive Systems
-Damage to defences reduces the effectiveness of the defensive system by the percentage indicated.
-The defences decrease in effectiveness the same as any other damaged system.
-
-==== Life Support Onion
-Before damaging life support, the outer layers of the onion must be disabled or destroyed.
-The outermost layer of the onion is the ship’s shields.
-If the ship does not have shields, the outermost layer of the onion is the hull Defence.
-The hull Defence must fail before the hull can be damaged.
-The hull must fail before gravity control can be damaged.
-Gravity control must fail before life support can be damaged.
-
-include::combat:partial$life_support_onion.adoc[]
-
-==== Life Support
-Life support keeps the personas comfy and alive within the spaceship.
-Life support does not appear on the Spacecraft System Damage Table.
-Life support is the most critical defence on a spacecraft.
-Attacks cannot damage life support without first peeling back the life support onion.
-A spacecraft must lose its shields, hull armour, hull and gravity before attacks can damage life support.
-Attacks must destroy gravity control before life support is vulnerable.
-Life support suffers damage the same as any other system once the onion is disabled.
-
-==== Gravity
+=== Gravity
 Gravity control maintains life-saving, plot convenient gravity throughout the spacecraft.
-Gravity cannot be damaged before the ship’s hull is disabled.
-Until the hull is disabled, the damage location of gravity control moves to the highest level of the life support onion.
+Gravity is part of the Life Support Onion and cannot be damaged before the spacecraft's Hull is disabled (10%, or less).
+Until the Hull is disabled, damage to the Gravity system moves to the highest level of the Life Support Onion.
 
 The effectiveness of gravity control drops by the percentage indicated by the extent of damage roll.
-Ineffective gravity control can lead to inconvenient ZOG, space sickness, and difficulty performing tasks.
-If gravity control drops to less than 30%, the ship cannot safely make combat maneuvers.
-Losing gravity is a victory condition.
+A 50% decrease in function of the Gravity System can lead to inconvenient ZOG, space sickness, and difficulty performing tasks.
+Gravity is considered disabled if it drops to 10%, or less.
+However, if the Gravity System is at 30%, or less, the Exatmo Drives shut down and this is a victory condition.
 
-[[_hull_defence_rating]]
-==== Hull Defence
-The hull Defence represents the hardening of the space ship’s hull to prevent combat damage.
-Hull Defence is part of the life support onion, and unless the spacecraft has shields, hull armour is the outermost layer.
-Until the shields are disabled, the damage location of hull armour moves to the ship’s shields.
-
-NOTE: *Hull DEF, Armour, and Defence are interchangeable and separate from Hull.*
-
-Defence is an amalgam of many factors.
-Structurally it includes hull strength, combat hardening, and combat alterations.
-Tactically is includes the ship’s computer, ECM and drives.
-
-==== Calculating Armour Damage
-Sadly there are two ways to calculate the extent of damage to Defence.
-The first simply uses the standard extent of damage drop in effectiveness.
-An 800 Defence that takes major damage (40% damage) drops to 480.
-The lowest a spacecraft’s Defence can get is 420.
-Once Defence is 420, the hull is vulnerable to attack.
-
-The second is more complicated but allows Defence to last a bit longer.
-The drop in efficiency only affects the portion of Defence that is above 400.
-An 800 Defence would only drop the efficiency of the top 400 points of Defence.
-So a vessel with a Defence of 800 taking major damage would have a new DEF of 640.
-Once Defence is 420, the hull is vulnerable to attack.
-
-==== ECM
-Defensive ECM becomes reduced by the percentage indicated by the extent of damage.
-ECM is a bit more resilient than other spacecraft systems.
-Damaged defensive ECM can still function fully as attack ECM.
-If the space vessel has two ECM systems, the attack ECM can replace the damaged defensive ECM, and the defence ECM can replace the damaged attack ECM.
-
-==== Shields
-Shields are the technomagical standard that indicates the health of a spacecraft.
-The shields’ effectiveness drops by the percentage indicated on the extent of damage roll.
-Shields are immune to damage bonuses on the Extent of Damage Table.
-If a shield could absorb 400 HPS damage and has sustained major damage (40% lost, 60% remaining), it would only be able to absorb 240 HPS per attack until repaired.
-The shield is disabled at 10% or less of its capacity, and attacks on the shield move to the Hull DEF.
-
-==== Guns
+=== Guns
 Gun damage represents damage to the airlock defence guns.
 The gun’s range and damage drop by the extent of damage indicated.
 So an airlock gun that sustained major damage (40% damage) would have its range reduced by 40%, and each damage roll reduced by 40%.
 A gun with a range of 100 hexes would now have a range of 60 hexes.
 Every damage roll would be multiplied by 0.6.
-A disabled gun stops working.
+An airlock Gun System is disabled at 10%, or less, however it may become useless long before that.
 
-==== Actives
-Actives can look after themselves.
-The Actives system gets 1 chance to stop an attack from damaging it.
-This self-defence is an automatic Defend regardless of recent activity.
-Depleted Actives cannot defend themselves.
-The Actives system has its effectiveness reduced by the percentage indicated by the extent of damage.
+=== Hull
+Hull is part of the Life Support Onion and cannot be damaged before the Armour is disabled (DEF 420, or less).
+The Hull System is protected by the Armour, and functions like a chassis for the spacecraft.
+The Armour, Gravity and Life Support Systems are intimately integrated with the Hull.
+If present, Shields are part of this onion as well.
 
-=== Offensive Systems
-This indicates some part of the vessel’s attack system has received damage
+If the Hull is disable (10%, or less) the spacecraft's Gravity System becomes vulnerable to damage.
+A disabled Hull System is *not* leaking precious atmosphere or suffering decompression.
+Both Gravity and Life Support Systems need to be damaged before things get __leaky__.
+A disabled Hull System can be repaired during combat, but a Destroyed Hull System cannot.
+
+If the Hull System is destroyed (<1% function) dramatic things could happen to make the plot interesting.
+However, Gravity and Life Support will keep things from squirting into exatmo.
+If you want an exciting case of Explosive Decompression see Life Support below.
+
+=== Life Support
+Life Support keeps the personas comfy and alive within the spacecraft.
+Life Support is part of the Life Support Onion and only after the Gravity System is disabled (10%, or less) can Life Support be damaged.
+In almost all cases victory conditions are met before Life Support is damaged.
+If the Hull, Gravity and Life Support are simultaneously Destroyed (like from Naval Artillery) Explosive Decompression could be on the menu.
+
+=== Mines
+Both Mines and Mini-mines are kept externally and damage to the Externals can damage either system.
+If a spacecraft has both Mines (bombs) and Mini-mines (grenades) the bomb version will be damaged first.
+
+Mines and Mini-mines suffer damage in the same fashion.
+The decrease in efficiency decreases the number deployed and value of the Attack Roll made by the player.
+So 50% damage to a Mini-mine System that could deploy 8 mini-mines would drop to 4 mini-mines and 1/2 the Attack Roll.
+A Mine or Mini-mine system is disabled at 10% or less function.
+However they may become useless long before they are disabled.
+
+If a Mine System (bomb) is destroyed in 1 attack there is a chance of autodetonation.
+To determine if autodetonation on destruction occurs the player deploying the mines must lose a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+Autodestructing mines make 1 Damage Roll on a random system within the spacecraft.
+It is considered plot positive to have a referee persona enemy spacecraft always autodestruct it's mines.
+
+=== Missiles
+Both Missiles (bombs) and Mini-missiles (grenades) are stored and launched from within the Cargo hold of the spacecraft.
+If a spacecraft has both Missiles (bombs) and Mini-missiles (grenades) the bomb version will be damaged first.
+
+Missiles and Mini-missiles suffer damage in the same fashion.
+The decrease in efficiency decreases the number deployed and value of the Attack Roll made by the player.
+So 50% damage to a Mini-mine System that could deploy 8 mini-missiles would drop to 4 mini-missiles and 1/2 the Attack Roll.
+A Mine or Mini-mine system is disabled at 10% or less function.
+However they may become useless long before they are disabled.
+
+Missiles do not autodetonate if they are destroyed in 1 attack.
 
 
-==== ECM
-Attack ECM effectiveness drops by the percentage indicated by the extent of damage.
-Attack ECM and Defence ECM are calculated separately.
-So a destroyed Attack ECM may still have decent Defensive ECM capacity.
 
-==== Ramming
-Ramming success drops by the percentage indicated by the extent of damage.
-The physical plant, sensors, and machinery of ramming become damaged.
 
-Calculating this reduction in ramming effectiveness is a pain in the butt.
-The player must make a successful pilot roll for a successful ramming attack.
-Does one reduce the player’s die roll by the extent of damage?
-Does one increase the value that the player needs to beat?
-Since ramming is such a blunt instrument, this referee prefers to ignore the graduated drop.
-Ramming is either working or disabled.
 
-If the Ramming system is disabled, this spacecraft may no longer ram.
-A spacecraft with disabled ramming capacity may still use the Boarding attack.
 
-==== Artillery
-The artillery drops its range, and HPS damage by the extent of damage indicated.
-Major damage drops the artillery to 60% of its previous effectiveness.
-The artillery’s range decreases from 500 to 300 hexes.
-The artillery’s area of effect decreases from 20 to 12 hexes.
-Every damage roll would be multiplied by 0.6.
-Disabled artillery stops working.
 
-Destroyed artillery may explode inside the spacecraft.
-Whether the artillery battery explodes in the ship or not should be decided by plot and a sphincter roll.
-An artillery explosion inside the ship delivers 1 location damage roll to the ship.
-
-==== Boarding
-Boarding success drops by the percentage indicated by the extent of damage.
-The physical plant, sensors, and machinery of boarding become damaged.
-
-Calculating the reduction in boarding effectiveness is a pain in the butt.
-The player must make a successful pilot roll for a successful boarding attack.
-Does one reduce the player’s die roll by the extent of damage?
-Does one increase the target roll that the player needs to beat?
-Often it is easier just to accept boarding is either operational or disabled.
-
-If the Boarding system is disabled, this spacecraft may no longer board.
-A spacecraft with a disabled boarding capacity may still use the Ramming attack.
-
-==== Grenades
-The number of grenade attacks drops by the amount indicated by the extent of damage.
-This reduction in function impacts both mini-missiles and mini-mines.
-The damage impairs the guidance systems and connectivity to the ship’s computer.
-
-The extent of damage decreases the number of mini-missiles and mini-mines deployable per turn.
-For example, a grenade system reduced to 60% could only drop six mini-mines instead of 10.
-
-Destroyed grenades may explode inside the spacecraft.
-Whether the grenade system explodes in the ship or not should be decided by plot and a sphincter roll.
-A grenade detonation inside the ship delivers 1 location damage roll to the ship.
-
-==== Bombs
-The number of bomb attacks drops by the amount indicated by the extent of damage.
-This reduction in function impacts both missiles and mines.
-The damage impairs the guidance systems and connectivity to the ship’s computer.
-
-The extent of damage decreases the number of missiles and mines deployable per turn.
-For example, a bomb system reduced to 60% could only drop 6 mines instead of 10.
-
-Destroyed bomb systems may explode inside the spacecraft.
-Whether the bomb system explodes in the ship or not should be decided by plot and a sphincter roll.
-A bomb detonation inside the ship delivers 2 location damage rolls to the vessel.
-
-The bomb delivery system is hardened for combat and is difficult to destroy.
-There are no damage bonuses awarded on the Extent of Damage Table for the bomb delivery system.
-
-==== Naval Artillery
-The naval artillery drops its range, and HPS damage by the extent of damage indicated.
+=== Naval Artillery
+The Naval Artillery System drops its range, and HPS damage by the extent of damage indicated.
 Major damage drops naval artillery to 60% of its previous effectiveness.
 The artillery’s range decreases from 15000 to 9000 hexes.
 The artillery’s area of effect decreases from 200 to 120 hexes.
@@ -467,15 +368,58 @@ Detonated naval artillery will inflict 3 damage rolls on itself.
 The naval artillery system is hardened for combat and is difficult to destroy.
 There are no damage bonuses awarded on the Extent of Damage Table for naval artillery.
 
-=== Location Not Found
-A spacecraft may not have the damage location rolled.
-The damage location may have never existed on the spacecraft.
-For example, a spacecraft may not have a special drive damage location.
+=== Robots
+The ship’s robots cease to function or follow the computer’s commands.
+The computer loses control of robots by the percentage indicated.
+The ship’s control over the robot is damaged.
+The robot is not damaged at all.
+Robots will perform gunnery skills, or veterinary care, at a reduced skill level.
+Mechanics can try and get the robots functioning through priority commands or robot overrides.
 
-There are several approaches to missing damage locations.
-The player can simply roll again to find a different damage location.
-The referee can move the damage location within the general damage location.
-For example, a hit on the special drives becomes a hit on the exatmo drives.
+If robot control is disabled or destroyed, the robots stop functioning altogether.
+It would be more fun the robots acquired free will with their newfound freedom.
+Robot self-awareness could range from irritating behaviours to a well-deserved robot mutiny.
 
-In the case of a previously destroyed location, the attack falls on useless space junk.
-A system is destroyed when its function is <1%.
+=== Software
+While the computer level remains intact, its software loses function.
+Ship software has both hardware and software components representing a tight integration with the ship.
+
+The decrease in function is not only programming data but essential peripherals and sensors as well.
+Software damage does not affect the computer level or ECM.
+Only the extra software packages are damaged.
+For example, crew replacement software damage may remove the ship’s galley and cook.
+The software packages can be reduced in effectiveness or simply disabled.
+Players should be able to choose which software packages are lost.
+They may wish to preserve astrogation or gunnery over the entertainment system.
+
+
+=== Rooms
+Crew quarters damage is the most dangerous of all the system damage results.
+Crew damage includes the crew’s quarters and all crew presently within it.
+Crew damage is the expedition killer of spacecraft combat.
+
+Apart from the hapless crew in their quarters, the decrease in function reduces berths, food production, hygiene facilities, and entertainment.
+For example, the number of televid channels may decrease from 100 to a mere 60.
+
+
+=== Shields
+Shields are the technomagical standard that indicates the health of a spacecraft.
+The shields’ effectiveness drops by the percentage indicated on the extent of damage roll.
+Shields are immune to damage bonuses on the Extent of Damage Table.
+If a shield could absorb 400 HPS damage and has sustained major damage (40% lost, 60% remaining), it would only be able to absorb 240 HPS per attack until repaired.
+The shield is disabled at 10% or less of its capacity, and attacks on the shield move to the Hull DEF.
+
+
+
+=== Storage
+Cargo Storage damage effects elements in the spacecraft's hold.
+Storage elements include capacity, contents, airlocks, cargo locks and loading equipment.
+Contents includes actual stored cargo and possibly crew in cargo storage.
+
+Let's consider a spacecraft with 50 Tonnes of storage capacity, with 100k worth of Profulcinating Hygromodulators (TM), and Cargo Airlock.
+If it were to be reduced to 25% capacity by a
+
+If Storage is reduced to 30% capacity it's storage capacity would be reduced to 15 tonnes, cargo value to 30K and the Cargo Airlock could only open 1/3 of previous.
+Personas hiding out in the cargo hold should not be damaged if the Life Support Onion is in place.
+They may find themselves covered in debris and severely rattled.
+Cold storage is unaffacted by Cargo Storage damage.

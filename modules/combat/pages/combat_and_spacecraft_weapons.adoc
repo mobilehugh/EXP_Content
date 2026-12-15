@@ -106,8 +106,8 @@ Lashing involves attaching to the target ship and boarding through the breached 
 
 Ramming damages both the ramming and rammed vessels.
 Hull breach success is automatic and takes 0-3 (1d4 - 1) combat turns.
-The Damage Location Roll also indicates where the attacking ship will breach the hull.
-For example, if the damage location is the target ship’s drives, the boarding party will enter the vessel at the drives.
+The System Roll also indicates where the attacking ship will breach the hull.
+For example, if the damaged system is the target ship’s drives, the boarding party will enter the vessel at the drives.
 
 .*Ramming Checklist*
 . Ramming Attempts
@@ -155,7 +155,7 @@ This can lead to damage, boarding opportunities or mutual assured destruction.
 [[_ramming_success_target]]
 .*Ramming Pilot Roll*
 * *100 - (12% + pilot level) x computer level*
-** success = (12 + pilot 3) x comp 6 = 15 * 6 = 90
+** success = (12 + pilot 3) x comp 6 = 15 x 6 = 90
 ** target = 100 - success = 10.
 ** Player must roll 10 or higher to ram.
 
@@ -174,13 +174,13 @@ The target ship can also just __ignore__ the attacker and prepare for boarding o
 
 === Success
 A successful pilot roll indicates that the attacker has successfully smashed into the other spacecraft.
-The attacker rolls the hit location on the target spacecraft.
+The attacker rolls to determine the damaged system on the target spacecraft.
 This will determine what gets damaged by the ram.
 
 Ram location is randomly determined as both ships are writhing at nearly light speed.
 The ram location determines where the ram connects.
 This location determines vessel damage or boarding location.
-How to determine the location of a successful ram jump to xref:combat:combat_and_spacecraft_damages.adoc#_damage_location[Damage Location,window=_blank].
+To determine which system a successful ram damages, jump to xref:combat:combat_and_spacecraft_damages.adoc#_system[Damaged System,window=_blank, rel="noopener noreferrer"].
 
 A successful ram precludes further ramming in that combat turn.
 While the attacker may get many attempts to ram they can only enjoy one success.
@@ -253,9 +253,10 @@ If the number of boarding attempts is less than 1 the vessel *CANNOT* board.
 Boarding is slightly more difficult than Ramming.
 Therefore the chance of success is lower.
 
+[[_boarding_pilot_roll]]
 .*Boarding Pilot Roll*
 * *100 - (8% + pilot level) x computer level*
-** success = (8 + pilot 3) x comp 6 = 11 * 6 = 66
+** success = (8 + pilot 3) x comp 6 = 11 x 6 = 66
 ** target = 100 - success = 34.
 ** Player must roll 34 or higher to board.
 
