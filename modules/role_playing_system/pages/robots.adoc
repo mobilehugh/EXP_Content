@@ -173,7 +173,7 @@ An expendable combot may resemble her fabricator type, but there is no question 
 * Peripherals: 
 ** 1 Basic Peripheral
 ** 1 Offensive Table 1
-* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_expendable_combot[Expendable Combot,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_expendable_c_e[Expendable Combot,window=_blank, rel="noopener noreferrer"].
 
 === Combot Defensive
 Defensive combots defend positions from enemy attack. 
@@ -186,7 +186,7 @@ They are naturally protective of geographical spaces and fellow personas.
 * Peripherals: 
 ** Choose from Fortify, Intruder Detection, Anti-Anti-Detection Detector, or Weapon Identification.
 ** 2 Defensive Peripherals
-* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_defensive_combot[Defensive Combot,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_defensive_c_d[Defensive Combot,window=_blank, rel="noopener noreferrer"].
 
 === Combot Light Offensive
 Light offensive combots are attack drones.
@@ -201,7 +201,7 @@ Light combots are tactical machines and are not considered expendable.
 * Peripherals:
 ** 1 Defensive Peripheral
 ** 1 Offensive Peripheral Table 2.
-* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_light_offensive_combot[Light Combot,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_light_offensive_c_l[Light Combot,window=_blank, rel="noopener noreferrer"].
 
 === Combot Heavy Offensive
 The heavy offensive combot is the beast of the robot world.
@@ -220,7 +220,7 @@ The heavy combot will sport some heavy weapons like a bomb, artillery or missile
 ** 1 Offensive Peripheral Table 2
 ** 1 Offensive Peripheral Table 3
 ** 1 Offensive Peripheral Table 4
-* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_heavy_offensive_combot[Heavy Combot,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_heavy_offensive_c_h[Heavy Combot,window=_blank, rel="noopener noreferrer"].
 
 // todo revisit the combot peripheral applications
 
@@ -255,7 +255,7 @@ Extraplanetary exobots explore new and unknown worlds.
 ** Choose from Long Range Communication, Photography (all spectrum), Language Comprehension, or Identify Intelligence 
 ** Choose from Atmospheric Analysis, Poison Detection, Radiation Detection, Mineral Identification,Sample Collection or Map terrain
 ** 1 Defensive Peripheral
-* To read the complete owner’s manual, jump to xref:robots:series_exploration.adoc#_extraplanetary_exploration_robot[Exatmo Explorations,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_exploration.adoc#_extraplanetary_e_x[Exatmo Explorations,window=_blank, rel="noopener noreferrer"].
 
 === Exploration Planetary
 Exploration robots are fabricated to map, search, explore, catalogue, and record everything. 
@@ -268,7 +268,7 @@ They are used to find minerals, observe terrain, record weather and take photogr
 * Peripherals:
 ** Choose 2 from Atmospheric Analysis, Long Range Communication, Mineral Identification, Photography (all spectrum), Sample Collection, Poison Detection, or Radiation Detection.
 ** 1 Peripheral, Basic
-* To read the complete owner’s manual, jump to xref:robots:series_exploration.adoc#_planetary_exploration_robot[Planetary Explorations,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_exploration.adoc#_planetary_e_p[Planetary Explorations,window=_blank, rel="noopener noreferrer"].
 
 === Hobbot
 Hobbots are hobbyist robots put together by enthusiastic amateur roboticists.
@@ -305,7 +305,7 @@ The builder will source supplies and create widgets until out of supplies. In au
 Two plus Mechanico-linguistics (understand mechanics).
 ** 2 Peripherals, BasicDefensive: None.
 ** 1 Offensive Peripheral, Table 1
-* To read the complete owner’s manual jump to xref:robots:series_industrial.adoc#_industrial_builder_robot[Builder,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_industrial.adoc#_builder_i_b[Builder,window=_blank, rel="noopener noreferrer"].
 
 === Industrial Lifting
 Lifting robots are wandering cargo hoists from warehouses or department stores.
@@ -317,7 +317,7 @@ Lifting robots are wandering cargo hoists from warehouses or department stores.
 * Peripherals: 
 ** 1 lifting articulation
 ** 2 Peripheral, Basic
-* To read the complete owner’s manual jump to xref:robots:series_industrial.adoc#_industrial_lifter_robot[Lifter,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_industrial.adoc#_lifter_i_l[Lifter,window=_blank, rel="noopener noreferrer"].
 
 === Industrial Moving
 Mover robots are intelligent trucks. 
@@ -330,7 +330,7 @@ An industrial mover robot can always find its ‘way’ between waypoints (on th
 ** Choose 1 from DEX, INT or STR
 * Peripherals: 
 ** Self-loading and Navigation
-* To read the complete owner’s manual jump to xref:robots:series_industrial.adoc#_industrial_mover_robot[Mover,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_industrial.adoc#_mover_i_m[Mover,window=_blank, rel="noopener noreferrer"].
 
 === Janitorial Commercial
 Janitorial robots clean up. 
@@ -342,7 +342,7 @@ Janitorial robots have vacuums, sweepers, cleaners, plungers etc.
 * Peripherals:
 ** Commercial Cleaning tools.
 ** 1 Peripheral, Basic
-* To read the complete owner’s manual, jump to xref:robots:series_janitorial.adoc#_commercial_janitorial_robot[Commercial Janitor,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_janitorial.adoc#_commercial_j_c[Commercial Janitor,window=_blank, rel="noopener noreferrer"].
 
 === Janitorial Domestic
 Janitorial robots clean up. 
@@ -353,7 +353,7 @@ Janitorial robots have vacuums, sweepers, cleaners, plungers etc.
 * Attributes: Choose one of INT or DEX
 ** Domestic Cleaning tools.
 ** 1 Peripheral, Basic
-* To read the complete owner’s manual, jump to xref:robots:series_janitorial.adoc#_domestic_janitorial_robot[Domestic Janitor,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual, jump to xref:robots:series_janitorial.adoc#_domestic_j_d[Domestic Janitor,window=_blank, rel="noopener noreferrer"].
 
 === Maintenance
 A maintenance robot is a mechanic in a drum. 
@@ -383,7 +383,7 @@ This robot is the primary interface between the ‘people’ and law enforcement
 ** Grapple 
 ** Choose 1 from Commanding Voice, Disarm
 ** 1 Offensive Peripheral, Table 2 -- Roll until Non-Lethal Peripheral acquired.
-* To read the complete owner’s manual jump to xref:robots:series_policing.adoc#_civilian_policing_robot[Civilian,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_policing.adoc#_civil_p_c[Civilian,window=_blank, rel="noopener noreferrer"].
 
 === Policing Riot
 Riobots are large crowd control operatives. 
@@ -397,7 +397,7 @@ They are essentially a police van with added crowd suppression.
 ** Choose from Tear Gas, Grav Disruptor, Weapon Malfunction, or Battery Drain
 ** Choose from Stun Ray, Sleep Beam, Force Beam, or Water Cannon
 ** 1 Defensive Peripheral -- Roll until Non-Lethal Peripheral acquired.
-* To read the complete owner’s manual jump to xref:robots:series_policing.adoc#_riobot_policing_robot[Riobot,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_policing.adoc#_riobot_p_r[Riobot,window=_blank, rel="noopener noreferrer"].
 
 === Policing Detective
 A detective policing robot is a criminologist in a drum. 
@@ -411,7 +411,7 @@ Detective policing robots focus on the apprehension of criminals.
 ** Add AWE, INT. 
 ** Choose 1 from AWE, DEX or INT.
 * Peripherals: Grapple.
-* To read the complete owner’s manual jump to xref:robots:series_policing.adoc#_detective_policing_robot[Detective,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_policing.adoc#_detective_p_d[Detective,window=_blank, rel="noopener noreferrer"].
 
 === Rescue Containment
 Containment Rescue robots are like janitor robots for toxic environments. 
@@ -429,7 +429,7 @@ The referee and players determine what an appropriate toxic danger is.
 ** Choose 1 from Detect Toxins, Cordoning, Flame Suppression, Toxin Envelopment, or Toxin Storage.
 ** 1 Peripheral, Basic
 ** 2 Defensive Peripherals
-* To read the complete owner’s manual jump to xref:robots:series_rescue.adoc#_containment_rescue_robot[Containment,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_rescue.adoc#_containment_r_c[Containment,window=_blank, rel="noopener noreferrer"].
 
 === Rescue Retrieval
 Retrieval robots remove organic personas, their bodies or their stuff from dangerous situations. 
@@ -447,7 +447,7 @@ They are capable of performing their duties underwater, in zero-gravity or a vac
 ** Choose 1 from Alerting and Cordoning, Extrication, or Stasis Chambers
 ** 2 Defensive Peripherals, Basic
 ** 1 Offensive Peripheral, Table 1.
-* To read the complete owner’s manual jump to xref:robots:series_rescue.adoc#_retrieval_rescue_robot[Retrieval,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_rescue.adoc#_retrieval_r_r[Retrieval,window=_blank, rel="noopener noreferrer"].
 
 === Social
 Social robots look after the social needs of organic personas. 
@@ -477,7 +477,7 @@ The list does not include non-powered vehicles like bicycles or skateboards.
 * Peripherals: 
 ** Driving and Navigation
 ** 1 Peripheral, Basic
-* To read the complete owner’s manual jump to xref:robots:series_transport.adoc#_inatmo_transport_robot[Inatmo Transport,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_transport.adoc#_inatmo_t_i[Inatmo Transport,window=_blank, rel="noopener noreferrer"].
 
 === Transport Exatmo
 Transport robots are the truckers, pilots and chauffeurs from the robot world.
@@ -490,7 +490,7 @@ They are no adept at driving inatmo, planetside vehicles.
 * Peripherals: 
 ** Piloting and Astrogation
 ** 1 Peripheral, Basic
-* To read the complete owner’s manual jump to xref:robots:series_transport.adoc#_exatmo_transport_robot[Exatmo Transport,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_transport.adoc#_exatmo_t_x[Exatmo Transport,window=_blank, rel="noopener noreferrer"].
 
 === Veterinarian Diagnostic
 Veterinarian robots are vets in a drum.
@@ -507,7 +507,7 @@ This robot automatically gets a mechanic vocation but focuses on diagnosis.
 * Peripherals: 
 ** No harming with peripherals
 ** Lingua Veterinaria (can speak with Vets)
-* To read the complete owner’s manual jump to xref:robots:series_veterinarian.adoc#_diagnostic_vet_robot[Diagnostics,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_veterinarian.adoc#_diagnostic_v_d[Diagnostics,window=_blank, rel="noopener noreferrer"].
 
 === Veterinarian Interventional
 * Veterinarian robots are vets in a drum.
@@ -528,7 +528,7 @@ They work best under the guidance of their diagnostics brethren or a veterinaria
 ** Lingua Veterinaria (can speak with Vets)
 ** Veterinarian tool kit
 ** 1 Peripheral, Basic
-* To read the complete owner’s manual jump to xref:robots:series_veterinarian.adoc#_interventional_vet_robot[Interventional,window=_blank, rel="noopener noreferrer"].
+* To read the complete owner’s manual jump to xref:robots:series_veterinarian.adoc#_interventional_v_i[Interventional,window=_blank, rel="noopener noreferrer"].
 
 == Peripherals
 Robot abilities are hardware-based and can also be called peripherals. 
@@ -578,7 +578,7 @@ It is entirely random, and the player only makes 1 roll.
 The result can range from Junque to starcruiser. 
 Robots are not limited to using an artifact by their shape or type. 
 This robotic artifact is a bespoke piece of equipment that integrates with the persona.
-To generate a toy for the persona jump to xref:hardware:a_introduction.adoc#_toy_type[Hardware,window=_blank, rel="noopener noreferrer"].
+To generate a toy for the persona, see xref:hardware:a_introduction.adoc#_toy_types[Toy Types,window=_blank, rel="noopener noreferrer"].
 
 == Name
 The player should name her robot persona at the end of its fabrication.

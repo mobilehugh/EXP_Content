@@ -595,7 +595,7 @@ A spacecraft requires an extra engineer for every 9000 tonnes of hull displaceme
 . Maintenance robot
 
 === Gunner
-Gunners operate the combat equipment: artillery, naval artillery, mines, Actives, missiles, and shields.
+Gunners operate Ship Guns, Heavy Guns, mines, Actives, missiles and shields.
 None of the listed equipment will function without a gunner or a software replacement.
 Combat robots can replace a gunner without the need for a gunnery program.
 Combat robots can operate one active combat device for every 4 points of Intelligence.
@@ -761,23 +761,22 @@ The crew must Raise the shields to direct energy from the Exatmo Drives to absor
 Shields are also part of the Life Support Onion and must be damaged before the Armour can be worn away.
 Life support, gravity, Defence, hull and shield (if present) are all part of the <<_life_support_onion,Life Support Onion>>.
 
-=== Guns
-A gun is a defensive tool in spacecraft combat.
-A gun does not sound like a defensive tool, but occasionally the best defence is a good offence.
-Guns on spacecraft are anti-personnel air lock defence weapons.
-In ship-to-ship combat, a gun is an ineffectual weapon.
-However, to prevent boarding or airlock intrusion, a mounted gun can be very effective.
-To create the airlock gun jump to xref:hardware:guns.adoc#_generate_type[Guns,window=_blank, rel="noopener noreferrer"]
+=== Sentry Gun
+[[_guns]]
+A Sentry Gun defends an airlock against boarders.
+Occasionally the best defence is a good offence.
+A Sentry Gun is ineffectual in ship-to-ship combat.
+To create a Sentry Gun, jump to xref:hardware:guns.adoc#_generate_type[Guns,window=_blank, rel="noopener noreferrer"].
 
-Guns are not part of the life support onion.
+Sentry Guns are not part of the life support onion.
 
-.*Airlock Defensive Guns*
+.*Sentry Guns*
 * can swap between inside and outside the airlock
 * operate inatmo or exatmo
-* Can be controlled by personas or ship’s computer
-* has unlimited ammo to defend against boarding
+* can be controlled by personas or ship’s computer
+* have unlimited ammo to defend against boarding
 ** ammo may deplete for game balance and fun
-* has an DEF equal to the ship’s hull
+* have a DEF equal to the ship’s hull
 * damaged by Hull DEF damage or airlock damage
 
 === Actives
@@ -785,8 +784,8 @@ Actives are fancy mechanisms that attack incoming attacks.
 They can eject missiles, shrapnel, energy blasts, lazer matrices, or crystalline discharges.
 All Actives function equally, and the description is the player’s choice.
 Their goal is to dissipate, prematurely detonate, or destroy incoming attacks.
-Actives work against grenades, mines, or artillery.
-Actives do not work against boarding, ramming, ECM, or naval artillery.
+Actives work against grenades, mines, or Ship Gun attacks.
+Actives do not work against boarding, ramming, ECM, or Heavy Gun attacks.
 
 .*Notes about Actives*
 * Actives are automated
@@ -803,14 +802,14 @@ The offensive systems are tools for weakening a vessel in preparation for boardi
 A spacecraft may have offensive systems because they are pirate scum.
 A spacecraft may have offensive systems to fight pirate scum.
 There is no official EXP military spacecraft.
-A vessel that has naval artillery, mines, or missiles becomes a military spacecraft.
+A vessel that has a Heavy Gun, mines, or missiles becomes a military spacecraft.
 
 To learn how offensive systems work in combat jump to
 xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
 The player rolls decidice (1d100) for every attack on the list.
 The referee goes down the list rolling once for each attack type.
-So a spacecraft with exatmo drive level 4 would have a 20% chance of ramming, a 16% chance of ECM, and a 2 percent chance of Naval Artillery.
+So a spacecraft with exatmo drive level 4 would have a 20% chance of ramming, a 16% chance of ECM, and a 2 percent chance of a Heavy Gun.
 
 include::hardware:partial$spacecraft_offensive_systems.adoc[]
 
@@ -869,36 +868,38 @@ If the raw attack roll of a missile or mine meets or beats 442, the target is st
 
 include::hardware:partial$spacecraft_bombs.adoc[]
 
-=== Artillery
-The purpose of ship artillery is to damage the target ship so that it ceases to function.
-This goal is to wear down shields and armour and directly damaging the hull if necessary.
-In space combat terms, artillery is very tiny and is only in range when vessels are boarding or ramming.
-This offensive system is NOT naval artillery.
+=== Ship Gun
+[[_artillery]]
+A Ship Gun damages the target ship so that it ceases to function.
+It wears down shields and armour and damages the hull if necessary.
+In space combat terms, a Ship Gun is very tiny and is only in range when vessels are boarding or ramming.
+Do not confuse a Ship Gun with a <<_heavy_gun,Heavy Gun>>.
 
-In space combat (exatmo), artillery must win an attack roll to damage the target vessel.
-While inside the atmosphere (inatmo), artillery functions as an area of effect weapon on terrestrial targets.
-Artillery cannot cross into the atmosphere or out of an atmosphere.
+In space combat (exatmo), a Ship Gun must win an attack roll to damage the target vessel.
+While inside the atmosphere (inatmo), a Ship Gun functions as an area of effect weapon on terrestrial targets.
+Ship Gun attacks cannot cross into or out of an atmosphere.
 
-Ship artillery has the same ranges, damages, and effects as the artillery it is modelled after.
-Energy-based weapons can fire as long as the ship has fuel, and artillery requiring ammo will have 100 times the regular supply.
+A Ship Gun has the same range, damage and effects as the artillery it is modelled after.
+Energy-based Ship Guns can fire as long as the ship has fuel, and Ship Guns requiring ammo have 100 times the regular supply.
 
 include::hardware:partial$spacecraft_artillery.adoc[]
 
-=== Naval Artillery
-Naval artillery is for destroying the target ship.
-Naval artillery is not for softening the target vessel.
-The sheer force of naval artillery leads to the target’s destruction.
-1 use of naval artillery exhausts a whole day’s worth of fuel.
-Naval artillery requires a gunnery program and a gunner.
-Without this complement, the ship cannot fire its naval artillery.
+=== Heavy Gun
+[[_naval_artillery]]
+A Heavy Gun is for destroying the target ship.
+A Heavy Gun is not for softening the target vessel.
+The sheer force of a Heavy Gun leads to the target’s destruction.
+1 use of a Heavy Gun exhausts a whole day’s worth of fuel.
+A Heavy Gun requires a gunnery program and a gunner.
+Without this complement, the ship cannot fire its Heavy Gun.
 
-NOTE: *Artillery are big guns. Naval artillery are big big big guns.*
+NOTE: *Ship Guns are big guns. Heavy Guns are big big big guns.*
 
-Naval artillery is more deadly than regular deadly artillery.
-Naval artillery inflicts 3 times the damage and has 100 times the range.
-Naval artillery only works exatmo and cannot fire inatmo or cross into an atmosphere.
+A Heavy Gun is more deadly than a regular deadly Ship Gun.
+A Heavy Gun inflicts 3 times the damage and has 100 times the range of the Ship Gun it is modelled after.
+A Heavy Gun only works exatmo and its attacks cannot cross into an atmosphere.
 
-The player rolls on the spacer artillery table above and then does arithmetic as directed below.
+The player rolls on the <<_ship_gun,Ship Gun Type Table>> above and then does arithmetic as directed below.
 
 include::hardware:partial$spacecraft_naval_artillery.adoc[]
 
@@ -1053,7 +1054,7 @@ Each cold storage space occupies a quarter tonne of cargo space.
 Corridors are passageways that connect cabins, workspaces or ship systems.
 Corridors are considered a space luxury, but are required if there are cabins.
 Cabin corridors require 200 kg of hull space per map hex (2 meters) of passage.
-If personas want to run from the artillery bay to the exatmo drives quickly, corridors are a must.
+If personas want to run from the Ship Gun bay to the exatmo drives quickly, corridors are a must.
 
 The entire ship is accessible by utility corridors.
 Utility corridors occupy no significant amount of hull space.
@@ -1083,7 +1084,7 @@ Grav couches allow a spacecraft to maneuver even with a damage gravity system.
 Passengers and crew not in gravity couches during high-g combat maneuvers are dead.
 
 These are military devices and are only found on military craft (pirate, corpo, or government).
-A military vessel is any spacecraft that has artillery, mines or missiles.
+A military vessel is any spacecraft that has a Ship Gun, mines or missiles.
 
 === Life Bloats
 

@@ -37,8 +37,7 @@ If a player rolls 55 on the extent of damage table and inflicts 30 hit points of
 The 30 hit points increased the extent of damage from minor to major.
 When using this damage adjuster, space weapons become way more destructive.
 The players may prefer to adjust the Force Bonus to 1 percent per 5 hit points of damage.
-Your space milage may vary.
-
+Your space kilometerage may vary.
 
 === Cumulative
 The damaging effects of successful attacks are cumulative.
@@ -78,7 +77,6 @@ They may notice that the exatmo drives suck or that the computer is now dumber.
 To gather any damage report info from an opponent requires a successful attack ECM probe.
 Some referees will keep all spacecraft damage behind the screen and only letting players know a bit.
 Other groups will have the players keeping track of their own vessel’s demise.
-
 
 == System
 The System Roll determines which of the spacecraft’s systems is affected by an attack.
@@ -142,24 +140,6 @@ Damage to Armour reduces it Defence.
 So Armour with a Defence of 900 that suffers Minor Severity Damage (10%) would now have a Defence of 810.
 When Armour is reduced to 420 it is disabled and the Hull is exposed to damage.
 
-=== Artillery
-As artillery is damaged it first loses its Targeting (Attack Roll) and then its lethality (Damage Roll).
-For play efficiency it is fine to reduce Targeting and Lethality simultaneously.
-If a lazer artillery has an Attack Roll bonus of +400, it would be reduced to +200 at 50% damage.
-This decrease occurs regardless of the computer level, gunnery programs, or gunnery crew.
-At 50% efficiency a damage roll of 80 HPS would be reduced to 40 HPS.
-
-Artillery will likely become ineffective before it is completely disabled.
-If the Targeting drops below +50 the artillery is disabled and can no longer fire.
-Keep in mind that computer damage also decreases artillery targeting.
-So artillery can be disabled if the computer becomes disabled.
-
-If Artillery is destroyed in a single attack it may explode within the spacecraft.
-This is bad luck.
-To determine if autodetonation on destruction occurs the player manning the artillery must lose a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
-Autodestructing artillery makes Damage Roll on a random system within the spacecraft.
-It is considered plot positive to have a referee persona enemy spacecraft always autodestruct it's artillery.
-
 === Boarding
 When boarding is damaged the specialized equipment that allows the spacecraft to connect has been damaged.
 As Boarding is damaged the success portion of the xref:combat:combat_and_spacecraft_weapons.adoc#_boarding_pilot_roll[Boarding Pilot Roll,window=_blank, rel="noopener noreferrer"] decreases.
@@ -180,7 +160,7 @@ The Bridge will be disabled if it's efficiency is reduced to 10% or less.
 This would be considered a victory condition and the spacecraft would cease combat operations (and prepare for boarding).
 
 The greater question is whether the personas on the bridge are also damaged by the attack?
-A single artillery strike to the Bridge could easily annihilate an entire expedition.
+A single Ship Gun hit on the Bridge could easily annihilate an entire expedition.
 While this does reflect the dangers of spacecraft combat it is not a very plotful decision.
 If Life Support and Gravity are still intact it is recomended that Bridge damage be "referred" damage.
 Referred damage destroys the systems without delivering the full damage force to the personas in that location.
@@ -277,7 +257,7 @@ When a drive's fuel system is disabled (10% or less) that drive is also disabled
 So if the Inatmo Fuel is disabled that spacecraft cannot fly inside an atmosphere.
 The inatmo drive is fine.
 The fuel amount is fine, but pipes and technomagical connectors between the fuel and the drive are disabled.
-If examtmo drives become fuel choked that is a victory condition.
+If exatmo drives become fuel choked that is a victory condition.
 
 If the drive type is missing (not present or disabled) the next drive up the Spacecraft System Damage Table is damaged.
 
@@ -291,13 +271,19 @@ A 50% decrease in function of the Gravity System can lead to inconvenient ZOG, s
 Gravity is considered disabled if it drops to 10%, or less.
 However, if the Gravity System is at 30%, or less, the Exatmo Drives shut down and this is a victory condition.
 
-=== Guns
-Gun damage represents damage to the airlock defence guns.
-The gun’s range and damage drop by the extent of damage indicated.
-So an airlock gun that sustained major damage (40% damage) would have its range reduced by 40%, and each damage roll reduced by 40%.
-A gun with a range of 100 hexes would now have a range of 60 hexes.
-Every damage roll would be multiplied by 0.6.
-An airlock Gun System is disabled at 10%, or less, however it may become useless long before that.
+=== Heavy Gun
+[[_naval_artillery]]
+For spacecraft combat purposes the Heavy Gun drops in Targeting (Attack Roll) and Lethality (Damage) with damage.
+At 25% efficiency the Heavy Gun drops its Attack roll by 25% and 1/4 Damage. 
+So an Attack Roll of 800 would be 200 and 200 HPS of Damage would be reduced to 50 HPS.
+Remember that a Heavy Gun, previously called Naval Artillery, can also damage it's target with a natural roll of 442.
+The Heavy Gun is disabled at 10% effectiveness or less. 
+A disabled Heavy Gun cannot fire. 
+
+If a Heavy Gun is destroyed in a single attack, the player manning it must make a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], the Heavy Gun auto-detonates inside the spacecraft.
+Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
+It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
 
 === Hull
 Hull is part of the Life Support Onion and cannot be damaged before the Armour is disabled (DEF 420, or less).
@@ -318,7 +304,7 @@ If you want an exciting case of Explosive Decompression see Life Support below.
 Life Support keeps the personas comfy and alive within the spacecraft.
 Life Support is part of the Life Support Onion and only after the Gravity System is disabled (10%, or less) can Life Support be damaged.
 In almost all cases victory conditions are met before Life Support is damaged.
-If the Hull, Gravity and Life Support are simultaneously Destroyed (like from Naval Artillery) Explosive Decompression could be on the menu.
+If the Hull, Gravity and Life Support are simultaneously Destroyed (as in a Heavy Gun attack) Explosive Decompression could be on the menu.
 
 === Mines
 Both Mines and Mini-mines are kept externally and damage to the Externals can damage either system.
@@ -330,10 +316,10 @@ So 50% damage to a Mini-mine System that could deploy 8 mini-mines would drop to
 A Mine or Mini-mine system is disabled at 10% or less function.
 However they may become useless long before they are disabled.
 
-If a Mine System (bomb) is destroyed in 1 attack there is a chance of autodetonation.
-To determine if autodetonation on destruction occurs the player deploying the mines must lose a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
-Autodestructing mines make 1 Damage Roll on a random system within the spacecraft.
-It is considered plot positive to have a referee persona enemy spacecraft always autodestruct it's mines.
+If a Mine System (bomb) is destroyed in a single attack, the player manning it must make a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], a mine auto-detonates aboard the spacecraft.
+Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
+It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
 
 === Missiles
 Both Missiles (bombs) and Mini-missiles (grenades) are stored and launched from within the Cargo hold of the spacecraft.
@@ -345,28 +331,7 @@ So 50% damage to a Mini-mine System that could deploy 8 mini-missiles would drop
 A Mine or Mini-mine system is disabled at 10% or less function.
 However they may become useless long before they are disabled.
 
-Missiles do not autodetonate if they are destroyed in 1 attack.
-
-
-
-
-
-
-
-=== Naval Artillery
-The Naval Artillery System drops its range, and HPS damage by the extent of damage indicated.
-Major damage drops naval artillery to 60% of its previous effectiveness.
-The artillery’s range decreases from 15000 to 9000 hexes.
-The artillery’s area of effect decreases from 200 to 120 hexes.
-Every damage roll would be multiplied by 0.6.
-Disabled artillery stops working.
-
-Destroyed naval artillery may explode inside the spacecraft.
-Accidental detonation depends on the plot and Sphincter Roll.
-Detonated naval artillery will inflict 3 damage rolls on itself.
-
-The naval artillery system is hardened for combat and is difficult to destroy.
-There are no damage bonuses awarded on the Extent of Damage Table for naval artillery.
+Missiles do not detonate if they are destroyed in 1 attack.
 
 === Robots
 The ship’s robots cease to function or follow the computer’s commands.
@@ -401,6 +366,14 @@ Crew damage is the expedition killer of spacecraft combat.
 Apart from the hapless crew in their quarters, the decrease in function reduces berths, food production, hygiene facilities, and entertainment.
 For example, the number of televid channels may decrease from 100 to a mere 60.
 
+=== Sentry Gun
+[[_guns]]
+This result affects the Sentry Gun that defends the airlock.
+The Sentry Gun’s range and damage drop by the extent of damage indicated.
+So a Sentry Gun that sustained major damage (40% damage) would have its range reduced by 40%, and each damage roll reduced by 40%.
+A Sentry Gun with a range of 100 hexes would now have a range of 60 hexes.
+Every damage roll would be multiplied by 0.6.
+A Sentry Gun is disabled at 10% or less, although it may become useless long before that.
 
 === Shields
 Shields are the technomagical standard that indicates the health of a spacecraft.
@@ -409,7 +382,30 @@ Shields are immune to damage bonuses on the Extent of Damage Table.
 If a shield could absorb 400 HPS damage and has sustained major damage (40% lost, 60% remaining), it would only be able to absorb 240 HPS per attack until repaired.
 The shield is disabled at 10% or less of its capacity, and attacks on the shield move to the Hull DEF.
 
+=== Ship Gun
+[[_artillery]]
+As a Ship Gun is damaged, it first loses its Targeting (Attack Roll) and then its lethality (Damage Roll).
+For play efficiency it is fine to reduce Targeting and Lethality simultaneously.
+If a lazer Ship Gun has an Attack Roll bonus of +400, it would be reduced to +200 at 50% damage.
+This decrease occurs regardless of the computer level, gunnery programs, or gunnery crew.
+At 50% efficiency a damage roll of 80 HPS would be reduced to 40 HPS.
 
+A Ship Gun will likely become ineffective before it is completely disabled.
+If the Targeting drops below +50 the Ship Gun is disabled and can no longer fire.
+Keep in mind that computer damage also decreases Ship Gun targeting.
+So a Ship Gun can be disabled if the computer becomes disabled.
+
+If a Ship Gun is destroyed in a single attack, the player manning it must make a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], the Ship Gun auto-detonates inside the spacecraft.
+Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
+It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
+
+
+If a Ship Gun is destroyed in a single attack, it may explode within the spacecraft.
+This is bad luck.
+To determine if detonation on destruction occurs the player manning the Ship Gun must lose a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+An autodestructing Ship Gun makes a Damage Roll on a random system within the spacecraft.
+It is considered plot positive to have a referee persona enemy spacecraft always autodestruct its Ship Gun.
 
 === Storage
 Cargo Storage damage effects elements in the spacecraft's hold.

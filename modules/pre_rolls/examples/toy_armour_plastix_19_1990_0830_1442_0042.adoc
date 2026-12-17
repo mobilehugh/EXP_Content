@@ -12,7 +12,7 @@
 :toy_description: a high tech white suit with plates
 :toy_description_prefix: This toy looks like
 
-:toy_name: Plastix
+:toy_name: Plastix 19
 :toy_department: Armour
 :toy_wate: 0.14 kg
 :toy_exps: 105

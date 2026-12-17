@@ -27,7 +27,7 @@ s|Heavy Weapon
 1 xref:hardware:spacecraft.adoc#_bombs[Missile,window=_blank, rel="noopener noreferrer"]/xref:hardware:bombs.adoc[Bomb,window=_blank, rel="noopener noreferrer"]
 
 |>129
-|xref:hardware:spacecraft.adoc#_naval_artillery[Naval Artillery,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:spacecraft.adoc#_heavy_gun[Heavy Gun,window=_blank, rel="noopener noreferrer"]
 
 s|Roll 1d100
 s|Heavy Weapon

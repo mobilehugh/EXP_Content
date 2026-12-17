@@ -43,7 +43,7 @@ The administration method indicates how the pharma dose gets into the persona’
 Since the admin method determines the shape of the pharma it also doubles as appearance.
 So administration is where the entirely unhelpful colour of the pharma is determined as well.
 The colour indicates the pill, container or liquid colour.
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour] to spice things up.
+Jump to xref:hardware:appearance.adoc#_colour[Colour] to spice things up.
 
 include::hardware:partial$pharma_admin_types.adoc[]
 
@@ -168,7 +168,7 @@ Colour::
 Colour deviations are a permanent side effect specific to this pharma.
 The colour mutation will change the persona’s skin or coat colour.
 They appear after the mutant’s first sleep after dosing.
-Make a jump over to xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+Make a jump over to xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 
 Psionic::
 The persona has acquired a psionic mutation.
@@ -457,7 +457,7 @@ The process is usually noisy and gross and takes about 10-100 (10d10) hours.
 The appearance and nature of the regen part will reflect the family metabolism of the pharma.
 For example, if a feline were to use canine regen to replace a missing arm, she would have a canine arm.
 This dog arm would be a fully functioning dog-like limb on an otherwise feline persona.
-An alien metabolism type would create a limb that resembles an xref:aliens:alien_shape.adoc#_terrain_types[Alien Body Part,window=_blank, rel="noopener noreferrer"].
+An alien metabolism type would create a limb that resembles an xref:aliens:alien_shape.adoc#_terrain_data[Alien Body Part,window=_blank, rel="noopener noreferrer"].
 A canine may have a limb that looks like a worm, but it would function perfectly well. 
 Not surprisingly, a robotic metabolism type will replace the missing limb or part with a cybernetic appearing limb. 
 
@@ -475,7 +475,7 @@ A persona can only have one controllable vestigial limb.
 include::combat:partial$hit_location_snap.adoc[]
 
 A vet can dial in the misuse of this pharma to get desired parts.
-This would be a tough (126 + toxicity) task roll and a xref:uncombat:task_rolls.adoc#_research_teams[Research Team] is recommended.
+This would be a tough (126 + toxicity) task roll and a xref:uncombat:task_rolls_projects.adoc#_research_team[Research Team] is recommended.
 
 === Transgenic 
 
@@ -495,7 +495,7 @@ Colour::
 Colour deviations are a *permanent* side effect of this pharma.
 The colour change immediately appears with a mutation effect.
 This colour change can be as simple or as fancy as the referee desires.
-Make a jump over to xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+Make a jump over to xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 
 Psionic::
 The persona has acquired a psionic mutation effect.

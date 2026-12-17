@@ -46,7 +46,7 @@ s|Comment
 
 |53-58
 |Vet Equipment
-|xref:hardware:biorepair.adoc#_veterinary_equipment_type[Vet Equipment,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:biorepair.adoc#_generate_type[Vet Equipment,window=_blank, rel="noopener noreferrer"]
 
 |59-60
 |xref:mutations:psionics.adoc#_psionic_tables[Psionic Mutation,window=_blank, rel="noopener noreferrer"]
@@ -61,7 +61,7 @@ s|Comment
 |Can’t get lost.
 
 |77-78
-|xref:mutations:phenomics.adoc#_combat[Phenomic Mutation,window=_blank, rel="noopener noreferrer"]
+|xref:mutations:mutating.adoc#_combat[Phenomic Mutation,window=_blank, rel="noopener noreferrer"]
 |Combat only
 
 

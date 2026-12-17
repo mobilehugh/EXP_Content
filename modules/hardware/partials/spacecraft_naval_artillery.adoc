@@ -1,10 +1,10 @@
-.*Naval Artillery Conversion Table*
+.*Heavy Gun Conversion Table*
 [width="75%",cols="<,<,<",frame="all", stripes="even"]
 |===
-3+<|Conversion table for upgrading to naval artillery. 
+3+<|Convert a Ship Gun to a Heavy Gun.
 
 |Parameter
-|Navalization
+|Heavy Gun
 |Example (Howitzer)
 
 
@@ -37,19 +37,19 @@ s|Wate
 |Integrated into vessel
 
 s|Malfunction
-|Same as artillery.
+|Same as Ship Gun.
 |15
 
 s|EXPS
-|Same as artillery
+|Same as Ship Gun
 |400
 
 s|VALUE
-|100 times artillery value
+|100 times Ship Gun value
 |5000000
 
 |Parameter
-|Navalization
+|Heavy Gun
 |Example (Howitzer)
 
 

@@ -24,7 +24,7 @@ s|Chance
 |Shields
 |8
 
-|Guns
+|Sentry Gun
 |4
 
 |Actives

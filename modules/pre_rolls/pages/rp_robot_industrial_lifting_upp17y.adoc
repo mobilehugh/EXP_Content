@@ -154,7 +154,7 @@
 :peripheral_type: Peripheral
 
 :peripheral_1: lifters x 3
-:peripheral_1_xref: series_industrial.adoc#_industrial_lifter_robot
+:peripheral_1_xref: series_industrial.adoc#_lifter_i_l
 :peripheral_1_desc: 460kg each up to 5h up, can combine, CF to drop things
 
 :peripheral_2: 

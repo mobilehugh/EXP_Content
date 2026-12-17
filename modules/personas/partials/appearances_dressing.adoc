@@ -18,7 +18,7 @@ s|Style
 |Africa - Eastern (https://en.wikipedia.org/wiki/Lamba_(garment)[Lamba,window=_blank, rel="noopener noreferrer"])
 
 |04-05
-|Africa - Central (https://en.wikipedia.org/wiki/Folk_costume#Central_Africa[Tugh,window=_blank, rel="noopener noreferrer"])
+|Africa - Central (https://en.wikipedia.org/wiki/Folk_costume#Sub-Saharan_Africa[Tugh,window=_blank, rel="noopener noreferrer"])
 
 |06-07
 |Africa - Northern (https://en.wikipedia.org/wiki/Jellabiya[Jellabiya,window=_blank, rel="noopener noreferrer"])

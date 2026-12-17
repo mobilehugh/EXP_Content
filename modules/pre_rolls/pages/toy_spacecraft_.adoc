@@ -164,7 +164,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 ** Operations
 *** Anti-hijack
 *** Brig
-*** Gun Control
+*** Sentry Gun Control
 *** Mimic
 *** Surveillance
 ** Miscellaneous
@@ -192,7 +192,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 . Boarding
 . Ramming
 . ECM
-. Artillery 
+. Ship Gun
 * *CREW*
 ** Pilot
 ** Astrogator
@@ -359,8 +359,8 @@ include::pre_rolls:partial$format_toy.adoc[]
 . ECM
 . Grenades
 . Bombs
-. Artillery
-. Naval Artillery 
+. Ship Gun
+. Heavy Gun
 * *CREW*
 ** Pilot
 ** Astrogator

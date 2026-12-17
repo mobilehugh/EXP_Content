@@ -8,7 +8,7 @@ The literal description of the attack type is up to the player, but the game str
 . xref:aliens:attack_frequency.adoc[Attack Frequency, window=_blank, rel="noopener noreferrer"]
 . xref:aliens:attack_type.adoc[Attack Type, window=_blank, rel="noopener noreferrer"]
 . xref:aliens:attack_damage.adoc[Attack Damage, window=_blank, rel="noopener noreferrer"]
-. xref:referee_personas:alien_rp.adoc#_alien_attack_rationalization[Attack Rationalization, window=_blank, rel="noopener noreferrer"] - optional
+. xref:referee_personas:alien_rp.adoc#_attacks[Attack Rationalization, window=_blank, rel="noopener noreferrer"] - optional
 
 == Attack Sentence
 After many rounds of alien arena it was determined that making an “attack sentence” was very helpful.
@@ -21,4 +21,4 @@ Presently an alien with multiple attacks would only have 1 attack type and 1 dam
 A dragon like alien may breath fire to attack 4 times a unit.
 It may be more fun if that dragon like alien breathed fire once for a lot of damage, and slapped with tentacles for less damage.
 Attack rationalization can help with this dilemma.
-For more info jump to xref:referee_personas:alien_rp.adoc#_alien_attack_rationalization[Attack Rationalization, window=_blank, rel="noopener noreferrer"] in referee personas.
+For more info jump to xref:referee_personas:alien_rp.adoc#_attacks[Attack Rationalization, window=_blank, rel="noopener noreferrer"] in referee personas.

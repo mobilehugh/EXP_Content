@@ -92,8 +92,8 @@ s|Comment
 |Add 50% to fuel.
 
 |44-45
-|Gun Control
-|Airlock guns.
+|Sentry Gun Control
+|Defends airlocks.
 
 |46-47
 |Gunnery

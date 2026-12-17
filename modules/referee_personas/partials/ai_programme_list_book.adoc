@@ -124,6 +124,6 @@ s|Programme
 * *Navigation*: Finds paths. Distance not an object.
 * *Printer*: Dot matrix printer (roll again).
 * *Robot*: Integrated RP robot.
-* *STEP*: Ignore organic life form safety (STEP MOM)
+* *STEP*: Ignore organic life form safety (STEPMOM)
 * *Transport*: Can operate vehicles, does not have one.
 * *Weapons*: Can operate weapons, does not have one.

@@ -966,7 +966,7 @@ A roll of 42 indicates the dehydration has failed.
 
 Failure of dehydration is not evident until rehydration.
 Failed dehydration affects organic and inorganic objects differently.
-A failed organic object will acquire 0-3 (1d4 - 1) xref:mutations:phenomics.adoc#_defective[Defective Phenomic Mutations,window=_blank, rel="noopener noreferrer"].
+A failed organic object will acquire 0-3 (1d4 - 1) xref:mutations:mutating.adoc#_defects[Defective Phenomic Mutations,window=_blank, rel="noopener noreferrer"].
 The mutations are present on rehydration. 
 A failed inorganic sample rehydrates into a cacophony of random primary materials.
 
@@ -1708,7 +1708,7 @@ The scope must have line of sight and cannot shoot through cover, concealment or
 The player must still make an attack roll.
 
 A successful attack roll becomes a critical hit. 
-Jump to xref:uncombat:critical_checks.adoc#_critical_hit[Critical Hits,window=_blank, rel="noopener noreferrer"].
+Jump to xref:uncombat:critical_checks.adoc#_1d1000[Critical Hits,window=_blank, rel="noopener noreferrer"].
 A miss on the attack roll becomes a regular hit.
 A weapon malfunction is the only way to miss.
 
@@ -1887,7 +1887,7 @@ These rooms are not in the physical space but may exist in the interstitium of p
 The rooms are only accessible through the tesseract box entrance. 
 Any items brought into the tesseract box must fit through the single exterior opening, and that is a normal-sized door.
 
-A tesseract box can be fitted with a xref:hardware:spacecraft.adoc#_special_drives[Special Drive,window=_blank, rel="noopener noreferrer"].
+A tesseract box can be fitted with a xref:hardware:spacecraft.adoc#_special[Special Drive,window=_blank, rel="noopener noreferrer"].
 Since the box has a special relationship with hyperspace, its jump drive can travel further than usual jump drives.
 The box cannot have any other kind of spacecraft drive, as the box has far too much wate.
 No external force can move a tesseract box.

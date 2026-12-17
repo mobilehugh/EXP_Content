@@ -109,7 +109,7 @@
 :attack_1_desc: must win CF roll, 1d8+1d8@3h/u
 
 :attack_2: Hot Coffee Jet
-:attack_2_xref: peripherals_offensive.adoc#_thermal_blast
+:attack_2_xref: peripherals_offensive.adoc#_toxic_jet
 :attack_2_desc: Fling; 8h range; 1d8 damage
 
 :attack_3: 
@@ -130,7 +130,7 @@
 :defence_type: Defensive
 
 :defence_1: Volition
-:defence_1_xref: peripherals_utility.adoc#_fancy_peripherals
+:defence_1_xref: peripherals_utility.adoc#_fancy
 :defence_1_desc: Can reset if overridden by mechanic
 
 :defence_2: 
@@ -155,15 +155,15 @@
 :peripheral_type: Peripheral
 
 :peripheral_1: Serving coffee
-:peripheral_1_xref: peripherals_utility.adoc#_basic_peripherals
+:peripheral_1_xref: peripherals_utility.adoc#_basic
 :peripheral_1_desc: transport bot skill
 
 :peripheral_2: Articulation x 2
-:peripheral_2_xref: peripherals_utility.adoc#_basic_peripherals
+:peripheral_2_xref: peripherals_utility.adoc#_basic
 :peripheral_2_desc: two working arms
 
 :peripheral_3: Exatmo Hardened
-:peripheral_3_xref: peripherals_utility.adoc#_fancy_peripherals
+:peripheral_3_xref: peripherals_utility.adoc#_fancy
 :peripheral_3_desc: can function in outer space
 
 :peripheral_4: 

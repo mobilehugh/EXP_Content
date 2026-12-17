@@ -14,7 +14,7 @@ Each piece of equipment performs its own private miracle, but nothing does every
 Even though biorepair is highly advanced, it still requires input from so-called professionals.
 Veterinarians are the primary users of biorepair artifacts.
 Most artifacts merely require a single vet to point the device correctly.
-While other artifacts require an entire xref:uncombat:task_rolls.adoc#_research_teams[Research Teams,window=_blank, rel="noopener noreferrer"].
+Other artifacts require an entire xref:uncombat:task_rolls_projects.adoc#_research_team[Research Team,window=_blank, rel="noopener noreferrer"].
 
 
 .*Biorepair Checklist*
@@ -249,7 +249,7 @@ The luxury plus biorganic attachment looks like a sausage-in-a-bag.
 This lack of definition gives it the flexibility to more exotic limb types.
 A luxury edition biorganic attachment can replace fins, wings, noses, trunks, ears, eyelids, or damaged phenomic mutations.
 The luxury plus attachment includes a non-defective phenomic mutation.
-This mutation can be a xref:mutations:phenomics.adoc#_combat[Phenomic Combat Mutation,window=_blank, rel="noopener noreferrer"], or a xref:mutations:phenomics.adoc#_uncombat[Phenomic Uncombat Mutation,window=_blank, rel="noopener noreferrer"].
+This mutation can be a xref:mutations:mutating.adoc#_combat[Phenomic Combat Mutation,window=_blank, rel="noopener noreferrer"], or a xref:mutations:mutating.adoc#_uncombat[Phenomic Uncombat Mutation,window=_blank, rel="noopener noreferrer"].
 If the persona is not missing a limb, they will still acquire the mutation.
 A vet is not required, and there is a 99% chance of attachment success.
 The luxury plus edition is worth 500 EXPS and 5500000 eps.
@@ -385,7 +385,7 @@ The psionic mutation insertion is worth 10000000 eps.
 Phenomic Mutation Insertion::
 This biorganic replacement gives the user a permanent phenomic mutation.
 There is no way to determine what the phenomic mutation will be in advance.
-Jump to xref:mutations:phenomics.adoc#_phenomic_mutations_list[Phenomic Mutations]
+Jump to xref:mutations:phenomics.adoc#_phenomic_tables[Phenomic Mutations]
 The phenomic mutation should not be a defect.
 The phenomic mutation insertion is worth 5000000 eps.
 
@@ -578,7 +578,7 @@ Donor must roll 5 or higher on the 1d20 or the conversion fails.
 For the cerebral conversion to be a success,  a vet must win a task roll.
 A cerebro converter can assist any veterinarian in other cerebral task rolls.
 The cerebro converter may be used to remove a bad memory, or insert a piece of knowledge.
-It is strongly recommended to build a xref:uncombat:task_rolls.adoc#_research_teams[Research Team,window=_blank, rel="noopener noreferrer"] when using a cerebro converter.
+It is strongly recommended to build a xref:uncombat:task_rolls_projects.adoc#_research_team[Research Team,window=_blank, rel="noopener noreferrer"] when using a cerebro converter.
 
 The difficulty of the task roll depends the type of cerebro conversion the vet is doing.
 A typical cerebro converter will be tech level 10.
@@ -628,7 +628,7 @@ If the player fails the roll, the cerebro converter creates one vegetative husk 
 Irrationality::
 The conversion is a failure, and both consciousnesses now have an irrational personality trait.
 Irrationalities in EXP are role-play irritations and not mundane terran mental illnesses.
-Jump to xref:referee_personas:anthro_rp.adoc#_introverted[mild irrationality,window=_blank, rel="noopener noreferrer"] for some inspiration.
+Jump to xref:personas:rp_story_cues.adoc#_irrational[mild irrationality,window=_blank, rel="noopener noreferrer"] for some inspiration.
 
 Mind Blank::
 The conversion is a failure, and both consciousnesses are at risk of mind blanking.
@@ -640,7 +640,7 @@ Memories slowly returning is an excellent opportunity for some storytelling.
 
 Psionic Mutation::
 The cerebro conversion fails, and both personas suffer a defective psionic mutation.
-The must roll against a mind attack of 42 or suffer a xref:mutations:psionics.adoc#_defective[Defective Psionic Mutation,window=_blank, rel="noopener noreferrer"].
+The must roll against a mind attack of 42 or suffer a xref:mutations:mutating.adoc#_defects_2[Defective Psionic Mutation,window=_blank, rel="noopener noreferrer"].
 The competency of the veterinarian can be subtracted from the target roll, however the challenge cannot be less than 12.
 A more generous referee will allow the player to roll a psionic (no defective) mutation for her persona.
 Abuse of this malfunction will eventually lead to psionic defects.
@@ -696,7 +696,7 @@ If the tech level is greater than 19 the tech level can be added twice to roll
 * TL 10 - 19: +30 to +39 (20 + TL)
 * TL 20 - 25: +60 to +70 (20 + TL + TL)
 
-It is strongly recommended to build a xref:uncombat:task_rolls.adoc#_research_teams[Research Team,window=_blank, rel="noopener noreferrer"] when using cloning equipment.
+It is strongly recommended to build a xref:uncombat:task_rolls_projects.adoc#_research_team[Research Team,window=_blank, rel="noopener noreferrer"] when using cloning equipment.
 
 ==== Cloning Duration
 The cloning process takes less time the higher the tech level.
@@ -1093,7 +1093,7 @@ Successful fabrication of a pharma does not require a veterinarian.
 However, a veterinarian’s input decreases the chance of adverse effects.
 The preventing adverse effects has a difficulty equal to the chance of an adverse effect.
 For example, fabricating an altergenic without adverse effect would be difficulty 42.
-xref:uncombat:task_rolls.adoc#_research_teams[Research Teams] may be required for fancy rare medications.
+xref:uncombat:task_rolls_projects.adoc#_research_team[Research Teams] may be required for fancy rare medications.
 
 
 ==== Existing Prescriptions

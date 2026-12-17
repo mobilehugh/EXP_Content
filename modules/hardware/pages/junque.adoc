@@ -130,7 +130,7 @@ include::hardware:partial$junque_furniture.adoc[]
 A unique alien species is evolved for this junque item. 
 The alien must always be small, weak, dumb, and slow.
 Livestock is not a pet, not a friend, and is not trainable. 
-Only the xref:referee_personas:alien_rp.adoc#_shape[shape], xref:aliens:biology.adoc#_sounds[sound] and xref:aliens:biology.adoc#_aroma[smell] elements are generated.
+Only the xref:aliens:alien_shape.adoc#_shape_determination[shape], xref:aliens:biology.adoc#_sounds[sound] and xref:aliens:biology.adoc#_aroma[smell] elements are generated.
 
 === Materials
 Incomplete building material components.

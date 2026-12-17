@@ -1,6 +1,6 @@
 = Mutating
 
-The susceptibility of personas to mutation is affected by xref:mutations:a_introduction.adoc#_mutations_and_families[family,window=_blank] and choice.
+The susceptibility of personas to mutation is affected by xref:mutations:a_introduction.adoc#_families[family,window=_blank] and choice.
 The families have varying frequencies of mutation based on tropes from popular fiction and the ability of the species to adapt to mutation.
 The players have input as to whether their persona mutates or not.
 If the player desires to mutate, she can double her persona’s chance of mutation.

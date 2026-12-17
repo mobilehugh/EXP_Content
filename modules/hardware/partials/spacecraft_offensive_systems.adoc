@@ -21,10 +21,10 @@ s|Chance (per Comp level)
 |Bombs
 |2
 
-|Artillery
+|Ship Gun
 |1
 
-|Naval Artillery
+|Heavy Gun
 |1/2
 
 s|Attack

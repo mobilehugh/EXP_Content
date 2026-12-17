@@ -396,7 +396,7 @@ Spare parts will appear as unidentifiable odds and sods with a wate 25% of the a
 Spare parts will have no particular value.
 A mechanic will gain +30 on repair task rolls if spare parts are present.
 
-If the referee chooses to have a completely random spare part jump to -> xref:hardware:a_introduction.adoc#_toy_type[Toy Type,window=_blank, rel="noopener noreferrer"]. 
+For a completely random spare part, see xref:hardware:a_introduction.adoc#_toy_types[Toy Types,window=_blank, rel="noopener noreferrer"].
 
 include::hardware:partial$materiel_spare_parts.adoc[]
 

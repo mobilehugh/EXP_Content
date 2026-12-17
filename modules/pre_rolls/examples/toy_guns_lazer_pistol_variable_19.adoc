@@ -12,7 +12,7 @@
 :toy_description: an oversized heavy flashlight
 :toy_description_prefix: This toy looks like
 
-:toy_name: Variable Lazer Pistol
+:toy_name: Variable Lazer Pistol 19
 :toy_department: guns
 :toy_wate: 0.7 kg
 :toy_exps: 700

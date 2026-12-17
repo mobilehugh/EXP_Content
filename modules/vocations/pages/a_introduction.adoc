@@ -239,7 +239,7 @@ The persona must have the attribute requirements for both vocations.
 There are situations where the ref and players may allow a persona to have more than 1 vocation.
 A player may wish to change things up with her persona.
 The expedition may need a particular vocation, and a player volunteers to cross-train her persona.
-For example, a mercenary persona may add in the mechanic vocation to ensure maintenance of the the spaceship’s naval artillery.
+For example, a mercenary persona may add in the mechanic vocation to ensure maintenance of the spaceship’s Heavy Gun.
 
 The referee is the final arbiter on multi-vocation personas.
 Less mature players may abuse this privilege.

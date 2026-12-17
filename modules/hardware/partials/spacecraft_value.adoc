@@ -55,7 +55,7 @@ s|Computer
 
 3+s|Attacks
 
-|Artillery
+|Ship Gun
 |per HPS damage
 |10 000
 
@@ -67,7 +67,7 @@ s|Computer
 |per HPS damage
 |100 000
 
-|Naval Artillery
+|Heavy Gun
 |per HPS damage
 |1 000 000
 

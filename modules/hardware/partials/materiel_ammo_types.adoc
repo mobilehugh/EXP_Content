@@ -16,7 +16,7 @@ s|Weapon
 |xref:hardware:armaments.adoc#_generate_type[Armaments,window=_blank, rel="noopener noreferrer"]
 
 |98-99
-|xref:hardware:spacecraft.adoc#_naval_artillery[Naval Artillery,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:spacecraft.adoc#_heavy_gun[Heavy Gun,window=_blank, rel="noopener noreferrer"]
 
 |00
 |Ref’s Own Table

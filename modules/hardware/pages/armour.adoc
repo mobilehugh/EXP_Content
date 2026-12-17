@@ -275,7 +275,7 @@ Jump to xref:hardware:guns.adoc#_generate_type[Gun,window=_blank, rel="noopener 
 Veterinarian Equipment:: 
 The vet equipment must be reusable, and its wate cannot exceed 6kg.
 The artifact cannot be a disposable one, like a vedi-kit or special bandage dispenser.
-Jump to xref:hardware:biorepair.adoc#_veterinary_equipment_type[Biorepair,window=_blank, rel="noopener noreferrer"].
+Jump to xref:hardware:biorepair.adoc#_generate_type[Biorepair,window=_blank, rel="noopener noreferrer"].
 
 Device or Gadget:: 
 The device must be reusable, fair and its wate cannot exceed 6kg.
@@ -401,7 +401,7 @@ Powered Shield::
 A powered shield is an attachment for an upper limb of xref:hardware:biomech.adoc[Biomech,window=_blank, rel="noopener noreferrer"].
 The shield only works with the peripheral point of a powered armour limb.
 The shield gives a Defence bonus of +100 and 0-2 (1d3 - 1) accessories.
-The accessories for a powered shield are generated at xref:hardware:biomech.adoc#_upper_limbs[Upper Limbs,window=_blank, rel="noopener noreferrer"].
+The accessories for a powered shield are generated at xref:hardware:biomech.adoc#_arm_accessories[Arm Accessories,window=_blank, rel="noopener noreferrer"].
 
 Protex Shield::
 A protex shield functions like the armour type <<_protex,Protex>>.

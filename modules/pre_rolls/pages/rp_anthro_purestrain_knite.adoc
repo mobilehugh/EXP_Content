@@ -78,8 +78,8 @@
 :mutations: yes
 :mutation_type: Mutations
 
-:mutation_1: Death Field Generation
-:mutation_1_xref: psionics.adoc#_death_field_generation
+:mutation_1: Necroprojection
+:mutation_1_xref: psionics.adoc#_necroprojection
 :mutation_1_desc: drain all hps within 2 hexes.
 
 :mutation_2: Extra Sensory Perception

@@ -533,7 +533,7 @@ The 3 types of lite swords refer to the composition of the energy blade of the w
 
 include::hardware:partial$lite_sabre_types.adoc[]
 
-If you need a random colour for the lite sabre then jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+If you need a random colour for the lite sabre then jump to xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 
 :art: knite_young.png
 :width: 350px
@@ -692,7 +692,7 @@ A rocket launcher with a 3-missile magazine can fire 3 times before having to re
 There is a 20% chance that the rocket launcher has an exotic warhead.
 An exotic warhead has a grenade instead of the typical warhead. 
 The grenade area of effect, damage and special effects replace the standard fragmentation warhead.
-To determine the grenade type jump to xref:hardware:grenades.adoc#_grenade_type[Grenade Type,window=_blank, rel="noopener noreferrer"].
+To determine the grenade type jump to xref:hardware:grenades.adoc#_generate_type[Grenade Type,window=_blank, rel="noopener noreferrer"].
 Add the value of the grenade to the value of the rocket launcher.
 
 .*Exotic Missile Type*

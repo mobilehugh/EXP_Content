@@ -12,11 +12,11 @@ Some attacks work as defences as well.
 .*List of Attacks*
 . xref:combat:combat_and_spacecraft_weapons.adoc#_ecm_offensive["ECM, Offensive",window=_blank, rel="noopener noreferrer"]
 . <<_ramming,Ramming>>
-. <<_artillery,Artillery>>
+. <<_ship_gun,Ship Gun>>
 . <<_boarding,Boarding>>
 . <<_grenades,Grenades>>
 . <<_bombs,Bombs>>
-. <<_naval_artillery,Naval Artillery>>
+. <<_heavy_gun,Heavy Gun>>
 
 == ECM, Offensive
 *ECM is Turn Order 1*
@@ -55,7 +55,7 @@ All such falsified data will increase the chance of success of a ship’s attack
 ** Comp Level 3 would get +9 on Ramming or Boarding
 
 Consider a spacecraft with a level 2 computer employing offensive ECM for Attack Assist.
-The player would get +300 on Attack Rolls when attacking with physical elements like missiles, mines and artillery.
+The player would get +300 on Attack Rolls when attacking with physical elements like missiles, mines and Ship Guns.
 When making Success Rolls for electronic or navigational elements like Attack Control or Ramming Attempts the player would a bonus of +6.
 
 === Attack Control
@@ -185,28 +185,29 @@ To determine which system a successful ram damages, jump to xref:combat:combat_a
 A successful ram precludes further ramming in that combat turn.
 While the attacker may get many attempts to ram they can only enjoy one success.
 
-== Artillery
-The purpose of ship artillery is to damage the target ship so that it ceases to function.
-This goal is achieved by penetrating the hull and delivering the artillery’s destructive force to the internal components of the ship.
+== Ship Gun
+[[_artillery]]
+A Ship Gun damages the target ship so that it ceases to function.
+This goal is achieved by penetrating the hull and delivering the Ship Gun’s destructive force to the internal components of the ship.
 
-Spacecraft artillery has the same damages and effects as the inatmo artillery it is modelled after.
+A Ship Gun has the same damage and effects as the inatmo artillery it is modelled after.
 The two differences are ammunition stores and range.
-Energy-based weapons can fire as long as the ship has fuel, and ammunition requiring ammo will have 100 times the regular supply.
+Energy-based Ship Guns can fire as long as the ship has fuel, and Ship Guns requiring ammo have 100 times the regular supply.
 There are no range penalties during spacecraft combat.
 
-The expedition cannot fire spacecraft artillery from exatmo to inatmo.
-This artillery cannot cross into an atmosphere.
-Once the spacecraft is inatmo, the players can use the artillery as usual.
+The expedition cannot fire a Ship Gun from exatmo to inatmo.
+Ship Gun attacks cannot cross into an atmosphere.
+Once the spacecraft is inatmo, the players can use the Ship Gun as usual.
 
 === Attack Roll
-Artillery requires a successful attack roll to inflict damage.
+A Ship Gun requires a successful attack roll to inflict damage.
 The player must win an attack roll against the target spaceship’s Defence.
 The attacker must make a kilodie roll higher than her target’s Defence.
-The target ship’s Defence, including hull strength and ECM, may prove impenetrable to many artillery attacks.
+The target ship’s Defence, including hull strength and ECM, may prove impenetrable to many Ship Gun attacks.
 
-The attacking ship’s computer level adjusts the artillery’s attack roll.
-A gunnery program will fire the artillery automatically, with a bonus of +50 per level of ship’s computer.
-If a skilled gunner persona is firing the artillery, there is a bonus of +100 per level of ship’s computer.
+The attacking ship’s computer level adjusts the Ship Gun’s attack roll.
+A gunnery program will fire the Ship Gun automatically, with a bonus of +50 per level of ship’s computer.
+If a skilled gunner persona is firing the Ship Gun, there is a bonus of +100 per level of ship’s computer.
 The organic firing bonus is due to the unpredictability of an organic life form firing a weapon.
 
 
@@ -388,28 +389,32 @@ Defensive ECM does not work against them.
 Visually detecting a mine in space is an Impossible Awareness attribute roll.
 Mines are hardy enough to be deployed in the atmosphere or in orbit to be used as fierce surface attack weapons.
 
-== Naval Artillery
-*Naval Artillery is Turn Order 7*
+== Heavy Gun
+[[_naval_artillery]]
+*Heavy Gun is Turn Order 7*
 
-Naval artillery is a bespoke weapon for destroying target vessels and it’s accompanying life forms.
+The Heavy Gun was formerly called Naval Artillery.
+
+A Heavy Gun is a bespoke weapon for destroying a target vessel and its accompanying life forms.
 This weapon is not used to soften a target for boarding, or fire warning shots.
-Naval artillery has only 1 purpose in mind, to destroy the target vessel.
+The Heavy Gun has only 1 purpose, to destroy the target vessel.
 
-Naval artillery is more deadly than its deadly inatmo companion, inflicting many times more damage and many many times more range.
-1 use of naval artillery exhausts a whole day’s worth of fuel.
-For dramatic effect naval artillery can only be fired once a turn.
-Players cannot idly use their naval artillery; it requires a gunnery program and gunners.
-Without this complement, a ship cannot fire its naval artillery.
+A Heavy Gun does many times the damage of its deadly inatmo companion and has many many times the range.
+1 use of a Heavy Gun exhausts a whole day’s worth of fuel.
+For dramatic effect a Heavy Gun can only be fired once a turn.
+Players cannot idly use their Heavy Gun.
+It requires a gunnery program and gunners.
+Without this complement, a ship cannot fire its Heavy Gun.
 
 The player must win an attack roll to damage the target.
-However a miss with naval artillery may still inflict damage on the target vessel.
+However, a miss with a Heavy Gun may still inflict damage on the target vessel.
 A successful attack roll is considered a direct hit and inflicts *2* damage rolls on the target.
 A near miss still does 1 damage roll on the target.
 A near miss is a raw attack roll greater than 442.
 
 Shields can only absorb damage from 1 damage roll in the case of a direct hit.
 
-Naval artillery only works exatmo and cannot cross or be used in the atmosphere.
+A Heavy Gun only works exatmo and its attacks cannot cross into an atmosphere.
 Keeping in mind that a vessel cannot escape into the atmosphere in time to avoid this attack.
 
 == Defensive Systems
@@ -423,7 +428,7 @@ Defences are a mix of combat defences and essential exatmo life support protecti
 . Armour
 . ECM
 . Shields
-. Guns
+. <<_sentry_gun,Sentry Gun>>
 . Actives
 
 == Life Support
@@ -527,7 +532,7 @@ All of this electronic tom-foolery results in a +200 bonus to the ship’s Defen
 
 .*Defence Assist*
 * +200 per Comp Level vs Attack Rolls
-** usually physical attacks like artillery, missiles or mines
+** usually physical attacks like Ship Guns, missiles or mines
 ** Comp Level 3 would get a +600 on Defence vs an attack roll
 * Success Rolls +3% per Computer Level
 ** usually electronic like offensive ECM
@@ -571,7 +576,7 @@ A defensive shield may be a force field or a structural mechanism.
 Both mechanisms work by distributing the destructive force across the entire hull.
 This faux scientific diffusion effectively dampens the damage.
 
-The shields absorb damage from mini-missiles, missiles, artillery, and naval artillery attacks.
+The shields absorb damage from mini-missiles, missiles, Ship Guns and Heavy Guns.
 Shields do not affect ECM, boarding, ramming, mini-mines or mines.
 
 For shields to work the crew must Raise them.
@@ -590,18 +595,17 @@ So the shield above would use 4 weeks of fuel to absorb 400 HPS of damage.
 Shields are also part of the Life Support Onion and the Shields must be destroyed before armour can be reduced.
 This role is passive for shields and is unchanged if they are Raised, or not, and reflected direct damage to the shields system.
 
-== Guns
-A gun is a purely defensive element in spacecraft combat.
-A gun does not sound like a defensive tool, but occasionally the best defence is a good offence.
-Guns on spacecraft are anti-personnel air lock defence weapons.
-In ship-to-ship combat, a gun is an ineffectual weapon.
-However, to prevent boarding or airlock intrusion, a mounted gun can be very effective.
+== Sentry Gun
+[[_guns]]
+A Sentry Gun defends an airlock against boarders.
+Occasionally the best defence is a good offence.
+A Sentry Gun is ineffectual in ship-to-ship combat.
 
-.*Airlock Defensive Guns*
+.*Sentry Guns*
 * operate inside or outside of the airlock
 * operate inatmo or exatmo
-* operates autonomously or by personas
-* has unlimited ammo to defend against boarding
+* operate autonomously or by personas
+* have unlimited ammo to defend against boarding
 ** ammo can be limited to forward plot
 * damaged by Airlock damage location
 
@@ -610,8 +614,8 @@ Actives are automated defensive systems that intercept incoming attacks.
 They can eject micro-missiles, shrapnel, energy blasts, lazer matrices, or crystalline discharges.
 The goal is to dissipate, prematurely detonate, or destroy incoming attacks.
 All Actives function equally.
-Actives can stop grenades, bombs, or artillery.
-Actives cannot stop boarding, ramming, ECM, or naval artillery.
+Actives can stop grenades, bombs, or Ship Gun attacks.
+Actives cannot stop boarding, ramming, ECM, or Heavy Gun attacks.
 
 .*Types of Actives*
 * micro-missiles

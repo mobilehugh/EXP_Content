@@ -546,7 +546,7 @@ Under extreme duress conditions, or after consuming certain foods, the mutant ma
 The descriptions below all suggest the gas is green in colour.
 The player can choose any noticeable cloud colour they like.
 This mutation cannot generate invisible or undetectable gas, and where the gas emits from is obvious.
-If you need a random xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+If you need a random xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 
 include::mutations:partial$phenomic_gas_generation.adoc[]
 
@@ -815,7 +815,7 @@ The combusting material will generate thick vision-obscuring smoke.
 The mutant can instantly heat her back to generate thick smoke.
 
 The cloud does not inhibit one’s ability to breathe, but it is entirely disorienting and vision blocking.
-The plume of smoke can have a strong xref:aliens:biology.adoc#_aroma[Aroma,window=_blank, rel="noopener noreferrer"] and distinct xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+The plume of smoke can have a strong xref:aliens:biology.adoc#_aroma[Aroma,window=_blank, rel="noopener noreferrer"] and distinct xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 The player can choose the smell and colour if she prefers.
 
 The mutant can create a smoke cloud by standing still.
@@ -957,7 +957,7 @@ Bonuses:: Special
 Sometime, somewhere, somehow, this mutant’s body became integrated with an inorganic device.
 The device is part of the mutant’s nervous system, immune system and skeleton.
 The mechanical device gets its energy requirements from the mutant.
-If the mutant has a built-in https://en.wikipedia.org/wiki/Videocassette_recorder/[VCR] she has complete control over it.
+If the mutant has a built-in https://en.wikipedia.org/wiki/Videocassette_recorder[VCR] she has complete control over it.
 All the recorder’s features record, rewind, forward, eject, etc., are as easily controlled as any other bodily function.
 
 Typically the mutant has no idea how the insertion became part of her.
@@ -973,7 +973,7 @@ The players should balance the randomness of the TOY system and the usefulness o
 A player persona with a fusion grenade in there head is funny but should not count as a phenomic mutation.
 
 .*Mechanical Insertion Checklist*
-. Determine xref:hardware:a_introduction.adoc#_toy_type[hardware,window=_blank, rel="noopener noreferrer"].
+. Determine the xref:hardware:a_introduction.adoc#_toy_types[toy type,window=_blank, rel="noopener noreferrer"].
 . Determine xref:combat:hit_locations.adoc[location,window=_blank, rel="noopener noreferrer"].
 
 For experienced players embracing the randomness of TOYS can be a lot of fun.
@@ -1198,7 +1198,7 @@ The gas absorbing organ sits in the mouth and nose of the persona.
 It will grow to cover the lower half of the mutant’s face when activated.
 The mutation is sometimes called an air liver because it filters anything airborne before it gets inside the mutant.
 This makes her immune to most diseases, and very hardy against poisoned gases The mutant receives +5 on her saving throw against any gas attack, and is unaffected by those gases that must be inhaled.
-If there is a dispute over whether a gas needs be inhaled or not the referee should consult the http://expgame.com/?page_id=275sphincter-dice[sphincter dice].
+If there is a dispute over whether a gas needs be inhaled or not the referee should consult the xref:uncombat:sphincter_rolls.adoc[sphincter dice].
 The organ also helps draw air out of the environment, and low oxygen atmospheres affect this mutant very little.
 This mutation increases the mutant’s CR by 2.
 
@@ -1283,7 +1283,7 @@ Frequency:: Constant
 Bonuses:: None
 
 Through the production of light-emitting materials in the skin, this mutant continually glows some unique colour.
-The player can choose the colour, or generate it at xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+The player can choose the colour, or generate it at xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 The light produced is barely enough to read by, but it is enough to be easily seen at night.
 All but the most extreme efforts to contain the glow fail.
 The mutant also registers as a mild radiation anomaly.
@@ -1365,7 +1365,7 @@ Frequency:: Alternating Units
 Bonuses:: CR +5
 
 This mutant can launch a visible beam of radiation from her eyes.
-The beam is her head’s size and usually has a distinct xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+The beam is her head’s size and usually has a distinct xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 Radiating eyes deliver a dose of killing radiation with an intensity of 2-12 (2d6) plus 1 per experience level.
 The mutant must direct the beam at 1 target, and it can pass through armour.
 The player needs to win an attack roll, but the target’s Defence is only 500 plus DEX bonus.
@@ -1426,7 +1426,7 @@ Bonuses:: None
 
 A rubbery organic equivalent replaces the mutant’s skin.
 The player can pick the colour of the mutant’s slippery sheath.
-Or the player can let the dice decide by jumping to xref:hardware:appearance.adoc#_colour_your_whirled[Colour,window=_blank, rel="noopener noreferrer"].
+Or the player can let the dice decide by jumping to xref:hardware:appearance.adoc#_colour[Colour,window=_blank, rel="noopener noreferrer"].
 The mutant can paint her skin with even the most toxic of paints without harming herself.
 The rubbery skin is impenetrable to infections, parasites, fungi, topical poisons and other little critters.
 The rubbery skin does not appear naked, and clothing is optional.

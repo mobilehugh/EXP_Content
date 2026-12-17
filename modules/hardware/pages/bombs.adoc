@@ -142,7 +142,7 @@ There is no saving roll against deafness from the Air Raid Siren.
 === Black Out Bomb
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_energy_drain_grenade[Energy Drain Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_energy_drain[Energy Drain Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 60h, special
 Damage:: Special
 Wate:: 12kg
@@ -164,7 +164,7 @@ They are only damaged if they are in the explosion range.
 === Bomb
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_fragmentation_grenade[Fragmentation Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_fragmentation[Fragmentation Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 20h
 Damage:: 50-500 (50d10)
 Wate:: 25kg
@@ -216,7 +216,7 @@ Getting lost in the 1-kilometre diameter sensory deprivation tank is guaranteed.
 === Cremator
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_napalm_grenade[Napalm Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_napalm[Napalm Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 40h x 160h
 Damage:: 60-600 (60d10)
 Wate:: 39kg
@@ -245,7 +245,7 @@ Only a detailed inspection of equipment, or bodies, will reveal the microscopic 
 === Dissolver
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_corrosive_grenade[Corrosive Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_corrosive[Corrosive Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 60h
 Damage:: 50-400 (50d8)
 Wate:: 25kg
@@ -260,7 +260,7 @@ The dissolver is for clearing out mobs of inorganic (robot) targets.
 === Diversionizer
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_pyrotechnic_grenade[Pyrotechnic Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_pyrotechnic[Pyrotechnic Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 100h
 Damage:: None
 Wate:: 10kg
@@ -276,7 +276,7 @@ include::hardware:partial$pyrotechnic_components.adoc[]
 Smoke::
 The diversionizer’s smoke attack fills the area of effect with very dense smoke.
 The smoke will last for 1-10 (1d10) hours.
-For a fancy smoke colour, jump to the xref:hardware:appearance.adoc#_colour_your_whirled[Colour your whirled,window=_blank, rel="noopener noreferrer"].
+For a fancy smoke colour, jump to the xref:hardware:appearance.adoc#_colour[Colour your whirled,window=_blank, rel="noopener noreferrer"].
 
 Flash::
 The diversionizer’s flash bomb will blind any target that has optical sensors.
@@ -307,7 +307,7 @@ Equipment will be inoperative for 1 hour per level of intensity.
 There is also a 1% chance per level of intensity of permanent
 xref:combat:equipment_damage.adoc#_extent[damage,window=_blank, rel="noopener noreferrer"]
 
-The Emporer is also called an EMP bomb.
+The Emperor is also called an EMP bomb.
 
 === Foam Bomb
 
@@ -333,7 +333,7 @@ A more likely death is dehydration and starvation.
 === Grand Slam
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_big_bertha_grenade[Big Bertha,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_big_bertha[Big Bertha,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 160h
 Damage:: 120-1440 (12d12 x 10)
 Wate:: 50kg
@@ -355,7 +355,7 @@ Topple is versus intensity 25.
 === Gravitas
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_gravruptor_grenade[Gravruptor Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_gravruptor[Gravruptor Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 250h
 Damage:: Special
 Wate:: 50kg
@@ -398,7 +398,7 @@ Each target subtracts 24 HPS from their HPS Total and is flying away at
 === Jumping Jack Blast
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_multiple_explosive_grenade[Multiple Explosive Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_multiple_explosive[Multiple Explosive Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: Special
 Damage:: Special
 Wate:: 45kg
@@ -432,7 +432,7 @@ include::hardware:partial$jumping_jack_pattern.adoc[]
 === Junk Yard
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_magnetic_disruptor_grenade[Magnetic Disruptor Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_magnetic_disruptor[Magnetic Disruptor Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 150h
 Damage:: Special
 Wate:: 37kg
@@ -461,7 +461,7 @@ If there is no reference object, the junkyard bomb will create a satellite of ju
 === Land Scraper
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_energy_grenade[Energy Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_energy[Energy Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 150h x 150h x 10h
 Damage:: 12-480 (12d4 x 10)
 Wate:: 25kg
@@ -474,7 +474,7 @@ This bomb is also called a trench clearer.
 === Lazer Cover
 
 [horizontal]
-Base Weapon:: xref:hardware:aerosols.adoc#_anti_lazer[Anti Lazer Aerosol,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:aerosols.adoc#_antilazer[Antilazer Aerosol,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 70h
 Damage:: None
 Wate:: 50kg
@@ -493,7 +493,7 @@ This bomb is also called the peacemaker.
 === Nerve Bomb
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_gas_grenade[Gas Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_gas[Gas Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 260h
 Damage:: Varies
 Wate:: 25kg
@@ -513,7 +513,7 @@ include::hardware:partial$gas_effect_type.adoc[]
 === Neutron Bomb
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_radiation_grenade[Radiation Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_radiation[Radiation Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 240h
 Damage:: 30-180 (30d6)
 Wate:: 55kg
@@ -532,7 +532,7 @@ What mad alien race would invent such a sick and twisted device?
 === Nuclear Device
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_fusion_grenade[Fusion Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_fusion[Fusion Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 200h
 Damage:: 100-1200 (10d12 x 10)
 Wate:: 42kg
@@ -588,13 +588,13 @@ This bomb colours everything within range to match the same colour as the bomb�
 A paint bomb could paint everything within range in stripes or even plaid.
 Personas caught in the area of effect will be temporarily blinded for 1 minute.
 Unclothed organic personas must save vs intensity 1-6 (1d6) damaging poison.
-To determine the paint colour and pattern, jump to the xref:hardware:appearance.adoc#_colour_your_whirled[Colour your whirled,window=_blank, rel="noopener noreferrer"].
+To determine the paint colour and pattern, jump to the xref:hardware:appearance.adoc#_colour[Colour your whirled,window=_blank, rel="noopener noreferrer"].
 
 
 === Polarizer
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_cryoblast_grenade[Cryoblast Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_cryoblast[Cryoblast Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 160h
 Damage:: 30-300 (30d10)
 Wate:: 25kg
@@ -627,7 +627,7 @@ An organic persona gets a  roll versus intensity 13 to 28 (3d6 + 10) poison.
 === Sky Breaker
 
 [horizontal]
-Base Weapon:: xref:hardware:grenades.adoc#_skylighter_grenade[Skylighter Grenade,window=_blank, rel="noopener noreferrer"]
+Base Weapon:: xref:hardware:grenades.adoc#_skylighter[Skylighter Grenade,window=_blank, rel="noopener noreferrer"]
 Area of Effect:: 800h x 600h
 Damage:: 40-400 (40d10)
 Wate:: 70kg
@@ -654,7 +654,7 @@ The cloud will disperse over 10 to 80 (1d8 x 10) weeks.
 The dense smog requires excavation equipment for removal.
 If the range penalties are in play, the smog counts as opaque.
 The colour of the smog will match the colour of the casing of the bomb.
-To determine the smog colour jump to the xref:hardware:appearance.adoc#_colour_your_whirled[Colour your whirled,window=_blank, rel="noopener noreferrer"].
+To determine the smog colour jump to the xref:hardware:appearance.adoc#_colour[Colour your whirled,window=_blank, rel="noopener noreferrer"].
 
 === Space Modulator
 

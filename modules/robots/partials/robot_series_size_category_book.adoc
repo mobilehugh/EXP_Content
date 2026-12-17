@@ -37,7 +37,7 @@ s|Size
 |xref:robots:series_industrial.adoc#_industrial_builder_robot["Industrial, Builder",window=_blank, rel="noopener noreferrer"]
 |Medium
 
-|xref:robots:series_industrial.adoc#_industrial_lifter_robot["Industrial, Lifter",window=_blank, rel="noopener noreferrer"]
+|xref:robots:series_industrial.adoc#_lifter_i_l["Industrial, Lifter",window=_blank, rel="noopener noreferrer"]
 |Large
 
 |xref:robots:series_industrial.adoc#_industrial_mover_robot["Industrial, Mover",window=_blank, rel="noopener noreferrer"]
@@ -70,10 +70,10 @@ s|Size
 |xref:robots:series_social.adoc[Social,window=_blank, rel="noopener noreferrer"]
 |Medium
 
-|xref:robots:series_transport.adoc#_inatmo_transport_robot["Transport, Inatmo",window=_blank, rel="noopener noreferrer"]
+|xref:robots:series_transport.adoc#_inatmo_t_i["Transport, Inatmo",window=_blank, rel="noopener noreferrer"]
 |Small
 
-|xref:robots:series_transport.adoc#_exatmo_transport_robot["Transport, Exatmo",window=_blank, rel="noopener noreferrer"]
+|xref:robots:series_transport.adoc#_exatmo_t_x["Transport, Exatmo",window=_blank, rel="noopener noreferrer"]
 |Small
 
 |xref:robots:series_veterinarian.adoc#_diagnostic_vet_robot["Veterinarian, Diagnostic",window=_blank, rel="noopener noreferrer"]

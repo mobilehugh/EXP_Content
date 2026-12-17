@@ -97,7 +97,7 @@ s|Comment
 
 |91-93
 |STEP
-|Ignore anthro safety xref:referee_personas:ai_rp.adoc#_exp_ai_mythos[STEP MOM.window=_blank, rel="noopener noreferrer"]
+|Ignore anthro safety (xref:referee_personas:ai_rp.adoc#_mom[STEPMOM,window=_blank, rel="noopener noreferrer"])
 
 |94-96
 |Translation

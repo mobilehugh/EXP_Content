@@ -39,7 +39,7 @@ s|Grenade Type
 |<<_gravruptor,Gravruptor>>
 
 |56-60
-|<<_magnetic_disruptor,Magnetic Disrupter>>
+|<<_magnetic_disruptor,Magnetic Disruptor>>
 
 |61-65
 |<<_mini,Mini>>
@@ -63,7 +63,7 @@ s|Grenade Type
 |<<_radiation,Radiation>>
 
 |95-97
-|<<_skylighter,Sky Lighter>>
+|<<_skylighter,Skylighter>>
 
 |98-99
 |<<_torc,Torc>> 

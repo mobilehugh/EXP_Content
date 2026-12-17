@@ -33,7 +33,7 @@ s|Layer Fails
 |Not part of onion
 
 |--
-|Guns
+|Sentry Gun
 |Not part of onion
 
 |--

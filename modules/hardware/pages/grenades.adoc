@@ -650,7 +650,7 @@ Wate:: 2.95kg
 EXPS:: 300
 Value:: 5500
 
-The sky lighter is an outdoorsy grenade.
+The skylighter is an outdoorsy grenade.
 On detonation, the grenade launches a projectile into the sky.
 After 2-6 (3d3) units, the enormous area of effect is deluged with jagged hail.
 The initial explosion does no damage, but the hailstorm is like nails that melt.

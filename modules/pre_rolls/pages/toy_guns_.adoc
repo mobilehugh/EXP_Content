@@ -23,7 +23,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 include::pre_rolls:example$toy_guns_lazer_rifle.adoc[]
 include::pre_rolls:partial$format_toy.adoc[]
 
-incude::pre_rolls:example$toy_guns_napalm_gun.adoc[]
+include::pre_rolls:example$toy_guns_napalm_gun.adoc[]
 include::pre_rolls:partial$format_toy.adoc[]
 
 include::pre_rolls:example$toy_guns_plasma_rifle.adoc[]

@@ -34,10 +34,10 @@ s|Grenade Type
 |xref:hardware:grenades.adoc#_gravruptor[Gravruptor,window=_blank, rel="noopener noreferrer"]
 
 |34-36
-|xref:hardware:grenades.adoc#_magnetic_disrupter[Magnetic Disrupter,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:grenades.adoc#_magnetic_disruptor[Magnetic Disruptor,window=_blank, rel="noopener noreferrer"]
 
 |37
-|xref:hardware:grenades.adoc#_molecular_disrupter[Molecular Disrupter,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:grenades.adoc#_molecular_disruptor[Molecular Disruptor,window=_blank, rel="noopener noreferrer"]
 
 |38-40
 |xref:hardware:grenades.adoc#_multiple_explosive[Multiple Explosive,window=_blank, rel="noopener noreferrer"]
@@ -52,13 +52,13 @@ s|Grenade Type
 |xref:hardware:grenades.adoc#_radiation[Radiation,window=_blank, rel="noopener noreferrer"]
 
 |52-55
-|xref:hardware:grenades.adoc#_sky_lighter[Sky Lighter,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:grenades.adoc#_skylighter[Skylighter,window=_blank, rel="noopener noreferrer"]
 
 |56-58
 |xref:hardware:grenades.adoc#_torc[Torc,window=_blank, rel="noopener noreferrer"]
 
 |59-62
-|xref:hardware:aerosols.adoc#_anti_lazer[Anti Lazer,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:aerosols.adoc#_antilazer[Antilazer,window=_blank, rel="noopener noreferrer"]
 
 |63
 |xref:hardware:aerosols.adoc#_catabolic_dismodulator[Catabolic Dismodulator,window=_blank, rel="noopener noreferrer"]

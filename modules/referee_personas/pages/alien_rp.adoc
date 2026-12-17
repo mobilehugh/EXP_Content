@@ -194,7 +194,7 @@ include::referee_personas:partial$vocation_determination.adoc[]
 
 === Tool Usage
 Alien tool usage is absolute.
-For a refresher on the implications of alien tool usage to xref:aliens:society.adoc#_alien_tool_usage[Alien Society,window=_blank, rel="noopener noreferrer"].
+For a refresher on the implications of alien tool usage to xref:aliens:society.adoc#_tool_usage[Alien Society,window=_blank, rel="noopener noreferrer"].
 
 include::referee_personas:partial$tool_score_rolled.adoc[]
 

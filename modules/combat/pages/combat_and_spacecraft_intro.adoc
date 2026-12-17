@@ -34,7 +34,7 @@ The organics onboard buckle down while the ship spins to put as much hull betwee
 Spacecraft combat happens at tremendous speed.
 Spacecraft combat happens at tremendous distances.
 There are many ways to attack a spacecraft.
-ECM, ramming, mines, boarding and artillery.
+ECM, ramming, mines, boarding and Ship Guns.
 Most personas will prefer to board and take over a ship due to its value.
 
 Spacecraft Combat has 2 companion sections: xref:combat:combat_and_spacecraft_weapons.adoc[Spacecraft Weapons,window=_blank, rel="noopener noreferrer"] and xref:combat:combat_and_spacecraft_damages.adoc[Spacecraft Damage,window=_blank, rel="noopener noreferrer"].
@@ -151,7 +151,7 @@ A turn in spacecraft combat is very different from a combat unit in the tactical
 Space combat turns are longer and more structured than the free-wheeling 2-second tactical combat unit.
 A combat turn lasts 1 minute and involves a stepwise execution of attacks and defences.
 During a turn, the combatant vessels are wildly jockeying for position at half the speed of light.
-The ship computers are firing missiles, dumping mines, calculating ECM, and aiming artillery.
+The ship computers are firing missiles, dumping mines, calculating ECM, and aiming Ship Guns.
 Most often, the personas will be idle as the players make attack rolls and decisions.
 However, it is also possible for personas to use every unit of the turn doing other stuff.
 
@@ -170,11 +170,11 @@ Personas are not able to assist with an attack and repair the ship simultaneousl
 === Attacking
 Crew can help the ship’s computer and combat systems improve the chances of success.
 A mechanic with artillery skill 2 is assisting a level 3 computer.
-This vocation/computer team makes artillery attacks like a level 5 computer.
+This vocation/computer team makes Ship Gun attacks like a level 5 computer.
 
 If the spacecraft is flush with crew members, the computer can work with a research team to pile up bonuses.
-Before a mechanic, a mercenary and a spie must form a research team before assisting the computer.
-Research teams are located xref:uncombat:task_rolls.adoc#_research_team_composition[somewhere in this book,window=_blank, rel="noopener noreferrer"].
+A mechanic, a mercenary and a spie must form a research team before assisting the computer.
+The rules for forming a research team are xref:uncombat:task_rolls_projects.adoc#_research_team[somewhere in this book,window=_blank, rel="noopener noreferrer"].
 
 === Repairing
 There is enough time during combat turns to accomplish ship repairs.
@@ -212,7 +212,7 @@ Attack Rolls and Success Rolls.
 The first kind of roll is an attack roll.
 Attack rolls are the same as attack rolls in tactical combat.
 Exatmo combat attack rolls use a kilodie and the player must roll over a Defence.
-Attack Rolls are used with physical attacks like mini-missiles, mines, artillery etc.
+Attack Rolls are used with physical attacks like mini-missiles, mines and Ship Guns.
 Win an attack roll and damage the target.
 
 === Success Rolls
@@ -235,7 +235,7 @@ Each turn has a cycle of attack, defend and counter-attack.
 The first strike is the goal, and initiative is essential.
 
 The combat turn cycle goes from fastest to slowest attacks.
-ECM will always act before naval artillery.
+ECM will always act before a Heavy Gun.
 Defences are automatically activated unless the player chooses not to defend.
 Defends and Counters happen simultaneously to the attacks that trigger them.
 They must be activated the crew.
@@ -243,7 +243,7 @@ They must be activated the crew.
 Each spacecraft is randomly created and has a different weapon configuration.
 The attack order only applies to attacks that the spacecraft has.
 1 spacecraft may only have ECM, while another may have ECM and bombs.
-Naval artillery is very rare.
+Heavy Guns are very rare.
 All spacecraft can ram or board.
 All of these attacks are possible in each combat turn.
 
@@ -254,15 +254,15 @@ include::combat:partial$spacecraft_turn_order_web.adoc[]
 Defend are Defensive and Offensive systems that can be used against that attack type.
 So a spacecraft can use ECM against ECM.
 There are specific rules for this interaction.
-When being attacked by Artillery the defending ship can ECM, Shields and Actives against the artillery attack.
+The defending ship can use ECM, Shields and Actives against a Ship Gun attack.
 These could dampen or defeat the actual attack.
 
 There are some Offensive Systems that can be used to defend against other Offensive Systems.
-For Example, Naval Artillery could Defend against a missile, but not a mini-missile or any mine.
+For example, a Heavy Gun could Defend against a missile, but not a mini-missile or any mine.
 
 === Counter
 Counterattacks are opportunities offered to a defending ship.
-For example, a ship being rammed or boarded gets to counterattack with mines or artillery.
+For example, a ship being rammed or boarded gets to counterattack with mines or Ship Guns.
 Counters are detailed on the the Attack Defend Counter Attack Table.
 A Counter is an attack on the attacking ship.
 A Defend is an attack on the attacking attack.
@@ -301,7 +301,7 @@ Each ship has 1 ECM unit, and each crew chooses how to use it for the turn.
 .*Ship One Systems*
 * ECM
 * Ramming
-* Artillery
+* Ship Gun
 * Mines
 * Shields
 * Actives
@@ -309,7 +309,7 @@ Each ship has 1 ECM unit, and each crew chooses how to use it for the turn.
 .*Ship Two Systems*
 * ECM
 * Ramming
-* Artillery
+* Ship Gun
 * Mini-missiles
 
 Ship One has a level 2 computer, and its crew chooses defensive ECM using Defence Assist.
@@ -327,15 +327,15 @@ Neither ECM unit can switch modes during this turn.
 .. Ship One chooses not to ram, so no initiative roll is needed for ramming.
 .. Ship Two’s offensive ECM assists its Ramming Pilot Roll, while Ship One’s defensive ECM makes the ram harder.
 .. Ship One dumps mines as a Counter against Ship Two, resolving the counter simultaneously with the ramming attack.
-.. Artillery or mini-mines would also be permitted counters if available, but missiles and mini-missiles would not.
+.. A Ship Gun or mini-mines would also be permitted counters if available, but missiles and mini-missiles would not.
 .. The mine counter attacks Ship Two, while defensive ECM opposes the ramming attack itself.
 .. For this example, the ram fails and neither ship is disabled by the mine counter.
-. *Artillery is turn order 3.*
-.. Both fire their artillery.
+. *Ship Gun is turn order 3.*
+.. Both fire their Ship Guns.
 .. Both ships are making the same attack type, so the pilots roll initiative.
-.. Ship Two wins the initiative roll shown below and resolves its artillery attack first.
-.. Ship One can defend with ECM, Shields and Actives, and its crew chooses not to make a Counter against the artillery attack.
-.. Both ships remain able to fight, and Ship One resolves its artillery attack next.
+.. Ship Two wins the initiative roll shown below and resolves its Ship Gun attack first.
+.. Ship One can defend with ECM, Shields and Actives, and its crew chooses not to make a Counter against the Ship Gun attack.
+.. Both ships remain able to fight, and Ship One resolves its Ship Gun attack next.
 . *Boarding is turn order 4.*
 .. Neither ship attempts boarding.
 . *Grenades is turn order 5.*
@@ -348,8 +348,8 @@ Neither ECM unit can switch modes during this turn.
 
 [[_example_2]]
 === Initiative
-Both ships choose to fire artillery at turn order 3.
-The pilots roll initiative to determine which ship resolves its artillery attack first.
+Both ships choose to fire their Ship Guns at turn order 3.
+The pilots roll initiative to determine which ship resolves its Ship Gun attack first.
 
 .*Ship One Combat Team*
 * Computer Level 2
@@ -363,5 +363,5 @@ The pilots roll initiative to determine which ship resolves its artillery attack
 * Init = 11 (1d20) + comp 4 + pilot 1 + other 0 = 16
 
 Ship Two wins initiative with 16 against Ship One’s 15.
-Ship Two makes its artillery attack roll first, and Ship One can use the listed defences or choose an available counterattack.
+Ship Two makes its Ship Gun attack roll first, and Ship One can use the listed defences or choose an available counterattack.
 Any chosen defence or counter resolves simultaneously with the attack that triggers it.

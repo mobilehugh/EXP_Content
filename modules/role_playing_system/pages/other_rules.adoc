@@ -134,7 +134,7 @@ The Strength attributes cancel each other out, and the player gets a +1 shift fo
 
 If personas are player personas, it is up to the players to decide which player makes the 4D2 roll.
 
-For more info about shifts jump to xref:role_playing_system:four_dee_two_mechanic.adoc#_shifts[Shifts,window=_blank, rel="noopener noreferrer"].
+For more info about shifts jump to xref:role_playing_system:four_dee_two_adjustments.adoc#_shifts[Shifts,window=_blank, rel="noopener noreferrer"].
 
 == Saving Rolls
 Saving rolls are attribute rolls where the persona may or may not come to harm from the result.

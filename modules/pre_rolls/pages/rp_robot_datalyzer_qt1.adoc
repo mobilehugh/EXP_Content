@@ -155,11 +155,11 @@
 :peripheral_type: Peripheral
 
 :peripheral_1: Damage Analysis
-:peripheral_1_xref: peripherals_utility.adoc#_basic_peripherals
+:peripheral_1_xref: peripherals_utility.adoc#_basic
 :peripheral_1_desc: Assess and recognize damage to self
 
 :peripheral_2: Articulation
-:peripheral_2_xref: peripherals_utility.adoc#_basic_peripherals
+:peripheral_2_xref: peripherals_utility.adoc#_basic
 :peripheral_2_desc: may grab and use external devices
 
 :peripheral_3: 
@@ -179,8 +179,8 @@
 :mutations: yes
 :mutation_type: Mutations
 
-:mutation_1: Heightened Brain Talent
-:mutation_1_xref: psionics.adoc#_heightened_brain_talent
+:mutation_1: Hyperfocus
+:mutation_1_xref: psionics.adoc#_hyperfocus
 :mutation_1_desc: can solve any problem theoretically 
 
 :mutation_2: 

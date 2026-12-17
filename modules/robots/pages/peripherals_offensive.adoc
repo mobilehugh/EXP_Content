@@ -123,7 +123,7 @@ include::robots:partial$peripherals_offensive_2.adoc[]
 This Strike attack is electrified.
 The electro weapon has a damage bonus of 2-16 (2d8) and an attack roll bonus of +100 against robots.
 For more info jump to xref:hardware:armaments.adoc#_electro_weapon[Electro Weapon,window=_blank, rel="noopener noreferrer"].
-Use the table at <<_striking_peripheral, Striking Peripheral>> to generate the attack type.
+Use the table at <<_strike_attack,Strike Attack>> to generate the attack type.
 
 === Fling Attack
 The robot may use one of her peripherals as a deadly ranged weapon.
@@ -154,7 +154,7 @@ If attack is to inflict 12 hit points of damage, it delivers a 12 intensity stun
 The target must win a saving roll against her Constitution or be stunned.
 Organic targets are stunned for 1-4 minutes, and inorganic targets are stunned for 1-4 units.
 For more info jump to xref:hardware:armaments.adoc#_stun_weapons[Stun Weapon,window=_blank, rel="noopener noreferrer"].
-Use the table at <<_striking_peripheral, Striking Peripheral>> to generate the attack type.
+Use the table at <<_strike_attack,Strike Attack>> to generate the attack type.
 
 === Advance Attack Level
 The player makes 1 roll on the more dangerous Attack Table 3.
@@ -177,7 +177,7 @@ Use the table at <<_fling_attack,Fling Attack>> to generate the fling attack typ
 This Strike attack increases its density on contact.
 The inertia weapon does triple the weapon damage plus 10 hit points.
 For more info jump to xref:hardware:armaments.adoc#_inertia_weapon[Inertia Weapon,window=_blank, rel="noopener noreferrer"].
-Use the table at <<_striking_peripheral, Striking Peripheral>> to generate the attack type.
+Use the table at <<_strike_attack,Strike Attack>> to generate the attack type.
 
 === Multiple Attacks
 The player makes 3 rolls on Attack Table 2.
@@ -260,7 +260,7 @@ There are no damage bonuses for this attack.
 This Strike attack vibrates at damaging harmonic frequency.
 The vibro weapon has a damage bonus of +20 and an attack roll bonus of +100.
 For more info jump to xref:hardware:armaments.adoc#_vibro_weapon[Vibro Weapon,window=_blank, rel="noopener noreferrer"].
-Use the table at <<_striking_peripheral, Striking Peripheral>> to generate the attack type.
+Use the table at <<_strike_attack,Strike Attack>> to generate the attack type.
 
 === Advance Attack Level
 The player makes 1 roll on the ever so more dangerous Attack Table 4.
@@ -297,7 +297,7 @@ The player must win a Fling attack roll to hit the target hex.
 Like all grenades, close does count.
 The grenade is an area of effect weapon damaging, targets and colleagues alike.
 The attack has a range of 2 hexes per point of Strength.
-To determine the grenade type jump to xref:hardware:grenades.adoc#_grenade_type[Grenades,window=_blank, rel="noopener noreferrer"].
+To determine the grenade type jump to xref:hardware:grenades.adoc#_generate_type[Grenades,window=_blank, rel="noopener noreferrer"].
 
 === Gun
 This is most likely a baked in weapon for the robot to use.
@@ -368,5 +368,5 @@ Robots have a 0 Mind score.
 The player uses the robot’s Intelligence score for mutations that depend on Mind.
 
 The mutation type can be a Psionic Mutation or a Phenomic Mutation.
-If the player rolls less than her constitution score on 1d100, the attack has a xref:mutations:phenomics.adoc#_combat[Phenomic Mutation,window=_blank, rel="noopener noreferrer"] effect.
-If the 1d100 roll is greater than her constitution score, the attack has a xref:mutations:psionics.adoc#_combat[Psionic Mutation,window=_blank, rel="noopener noreferrer"] effect.
+If the player rolls less than her constitution score on 1d100, the attack has a xref:mutations:mutating.adoc#_combat[Phenomic Mutation,window=_blank, rel="noopener noreferrer"] effect.
+If the 1d100 roll is greater than her constitution score, the attack has a xref:mutations:mutating.adoc#_combat_2[Psionic Mutation,window=_blank, rel="noopener noreferrer"] effect.

@@ -42,7 +42,7 @@ s|Shoot
 |===
 5+<|ROW 1 lists the attack table headings.
 
-s|xref:combat:attack_types.adoc#_attack_types[Attack Type,window=_blank]
+s|xref:combat:attack_types.adoc[Attack Type,window=_blank]
 4+|Type of attack being used. Striking vs projectile vs powered.
 
 s|Skilled

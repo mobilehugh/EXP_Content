@@ -109,7 +109,7 @@ s|Comment
 
 |92-93
 |STEP
-|Ignore organic life form safety (STEP MOM)
+|Ignore organic life form safety (STEPMOM)
 
 |94-96
 |Transport

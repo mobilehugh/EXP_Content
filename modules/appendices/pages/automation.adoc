@@ -47,7 +47,7 @@ There are presently no VTTs that are compatible with EXP.
 * https://foundryvtt.com[Foundry - For the devs!, window="_blank", rel="noopener noreferrer"]
 * https://roll20.net[Roll20 - For their cash!, window="_blank", rel="noopener noreferrer"]
 * https://www.rptools.net/[RPTools - For the FOSS!, window="_blank", rel="noopener noreferrer"]
-* https://https://www.owlbear.rodeo[Owlbear Rodeo - For the people!, window="_blank", rel="noopener noreferrer"]
+* https://www.owlbear.rodeo[Owlbear Rodeo - For the people!, window="_blank", rel="noopener noreferrer"]
 
 === Plague Years (2020-2022)
 During the plague years many many new virtual tabletops and online aids came into being. 

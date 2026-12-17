@@ -15,7 +15,7 @@ s|Bonus
 |2
 |+1 per special drive level
 
-|xref:robots:series_industrial.adoc#_industrial_lifter_robot[IL-Lifter,window=_blank, rel="noopener noreferrer"]
+|xref:robots:series_industrial.adoc#_lifter_i_l[Lifter (I-L),window=_blank, rel="noopener noreferrer"]
 |2
 |+1 per 50 tonnes cargo
 
@@ -31,11 +31,11 @@ s|Bonus
 |4
 |+ 4 per cabin guest.
 
-|xref:robots:series_transport.adoc#_exatmo_transport_robot[TX-Exatmo Transport,window=_blank, rel="noopener noreferrer"]
+|xref:robots:series_transport.adoc#_exatmo_t_x[Exatmo (T-X),window=_blank, rel="noopener noreferrer"]
 |2
 |+3 if exatmo drives
 
-|xref:robots:series_transport.adoc#_inatmo_transport_robot[TI-Inatmo Transport,window=_blank, rel="noopener noreferrer"]
+|xref:robots:series_transport.adoc#_inatmo_t_i[Inatmo (T-I),window=_blank, rel="noopener noreferrer"]
 |2
 |+3 if inatmo drives
 

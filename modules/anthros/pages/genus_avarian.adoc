@@ -18,7 +18,7 @@ Avarians are not humans with wings.
 An avarian has 2 legs, 2 arms, a torso and a face.
 Feathers or down cover their skin, they sport beaks, and they have clawed hands and feet.
 
-Some avarians from popular culture are https://en.wikipedia.org/wiki/Ekek[ekek,window=_blank, rel="noopener noreferrer"], https://en.wikipedia.org/wiki/Karura[kakura,window=_blank, rel="noopener noreferrer"], https://en.wikipedia.org/wiki/Garuda[garuda,window=_blank, rel="noopener noreferrer"], and https://en.wikipedia.org/wiki/Thoth[Thoth,window=_blank, rel="noopener noreferrer"].
+Some avarians from popular culture are https://en.wiktionary.org/wiki/ekek[ekek,window=_blank, rel="noopener noreferrer"], https://en.wikipedia.org/wiki/Karura[kakura,window=_blank, rel="noopener noreferrer"], https://en.wikipedia.org/wiki/Garuda[garuda,window=_blank, rel="noopener noreferrer"], and https://en.wikipedia.org/wiki/Thoth[Thoth,window=_blank, rel="noopener noreferrer"].
 
 
 == Hatching Data

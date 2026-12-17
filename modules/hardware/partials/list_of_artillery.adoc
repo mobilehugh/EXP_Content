@@ -37,7 +37,7 @@ s|Artillery
 |<<_howblitzer,Howblitzer>>
 
 |28-31
-|xref:hardware:artillery.adoc#_howglitzer[Howglizter,window=_blank]
+|xref:hardware:artillery.adoc#_howglitzer[Howglitzer,window=_blank]
 
 |32-39
 |<<_howitzer,Howitzer>>

@@ -43,7 +43,7 @@ s|Duration
 |1-4 days
 
 |91-99
-|xref:hardware:pharma.adoc#_pharma_type[Pharma Effect]
+|xref:hardware:pharma.adoc#_generate_type[Pharma Effect]
 |As rolled. 
 
 |00

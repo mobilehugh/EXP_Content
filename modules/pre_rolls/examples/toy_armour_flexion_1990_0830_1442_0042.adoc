@@ -19,5 +19,5 @@
 :toy_value: 500
 :tech_level: 10
 :toy_info: Defence +150 vs bullets 
-:hardware_xref: armour.adoc#_flexion
+:hardware_xref: armour.adoc#_flexion_covering
 :toy_xref: toy_armour_.adoc#_flexion

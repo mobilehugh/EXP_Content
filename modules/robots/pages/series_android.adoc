@@ -44,7 +44,7 @@ include::ROOT:partial$articulate.adoc[]
 |-42
 
 |*Size*
-|Medium (xref:anthros:generate_attributes.adoc#_anthro_size[Anthro Size])
+|Medium (xref:anthros:anthro_size.adoc[Anthro Size])
 
 |*Value*
 |10,0000,000

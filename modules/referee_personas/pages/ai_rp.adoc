@@ -124,7 +124,7 @@ It is not possible for an expedition to destroy a mobile AIs power source separa
 
 ==== Mobile AI Size
 Mobile AI has a base wate of 50kg plus 10 kg per point of Intelligence.
-A mobile AI can have a shape like a xref:robots:appearance.adoc#_robotic_basic_shaper[robotic shape, window=_blank, rel="noopener noreferrer"].
+A mobile AI can have a shape like a xref:robots:appearance.adoc#_robotic_basic_shape[robotic shape, window=_blank, rel="noopener noreferrer"].
 
 === Etheric
 This AI is the classic consciousness in the intertubes.

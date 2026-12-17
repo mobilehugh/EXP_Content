@@ -106,7 +106,7 @@
 :attack_1_desc: must win CF to ram; 1d4+1d4@3h/u
 
 :attack_2: Dagger point
-:attack_2_xref: peripherals_offensive.adoc#_striking_peripheral
+:attack_2_xref: peripherals_offensive.adoc#_strike_attack
 :attack_2_desc: Strike; 1d4 damage
 
 :attack_3: 
@@ -152,7 +152,7 @@
 :peripheral_type: Peripheral
 
 :peripheral_1: Lash
-:peripheral_1_xref: peripherals_utility.adoc#_basic_peripherals
+:peripheral_1_xref: peripherals_utility.adoc#_basic
 :peripheral_1_desc: grab and lift things
 
 :peripheral_2: 

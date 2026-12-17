@@ -18,16 +18,16 @@ s|Counter
 |ECM
 |Mini-mines +
 Mines +
-Artillery
+Ship Gun
 
 |3
-|Artillery
+|Ship Gun
 |ECM +
 Shields +
 Actives
 |Mini-missiles +
 Missiles +
-Artillery
+Ship Gun
 
 
 |4
@@ -35,7 +35,7 @@ Artillery
 |ECM
 |Mini-mines +
 Mines +
-Artillery
+Ship Gun
 
 |5
 |Mini-missile
@@ -44,13 +44,13 @@ Artillery
 Shields +
 Actives
 |Missiles +
-Artillery
+Ship Gun
 
 |
 |Mini-mine
 |Actives
 |Missiles +
-Artillery
+Ship Gun
 
 |6
 |Missile
@@ -58,7 +58,7 @@ Artillery
 |ECM +
 Actives +
 Shields +
-Naval Artillery
+Heavy Gun
 |--
 
 |
@@ -68,10 +68,10 @@ Naval Artillery
 
 
 |7
-|Naval Artillery
+|Heavy Gun
 |ECM +
 Shields
-|Naval Artillery +
+|Heavy Gun +
 Missiles
 
 s|Order

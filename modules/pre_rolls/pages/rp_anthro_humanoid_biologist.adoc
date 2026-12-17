@@ -75,8 +75,8 @@
 :mutations: yes
 :mutation_type: Mutations
 
-:mutation_1: Heightened Brain Talent
-:mutation_1_xref: psionics.adoc#_heightened_brain_talent
+:mutation_1: Hyperfocus
+:mutation_1_xref: psionics.adoc#_hyperfocus
 :mutation_1_desc: Go unconscious to solve problems.
 
 :mutation_2: Polar Disruption
@@ -91,8 +91,8 @@
 :mutation_4_xref: psionics.adoc#_weather_tell
 :mutation_4_desc: Predict the weather.
 
-:mutation_5: Photosynthetic Skin
-:mutation_5_xref: phenomics.adoc#_photosynthetic_skin
+:mutation_5: Photosynthesis
+:mutation_5_xref: phenomics.adoc#_photosynthesis
 :mutation_5_desc: Heal in sunlight.
 
 

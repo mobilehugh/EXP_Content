@@ -6,27 +6,27 @@ If both actions have the same order, use initiative.
 * Counter: ECM
 . *Ramming*
 * Defend: ECM
-* Counter: Mini-mines, Mines, Artillery
-. *Artillery*
+* Counter: Mini-mines, Mines, Ship Gun
+. *Ship Gun*
 * Defend: ECM, Shields, Actives
-* Counter: Mini-missiles, Missiles, Artillery
+* Counter: Mini-missiles, Missiles, Ship Gun
 . *Boarding*
 * Defend: ECM
-* Counter: Mini-mines, Mines, Artillery
+* Counter: Mini-mines, Mines, Ship Gun
 . *Grenades*
 * *Mini-missile*
 ** Defend: ECM, Shields, Actives
-** Counter: Missiles, Artillery
+** Counter: Missiles, Ship Gun
 * *Mini-mine*
 ** Defend: Actives
-** Counter: Missiles, Artillery
+** Counter: Missiles, Ship Gun
 . *Bombs*
 * *Missile*
-** Defend: ECM, Actives, Shields, Naval
+** Defend: ECM, Actives, Shields, Heavy Gun
 ** Counter: --
 * *Mine*
 ** Defend: Actives
 ** Counter: --
-. *Naval Artillery*
+. *Heavy Gun*
 * Defend: ECM, Shields
-* Counter: Naval Artillery, Missiles
+* Counter: Heavy Gun, Missiles

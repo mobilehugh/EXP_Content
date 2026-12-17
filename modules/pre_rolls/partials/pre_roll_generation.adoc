@@ -27,7 +27,7 @@ s|Departmental (1d100)
 |37-68
 
 |061-065
-|xref:pre_rolls:toy_aerosol_.adoc#_radar[Radar,window=_blank, rel="noopener noreferrer"]
+|xref:pre_rolls:toy_aerosol_.adoc#_matter_detector[Matter Detector,window=_blank, rel="noopener noreferrer"]
 |37-68
 
 |066-075
@@ -183,13 +183,11 @@ s|Departmental (1d100)
 |71-77
 
 |301-320
-|xref:pre_rolls:toy_biorepair_.adoc#
-_vedi_kit[Vedi Kit,window=_blank, rel="noopener noreferrer"]
+|xref:pre_rolls:toy_biorepair_.adoc#_vedi_kit[Vedi Kit,window=_blank, rel="noopener noreferrer"]
 |78-92
 
 |321-325
-|xref:pre_rolls:toy_biorepair_.adoc#
-_vedical_kit[Vedical Kit,window=_blank, rel="noopener noreferrer"]
+|xref:pre_rolls:toy_biorepair_.adoc#_vedical_kit[Vedical Kit,window=_blank, rel="noopener noreferrer"]
 |93-00
 
 
@@ -364,7 +362,7 @@ _vedical_kit[Vedical Kit,window=_blank, rel="noopener noreferrer"]
 3+^|xref:pre_rolls:toy_junque_.adoc[Junque,window=_blank, rel="noopener noreferrer"]
 
 |576-585
-|xref:pre_rolls:toy_junque_.adoc#_book[Colouring Book,window=_blank, rel="noopener noreferrer"]
+|xref:pre_rolls:toy_junque_.adoc#_colouring_book[Colouring Book,window=_blank, rel="noopener noreferrer"]
 |01-15
 
 |586-595
@@ -384,7 +382,7 @@ _vedical_kit[Vedical Kit,window=_blank, rel="noopener noreferrer"]
 |61-75
 
 |626-650
-|xref:pre_rolls:toy_junque_.adoc#fiddle_junk[Whiz and Click,window=_blank, rel="noopener noreferrer"]
+|xref:pre_rolls:toy_junque_.adoc#_fiddle_junk[Whiz and Click,window=_blank, rel="noopener noreferrer"]
 |76-00
 
 
@@ -509,7 +507,7 @@ _vedical_kit[Vedical Kit,window=_blank, rel="noopener noreferrer"]
 |80-86
 
 |867-873
-|xref:pre_rolls:toy_pharma_.adoc#_regen_limb[Regen Limb,window=_ blank]
+|xref:pre_rolls:toy_pharma_.adoc#_regen_limb[Regen Limb,window=_blank, rel="noopener noreferrer"]
 |87-93
 
 |874-880
@@ -581,7 +579,7 @@ _vedical_kit[Vedical Kit,window=_blank, rel="noopener noreferrer"]
 |24-46
 
 |974-983
-|xref:pre_rolls:toy_vehicle_.adoc#_pogo_planter.adoc[Pogo Planter, window=_blank, rel="noopener noreferrer"]
+|xref:pre_rolls:toy_vehicle_.adoc#_pogo_planter[Pogo Planter, window=_blank, rel="noopener noreferrer"]
 |47-69
 
 |984-993

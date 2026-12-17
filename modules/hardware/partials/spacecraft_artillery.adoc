@@ -1,10 +1,10 @@
-.*Spacer Artillery Type Table*
+.*Ship Gun Type Table*
 [width="75%",cols="^1,<2",frame="all", stripes="even"]
 |===
-2+<|Artillery for inatmo and exatmo combat. 
+2+<|Ship Guns for inatmo and exatmo combat.
 
 s|Roll 1d100
-s|Artillery Type
+s|Ship Gun Type
 
 |01
 |xref:hardware:artillery.adoc#_annihilator[Annihilator,window=_blank, rel="noopener noreferrer"]
@@ -28,7 +28,7 @@ s|Artillery Type
 |xref:hardware:artillery.adoc#_fission_artillery[Fission Artillery,window=_blank, rel="noopener noreferrer"]
 
 |23-26
-|xref:hardware:artillery.adoc#_howglizter[Howglizter,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:artillery.adoc#_howglitzer[Howglitzer,window=_blank, rel="noopener noreferrer"]
 
 |27-30
 |xref:hardware:artillery.adoc#_howblitzer[Howblitzer,window=_blank, rel="noopener noreferrer"]
@@ -91,6 +91,6 @@ s|Artillery Type
 |Ref’s Own Table
 
 s|Roll 1d100
-s|Artillery Type
+s|Ship Gun Type
 
 |===

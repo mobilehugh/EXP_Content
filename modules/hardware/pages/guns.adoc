@@ -620,7 +620,7 @@ The full automatic lazer pistol is a hand held lazer weapon with a rapid-fire op
 The F weapon type releases 15 charges in 1 unit.
 When flotto is employed the player makes 5 attack rolls in 1 unit.
 Each successful attack roll scores 0-3 (d4-1) lazer bolts of damage.
-For a discussion of full auto (flotto) attacks jump to xref:combat:attack_types.adoc#_type_f_attacks[Flotto Attacks].
+For a discussion of full auto (flotto) attacks jump to xref:combat:attack_frequency.adoc#_flotto_attacks[Flotto Attacks].
 
 The medium powered full auto lazer pistol damage is 2-20 and its wate is 1.8kg.
 This weapon can also be dubbed as a flap gun or flotto lazer pistol.
@@ -653,7 +653,7 @@ The full automatic lazer rifle is a two handed weapon with a rapid fire option.
 The F weapon type releases 15 charges in 1 unit.
 When flotto is employed the player makes 5 attack rolls in 1 unit.
 Each successful attack roll scores 0-3 (d4-1) lazer bolts of damage.
-For a discussion of full auto (flotto) attacks jump to xref:combat:attack_types.adoc#_type_f_attacks[Flotto Attacks].
+For a discussion of full auto (flotto) attacks jump to xref:combat:attack_frequency.adoc#_flotto_attacks[Flotto Attacks].
 
 The medium powered full auto lazer rifle damage is 3-30 and its wate is 4.0kg
 This weapon is also known as a lazer Gatling, a fair (“faller”) gun, or a flotto lazer rifle.
@@ -688,7 +688,7 @@ A full automatic pistol fires bullets, and tosses outspent shell casings.
 The F weapon type releases 15 rounds in 1 unit.
 When flotto is employed the player makes 5 attack rolls in 1 unit.
 Each successful attack roll scores 0-3 (d4-1) rounds of damage.
-For a discussion of full auto (flotto) attacks jump to xref:combat:attack_types.adoc#_type_f_attacks[Flotto Attacks].
+For a discussion of full auto (flotto) attacks jump to xref:combat:attack_frequency.adoc#_flotto_attacks[Flotto Attacks].
 The rate of fire is determined by trigger squeeze.
 
 The medium powered full-auto pistol damage is 2-16 and its wate is 1.5kg
@@ -722,7 +722,7 @@ The full-auto rifle is the standard weapon of military service.
 The F weapon type releases 15 rounds in 1 unit.
 When flotto is employed the player makes 5 attack rolls in 1 unit.
 Each successful attack roll scores 0-3 (d4-1) rounds of damage.
-For a discussion of full auto (flotto) attacks jump to xref:combat:attack_types.adoc#_type_f_attacks[Flotto Attacks].
+For a discussion of full auto (flotto) attacks jump to xref:combat:attack_frequency.adoc#_flotto_attacks[Flotto Attacks].
 The rate of fire is determined by trigger squeeze.
 
 The medium powered full auto rifle damage is 3-30 and its wate is 3.6kg.
@@ -1002,7 +1002,7 @@ Grapple guns have a off label use of being used to hit and pull in unwilling tar
 There is no ruleset for land fishing.
 A recommended approach would be to first compare wates.
 If wates are comparable (medium-sized vs medium-sized) then move to Strength challenges. 
-To compare personas competing by attribute jump to xref:uncombat:attribute_rolls.adoc#_attribute_competition[Attribute Competition].
+To compare personas competing by attribute jump to xref:uncombat:attribute_rolls.adoc#_attribute_challenge[Attribute Challenge].
 
 A malfunction with this weapon indicates a mechanism jam.
 
@@ -1157,7 +1157,7 @@ The gun makes the classic pinging, zapping or crackling noise.
 Ionized gasses ejected from the emission chamber create a mild kickback.
 The lazer beam itself is continuous and invisible. 
 Often the lazer beam is given a colour to assist in targeting.
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour] if you want a fancy beam colour.
+Jump to xref:hardware:appearance.adoc#_colour[Colour] if you want a fancy beam colour.
 
 The medium powered lazer pistol damage is 2-20 (2d10) and its wate is 1.15kg.
 The lazer pistol is also called a phaser or blaster.
@@ -1262,7 +1262,7 @@ include::hardware:partial$needler_effects.adoc[]
 .*Pharma*
 Pharma is a special ammo type that injects a pharma into the target. 
 In this case, the needler is a long range hypodermic needle.
-To determine the med injected jump to xref:hardware:pharma.adoc#_pharma_type[Pharmaceuticals].
+To determine the med injected jump to xref:hardware:pharma.adoc#_generate_type[Pharmaceuticals].
 If the pharma is beneficial to the persona, they can choose to fail their saving roll.
 This way long range healing pharma can still help the persona. 
 The value of the pharma is multiplied ten fold in this format.
@@ -1288,7 +1288,7 @@ The plasma pistol deploys an organized plasma bolt to inflict damage.
 The damage is inflicted by heat and shock wave. 
 The bolt is discrete in nature and not a beam of energy.
 Each plasma pistol may have an unique bolt colour. 
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour].
+Jump to xref:hardware:appearance.adoc#_colour[Colour].
 
 A malfunction indicates a misfire and this weapon does not jam.
 
@@ -1308,7 +1308,7 @@ The plasma rifle deploys an organized plasma bolt to inflict damage.
 The damage is inflicted by heat and shock wave. 
 The bolt is discrete in nature and not a beam of energy.
 Each plasma rifle may have an unique bolt colour. 
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour].
+Jump to xref:hardware:appearance.adoc#_colour[Colour].
 
 A malfunction indicates a misfire and this weapon does not jam.
 
@@ -1507,7 +1507,7 @@ The gun makes the classic pinging, zapping or crackling noise.
 Ionized gasses ejected from the emission chamber create a mild kickback.
 The lazer beam itself is continuous and invisible. 
 Often the lazer beam is given a colour to assist in targeting.
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour] if you want a fancy beam colour.
+Jump to xref:hardware:appearance.adoc#_colour[Colour] if you want a fancy beam colour.
 
 The medium powered semi-auto lazer pistol damage is 2-20 (2d10) and its wate is 1.6kg.
 This weapon is also called a phaser, blaster or sotto lazer pistol.
@@ -1542,7 +1542,7 @@ The gun makes the classic pinging, zapping or crackling noise.
 Ionized gasses ejected from the emission chamber create a mild kickback.
 The lazer beam itself is continuous and invisible. 
 Often the lazer beam is given a colour to assist in targeting.
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour] if you want a fancy beam colour.
+Jump to xref:hardware:appearance.adoc#_colour[Colour] if you want a fancy beam colour.
 
 The medium powered semi-auto lazer rifle damage is 3-30 (3d10) and its wate is 3.8kg.
 This weapon is also called a phaser, blaster or sotto lazer rifle.
@@ -1808,7 +1808,7 @@ The lethal attacks make the classic pinging, zapping or crackling noises.
 Ionized gasses ejected from the emission chamber create a mild kickback.
 The lazer beam itself is continuous and invisible. 
 Often the lazer beam is given a colour to assist in targeting.
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour] if you want a fancy beam colour.
+Jump to xref:hardware:appearance.adoc#_colour[Colour] if you want a fancy beam colour.
 
 .*Stun and Blind*
 Both stun and blind have to score a hit to stun or blind the target.
@@ -1852,7 +1852,7 @@ The lethal attacks make the classic pinging, zapping or crackling noises.
 Ionized gasses ejected from the emission chamber create a mild kickback.
 The lazer beam itself is continuous and invisible. 
 Often the lazer beam is given a colour to assist in targeting.
-Jump to xref:hardware:appearance.adoc#_colour_your_whirled[Colour] if you want a fancy beam colour.
+Jump to xref:hardware:appearance.adoc#_colour[Colour] if you want a fancy beam colour.
 
 .*Stun and Blind*
 Both stun and blind must score a hit to stun or blind the target.

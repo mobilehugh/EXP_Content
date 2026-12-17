@@ -1,5 +1,5 @@
 .*Spacecraft System Damage Table*
-[width="75%",cols="^1,<1,<1",frame="all", stripes="even"]
+[width="75%",cols="^26,<44,<30",frame="all", stripes="even"]
 |===
 3+<|Damage report!
 
@@ -97,11 +97,11 @@ s|Externals
 
 |86-88
 |
-|Guns
+|Sentry Gun
 
 |89-91
 |
-|Artillery
+|Ship Gun
 
 |92-94
 |
@@ -113,7 +113,7 @@ s|Externals
 
 |98-99
 |
-|Naval Artillery
+|Heavy Gun
 
 |00
 s|Ref’s Own Table

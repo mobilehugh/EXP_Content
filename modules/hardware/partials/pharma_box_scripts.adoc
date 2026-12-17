@@ -6,7 +6,7 @@ s|Roll 1d100
 s|Pharmaceutical Type
 
 |01-34
-|xref:hardware:pharma.adoc#_cures[Cure,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:pharma.adoc#_cure[Cure,window=_blank, rel="noopener noreferrer"]
 
 |35-39
 |xref:hardware:pharma.adoc#_narcotic[Narcotic,window=_blank, rel="noopener noreferrer"]
@@ -18,7 +18,7 @@ s|Pharmaceutical Type
 |xref:hardware:pharma.adoc#_inoculation[Inoculation,window=_blank, rel="noopener noreferrer"]
 
 |90-99
-|xref:hardware:pharma.adoc#_intumescence[Intumescence,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:pharma.adoc#_intumescent[Intumescence,window=_blank, rel="noopener noreferrer"]
 
 |00
 |Ref’s Own Table

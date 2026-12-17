@@ -19,7 +19,7 @@ s|Bomb Type
 |xref:hardware:bombs.adoc#_black_out_bomb[Black Out Bomb,window=_blank, rel="noopener noreferrer"]
 
 |15-17
-|xref:hardware:bombs.adoc#_lazer_bomb[Lazer Bomb,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:bombs.adoc#_land_scraper[Land Scraper,window=_blank, rel="noopener noreferrer"]
 
 |18-24
 |xref:hardware:bombs.adoc#_bomb[Bomb,window=_blank, rel="noopener noreferrer"]
@@ -61,7 +61,7 @@ s|Bomb Type
 |xref:hardware:bombs.adoc#_robot_bomb[Robot Bomb,window=_blank, rel="noopener noreferrer"]
 
 |64-66
-|xref:hardware:bombs.adoc#_emporer[Emporer,window=_blank, rel="noopener noreferrer"]
+|xref:hardware:bombs.adoc#_emperor[Emperor,window=_blank, rel="noopener noreferrer"]
 
 |67-69
 |xref:hardware:bombs.adoc#_foam_bomb[Foam Bomb,window=_blank, rel="noopener noreferrer"]

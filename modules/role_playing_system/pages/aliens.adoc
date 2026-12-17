@@ -291,7 +291,7 @@ Biologist::
 The biologist dedicates herself to studying the organic world.
 These studies range from its denizens to it’s cultures.
 The player can add AWE to her persona’s attributes if she randomly chose this vocation.
-Every biologist gets 2 xref:vocations:biologist.adoc#biologist_skills[biologist skills,window=_blank, rel="noopener noreferrer"].
+Every biologist gets 2 xref:vocations:biologist.adoc#_expertise[biologist skills,window=_blank, rel="noopener noreferrer"].
 
 Knite::
 The knite dedicates herself to promoting order, or chaos, by connecting the Physical and Think Spaces. 
@@ -305,23 +305,23 @@ Mechanic::
 The mechanic dedicates herself to studying the inorganic world.
 These studies range from robots to scientific systems.
 The player can add INT to her persona’s attributes if she randomly chose this vocation.
-The player can add a xref:vocations:mechanic.adoc#_mechanic_abilities[mechanic ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation. 
-Every mechanic gets 2 xref:vocations:mechanic.adoc#_mechanic_skills[mechanic skills,window=_blank, rel="noopener noreferrer"].
+The player can add a xref:vocations:mechanic.adoc#_gifts[mechanic ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation.
+Every mechanic gets 2 xref:vocations:mechanic.adoc#_expertise[mechanic skills,window=_blank, rel="noopener noreferrer"].
 
 Mercenary::
 The mercenary works hard to promoting order, or change, via violence.
 Mercenaries are not psychotic, violent or cruel.
 They are skilled in the art of war and weapons.
 The player can add STR to her persona’s attributes if she randomly chose this vocation.
-The player can add a xref:vocations:mercenary.adoc#_mercenary_abilities[mercenary ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation. 
-Every mercenary gets 2 xref:vocations:mercenary.adoc#_mercenary_skills[mercenary skills,window=_blank, rel="noopener noreferrer"].
+The player can add a xref:vocations:mercenary.adoc#_gifts[mercenary ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation.
+Every mercenary gets 2 xref:vocations:mercenary.adoc#_expertise[mercenary skills,window=_blank, rel="noopener noreferrer"].
 
 Nomad::
 The nomad prides herself on surviving and integrating into her surrounding world.
 These survival skills include all aspects of survival, travel and shelter in all terrains.
 The player can add CON to her persona’s attributes if she randomly chose this vocation.
-The player can add a xref:vocations:nomad.adoc#_nomadic_abilities[nomad ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation. 
-Every nomad gets 2 xref:vocations:nomad.adoc#_nomadic_biomes[nomad biomes,window=_blank, rel="noopener noreferrer"].
+The player can add a xref:vocations:nomad.adoc#_gifts[nomad ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation.
+Every nomad gets 2 xref:vocations:nomad.adoc#_biome[nomad biomes,window=_blank, rel="noopener noreferrer"].
 
 Nothing::
 The nothing vocation obsesses with all things mundane.
@@ -334,14 +334,14 @@ Spie::
 The spie is devoted to all things deceptive, sneaky and underhanded.
 The realm of the spie includes disguises, sneaking and assassination.
 The player can add CON to her persona’s attributes if she randomly chose this vocation.
-The player can add a xref:vocations:spie.adoc#_spie_abilities[spie ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation. 
-Every spie gets 2 xref:vocations:spie.adoc#_spie_tricks[spie tricks,window=_blank, rel="noopener noreferrer"].
+The player can add a xref:vocations:spie.adoc#_gifts[spie ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation.
+Every spie gets 2 xref:vocations:spie.adoc#_expertise[spie tricks,window=_blank, rel="noopener noreferrer"].
 
 Veterinarian::
 The veterinarian is devoted to repairing and improving all organic beings.
 This practice includes diagnosis, surgery and medications.
-The player can add a xref:vocations:veterinarian.adoc#_vet_abilities[vet ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation. 
-Every vet gets 2 xref:vocations:veterinarian.adoc#_vet_skills[vet skills,window=_blank, rel="noopener noreferrer"].
+The player can add a xref:vocations:veterinarian.adoc#_gifts[vet ability,window=_blank, rel="noopener noreferrer"] if she randomly chose this vocation.
+Every vet gets 2 xref:vocations:veterinarian.adoc#_expertise[vet skills,window=_blank, rel="noopener noreferrer"].
 
 == Artifacts
 Personas get a TOYs roll. 
@@ -349,7 +349,7 @@ It is entirely random, and the player only makes 1 roll.
 The result can range from Junque to starcruiser. 
 Aliens are not limited to using an artifact by their appearance. 
 This 1 alien artifact will be a bespoke piece of equipment that the alien can use.
-To generate a toy for the persona jump to xref:hardware:a_introduction.adoc#_toy_type[Hardware,window=_blank, rel="noopener noreferrer"].
+To generate a toy for the persona, see xref:hardware:a_introduction.adoc#_toy_types[Toy Types,window=_blank, rel="noopener noreferrer"].
 
 == Name
 The player should name her alien persona at the end of its evolution.

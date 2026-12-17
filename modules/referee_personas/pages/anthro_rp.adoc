@@ -48,7 +48,7 @@ include::referee_personas:partial$attribute_descriptors_anthro_web.adoc[]
 For player personas the attributes determine the choice of anthro genus.
 For referee personas the anthro genus alters the attributes
 Attributes are never corrected down.
-If the referee needs a clumsy feline, she can achieve this using the <<_strong_descriptors,Strong Descriptors>>.
+If the referee needs a clumsy feline, she can achieve this using the <<_descriptors,Descriptors>>.
 
 include::referee_personas:partial$anthro_genus_attribute_correction_web.adoc[]
 
@@ -56,7 +56,7 @@ include::referee_personas:partial$anthro_genus_attribute_correction_web.adoc[]
 RP attributes do not select the persona’s vocation type.
 The attributes are modified to reflect the vocation type.
 Attributes are never corrected down.
-However, if the referee needs a clumsy spie, she can achieve this at <<_strong_descriptors,Strong Descriptors>>
+However, if the referee needs a clumsy spie, she can achieve this at <<_descriptors,Descriptors>>
 
 include::referee_personas:partial$vocation_attribute_correction.adoc[]
 

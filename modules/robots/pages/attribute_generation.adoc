@@ -13,7 +13,7 @@ The robot MND attribute works differently than for organics and they have
 ** determine attribute scores
 . <<_regular_attributes,Regular Attributes>>
 ** equivalent to organic scores
-. <<_robot_attributes,Robot Attributes>>
+. <<_series_attributes,Series Attributes>>
 ** Adaptability is series dependent
 ** Hit points is series dependent
 

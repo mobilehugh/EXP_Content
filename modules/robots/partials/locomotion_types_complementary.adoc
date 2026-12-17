@@ -7,16 +7,16 @@ s|Roll 1d100
 s|Complementary
 
 |01-30
-|xref:robots:locomotion.adoc#_complementary_antigrav[Antigrav,window=_blank]
+|xref:robots:locomotion.adoc#_antigrav_2[Antigrav,window=_blank]
 
 |31-40
 |xref:robots:locomotion.adoc#_complementary_chemslide[Chemslide,window=_blank]
 
 |41-55
-|xref:robots:locomotion.adoc#_complementary_skis[Skis,window=_blank]
+|xref:robots:locomotion.adoc#_skis_2[Skis,window=_blank]
 
 |56-99
-|xref:robots:locomotion.adoc#_complementary_wheels[Wheels,window=_blank]
+|xref:robots:locomotion.adoc#_wheels_2[Wheels,window=_blank]
 
 |00
 |Ref’s Own Table

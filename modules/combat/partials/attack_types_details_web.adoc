@@ -45,7 +45,7 @@ Rocket Spores
 
 
 |
-4+s|includes  <<_sotto_attacks,Sotto>> and <<_flotto_attacks,Flotto>> Attack Types
+4+s|includes  xref:combat:attack_frequency.adoc#_sotto_attacks[Sotto] and xref:combat:attack_frequency.adoc#_flotto_attacks[Flotto] Attack Types
 
 s|xref:combat:attack_types.adoc#_zone_attacks[Zone,window=_blank]
 2+|effects everything in area of effect +
@@ -61,7 +61,7 @@ Farts +
 Explosions
 
 |
-4+s|includes <<_grenade_attacks,Grenade>> and <<_aerosol_attacks,Aerosol>> Attack Types
+4+s|includes xref:combat:zone_combat.adoc#_grenades[Grenade] and xref:combat:zone_combat.adoc#_aerosols[Aerosol] Attack Types
 
 
 

@@ -92,7 +92,7 @@ All rights reserved.
 No copies may be made, in whole or in part, without the expressed written consent of the author.
 This includes digitizing onto super computers, or the ink quill copying made by small furry gremlins.
 The Game of Technological Chaos, EXP and the EXP logo are all trademarks of MERV Engineering, Inc.
-Download it here -> https://rules.expgame.com/_attachments/exp_game_v401.pdf[EXP v4.01 (PDF, 777 pages, 40M),window=_blank,opts=nofollow,rel="nofollow noopener noreferrer"]
+Download it here -> xref:ROOT:attachment$exp_game_v401.pdf[EXP v4.01 (PDF, 777 pages, 40M),window=_blank,opts=nofollow,rel="nofollow noopener noreferrer"]
 
 Written and Designed::
 Hugh MacLeod

@@ -64,7 +64,7 @@ s|Programme
 |Mercenary, gunnery
 
 |42
-|Mercenary, naval artillery
+|Mercenary, Heavy Gun
 
 |43
 |Mercenary, weapon repair
