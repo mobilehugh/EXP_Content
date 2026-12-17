@@ -274,11 +274,11 @@ However, if the Gravity System is at 30%, or less, the Exatmo Drives shut down a
 === Heavy Gun
 [[_naval_artillery]]
 For spacecraft combat purposes the Heavy Gun drops in Targeting (Attack Roll) and Lethality (Damage) with damage.
-At 25% efficiency the Heavy Gun drops its Attack roll by 25% and 1/4 Damage. 
+At 25% efficiency the Heavy Gun drops its Attack roll by 25% and 1/4 Damage.
 So an Attack Roll of 800 would be 200 and 200 HPS of Damage would be reduced to 50 HPS.
 Remember that a Heavy Gun, previously called Naval Artillery, can also damage it's target with a natural roll of 442.
-The Heavy Gun is disabled at 10% effectiveness or less. 
-A disabled Heavy Gun cannot fire. 
+The Heavy Gun is disabled at 10% effectiveness or less.
+A disabled Heavy Gun cannot fire.
 
 If a Heavy Gun is destroyed in a single attack, the player manning it must make a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
 If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], the Heavy Gun auto-detonates inside the spacecraft.
@@ -334,37 +334,40 @@ However they may become useless long before they are disabled.
 Missiles do not detonate if they are destroyed in 1 attack.
 
 === Robots
-The ship’s robots cease to function or follow the computer’s commands.
-The computer loses control of robots by the percentage indicated.
-The ship’s control over the robot is damaged.
-The robot is not damaged at all.
-Robots will perform gunnery skills, or veterinary care, at a reduced skill level.
-Mechanics can try and get the robots functioning through priority commands or robot overrides.
+Computer Robot damage indicates the connection between the ship's computer and the ship's robots hase been compromised.
+This does not apply to player persona robots that are on the spacecraft.
+If the spacecraft does not have dedicated robots this is considered a missing system.
 
-If robot control is disabled or destroyed, the robots stop functioning altogether.
-It would be more fun the robots acquired free will with their newfound freedom.
-Robot self-awareness could range from irritating behaviours to a well-deserved robot mutiny.
+The robot's function will drop in accordance with the amound of damge this system has taken.
+So if Robots is at 50% effectiveness everything thing that the robots are being directed to do will be at 50%.
+This may mean a targeting bonus drops by 50%, or effectiveness of a medical intervention drops by 50%, or the food tastes 50% less good.
+The Robot system is disabled at 10%, or less, effectiveness and all ship robots cease to function.
 
-=== Software
-While the computer level remains intact, its software loses function.
-Ship software has both hardware and software components representing a tight integration with the ship.
+The robots themselves are not damaged so a mechanic may attempt priority commands or other interventions to get the robots doing stuff.
+These would be tasks at the behest of the mechanic, and any ship's computer interactions would still be damaged.
 
-The decrease in function is not only programming data but essential peripherals and sensors as well.
-Software damage does not affect the computer level or ECM.
-Only the extra software packages are damaged.
-For example, crew replacement software damage may remove the ship’s galley and cook.
-The software packages can be reduced in effectiveness or simply disabled.
-Players should be able to choose which software packages are lost.
-They may wish to preserve astrogation or gunnery over the entertainment system.
-
+If the Robots System is destroyed in 1 attack it is a fun plot twist to give those robots autonomy.
+This autonomy would create several refeee persona robots on the spacecraft.
+This is an entirely plot based decision that requires the input of the referee and the table.
 
 === Rooms
-Crew quarters damage is the most dangerous of all the system damage results.
-Crew damage includes the crew’s quarters and all crew presently within it.
-Crew damage is the expedition killer of spacecraft combat.
+The Rooms System is damaged much the same way as the Bridge is damaged.
+The contents and effectiveness of the room is damaged, but as long as the Life Support Onion is intact the personas remain unscathed.
+If the referee and table so desire they can craft a specific list of which Rooms are damaged.
+For example, Sickbay, Machine Shop, and Mess may be protected by Cabins or Corridors.
 
-Apart from the hapless crew in their quarters, the decrease in function reduces berths, food production, hygiene facilities, and entertainment.
-For example, the number of televid channels may decrease from 100 to a mere 60.
+Damage to the Rooms System decreases the effectiveness of the room in question.
+So the Sickbay is operating at 30% effectiveness reducing all bonuses, and benefits, to that amount.
+The Mess may create 50% less food that is 50% less enjoyable.
+A Corridor may narrow to 25% of its previous width, obstructing traffic.
+If the referee and table so desire they can craft a specific list of which Rooms are damaged.
+For example, Sickbay, Machine Shop, and Mess may be protected by Cabins or Corridors.
+
+If a room is destroyed in 1 attack old school referees may offer a chance for explosive decompression.
+This is where the room and all personas in it are rapidly exposed to exatmo.
+If explosive decompression rules are being used the player who's persona is in the room makes a sphincter room.
+
+
 
 === Sentry Gun
 [[_guns]]
@@ -381,6 +384,7 @@ The shields’ effectiveness drops by the percentage indicated on the extent of 
 Shields are immune to damage bonuses on the Extent of Damage Table.
 If a shield could absorb 400 HPS damage and has sustained major damage (40% lost, 60% remaining), it would only be able to absorb 240 HPS per attack until repaired.
 The shield is disabled at 10% or less of its capacity, and attacks on the shield move to the Hull DEF.
+
 
 === Ship Gun
 [[_artillery]]
@@ -399,6 +403,18 @@ If a Ship Gun is destroyed in a single attack, the player manning it must make a
 If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], the Ship Gun auto-detonates inside the spacecraft.
 Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
 It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
+
+=== Software
+While the computer level remains intact, its software loses function.
+Ship software has both hardware and software components representing a tight integration with the ship.
+
+The decrease in function is not only programming data but essential peripherals and sensors as well.
+Software damage does not affect the computer level or ECM.
+Only the extra software packages are damaged.
+For example, crew replacement software damage may remove the ship’s galley and cook.
+The software packages can be reduced in effectiveness or simply disabled.
+Players should be able to choose which software packages are lost.
+They may wish to preserve astrogation or gunnery over the entertainment system.
 
 === Storage
 Cargo Storage damage effects elements in the spacecraft's hold.
