@@ -400,13 +400,6 @@ If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,wi
 Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
 It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
 
-
-If a Ship Gun is destroyed in a single attack, it may explode within the spacecraft.
-This is bad luck.
-To determine if detonation on destruction occurs the player manning the Ship Gun must lose a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
-An autodestructing Ship Gun makes a Damage Roll on a random system within the spacecraft.
-It is considered plot positive to have a referee persona enemy spacecraft always autodestruct its Ship Gun.
-
 === Storage
 Cargo Storage damage effects elements in the spacecraft's hold.
 Storage elements include capacity, contents, airlocks, cargo locks and loading equipment.
