@@ -571,7 +571,7 @@ Receiver rejection is a modified attribute challenge that the donor consciousnes
 .Donor (INT + MND + 1d20) > Receiver (INT + MND + LVL)
 ****
 Donor with 10 INT and 10 MND versus 5th level receiver with 10 INT and 10 MND +
-Donor must roll 5 or higher on the 1d20 or the conversion fails.
+The donor’s unadjusted 1d20 roll has a minimum of 5; otherwise the conversion fails.
 ****
 
 ==== Task Roll
@@ -916,7 +916,7 @@ For instance, a vet must reattach an amputated limb before restoration.
 
 To properly operate the life ray requires a successful task roll.
 The difficulty is 1 DD per hour since the death.
-A patient that has been dead for 6 hours would have to beat a 6 DD task roll.
+A patient that has been dead for 6 hours requires a task roll with a DD of 6.
 Each day is another 24 DD for the task roll.
 Clearly personas that have been long deceased cannot be resurrected with the life ray.
 

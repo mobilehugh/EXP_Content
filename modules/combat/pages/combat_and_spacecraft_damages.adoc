@@ -122,8 +122,8 @@ include::combat:partial$life_support_onion.adoc[]
 === Actives
 When damaged this automated defensive system drops the success portion of the xref:combat:combat_and_spacecraft_weapons.adoc#_actives_success_roll_target[Actives Success Roll Target,window=_blank, rel="noopener noreferrer"].
 Consider an undamaged lazer matrix active defence with a success of 72 calculated from it's computer, drives and skills.
-This intact system would require 28, or higher, be rolled by the player to successfully thwart an incoming missile attack.
-If Actives are at 50% effectiveness (major damage) the success portion becomes 36 and the player must meet, or beat, 64 to thwart a missile attack.
+This intact system has a target of 28 to thwart an incoming missile attack.
+If Actives are at 50% effectiveness (major damage) the success portion becomes 36 and the interception target increases to 64.
 As the spacecraft's computer and drives are damaged the actives become less effective even if they are undamaged.
 At 10% or less function Actives are disabled.
 
@@ -194,12 +194,6 @@ If a level 10 exatmo takes major damage (40% reduction), it becomes a level 6 dr
 If a drive does not exist then the next drive up the Spacecraft System Damage Table is affected.
 So if there is no Special Drive the Exatmo Drive has been damaged.
 
-==== Inatmo
-Reduce the drive level of the in atmosphere drive by the percentage indicated.
-This system is disabled when its remaining function is 10% or less.
-A ship with a disabled inatmo drive cannot maneuver in the atmosphere of a planet.
-The pilot may beach the ship planetside or remain in orbit until repaired.
-
 ==== Exatmo
 A damaged exatmo drive will have its drive level reduced by the percentage indicated.
 Exatmo drives are disabled when their remaining function is 10% or less.
@@ -212,6 +206,12 @@ Exatmo drives power defence shields, Actives, and boarding evasion.
 Damage to the exatmo drives also impairs these ancillary functions.
 Exatmo drives are not affected by exposure exatmo.
 However, personas running the drives can be.
+
+==== Inatmo
+Reduce the drive level of the in atmosphere drive by the percentage indicated.
+This system is disabled when its remaining function is 10% or less.
+A ship with a disabled inatmo drive cannot maneuver in the atmosphere of a planet.
+The pilot may beach the ship planetside or remain in orbit until repaired.
 
 ==== Special
 Reduce the drive level of the special drive by the percentage indicated.
@@ -246,7 +246,8 @@ A ship with 10 months of fuel takes major damage (40%), reducing the fuel amount
 The special drive can now only make 6 jumps.
 Most importantly, the amount of fuel available for combat maneuvers decreases.
 Combat maneuvers burn fuel at the rate of 1 week per turn of spacecraft combat.
-So the spacecraft can now only fuel 24 turns of space combat before dropping out.
+So the spacecraft can now fuel 25 complete turns of space combat before dropping out.
+The remaining 5 days of fuel are insufficient for another combat turn.
 Running out of fuel for combat is a victory condition.
 
 ==== Drive Fuels
@@ -268,15 +269,18 @@ Until the Hull is disabled, damage to the Gravity system moves to the highest le
 
 The effectiveness of gravity control drops by the percentage indicated by the extent of damage roll.
 A 50% decrease in function of the Gravity System can lead to inconvenient ZOG, space sickness, and difficulty performing tasks.
-Gravity is considered disabled if it drops to 10%, or less.
-However, if the Gravity System is at 30%, or less, the Exatmo Drives shut down and this is a victory condition.
+At 30% function or less, gravity can no longer compensate for exatmo combat maneuvers.
+The spacecraft must cease combat maneuvers, but the exatmo drives are not themselves disabled.
+Gravity remains functional until its effectiveness reaches 10% or less.
+At that point, gravity is disabled and no longer protects Life Support from damage.
+The inability to perform combat maneuvers is a victory condition.
 
 === Heavy Gun
 [[_naval_artillery]]
 For spacecraft combat purposes the Heavy Gun drops in Targeting (Attack Roll) and Lethality (Damage) with damage.
-At 25% efficiency the Heavy Gun drops its Attack roll by 25% and 1/4 Damage.
+At 25% efficiency, the Heavy Gun retains 1/4 of its Attack Roll and Damage.
 So an Attack Roll of 800 would be 200 and 200 HPS of Damage would be reduced to 50 HPS.
-Remember that a Heavy Gun, previously called Naval Artillery, can also damage it's target with a natural roll of 442.
+Remember that a Heavy Gun, previously called Naval Artillery, can damage its target even on a miss, using a raw roll target of 442.
 The Heavy Gun is disabled at 10% effectiveness or less.
 A disabled Heavy Gun cannot fire.
 
@@ -367,11 +371,9 @@ If a room is destroyed in 1 attack old school referees may offer a chance for ex
 This is where the room and all personas in it are rapidly exposed to exatmo.
 If explosive decompression rules are being used the player who's persona is in the room makes a sphincter room.
 
-
-
 === Sentry Gun
 [[_guns]]
-This result affects the Sentry Gun that defends the airlock.
+This result affects the Sentry Gun that defends the spacecraft access (airlock, cargolock, etc).
 The Sentry Gun’s range and damage drop by the extent of damage indicated.
 So a Sentry Gun that sustained major damage (40% damage) would have its range reduced by 40%, and each damage roll reduced by 40%.
 A Sentry Gun with a range of 100 hexes would now have a range of 60 hexes.
@@ -379,12 +381,16 @@ Every damage roll would be multiplied by 0.6.
 A Sentry Gun is disabled at 10% or less, although it may become useless long before that.
 
 === Shields
-Shields are the technomagical standard that indicates the health of a spacecraft.
-The shields’ effectiveness drops by the percentage indicated on the extent of damage roll.
-Shields are immune to damage bonuses on the Extent of Damage Table.
-If a shield could absorb 400 HPS damage and has sustained major damage (40% lost, 60% remaining), it would only be able to absorb 240 HPS per attack until repaired.
-The shield is disabled at 10% or less of its capacity, and attacks on the shield move to the Hull DEF.
+Shields are the technomagical fields of force that protect the spacecraft from most kinetic and energy attacks.
+The shields are the outermost layer of the Life Support Onion.
+Before the Armour System can be damaged the Shields must first be disabled.
 
+The shields’ effectiveness drops by the percentage indicated on the extent of damage roll.
+Shields are immune to any bonuses on used on the Extent of Damage Table.
+An attacker cannot add the damage modifier to the extent of damage roll for Shields.
+
+If a shield could absorb 400 HPS damage and is at 60% efficiency it would only be able to absorb 240 HPS per attack until repaired.
+The shield is disabled at 10% or less of its capacity.
 
 === Ship Gun
 [[_artillery]]
@@ -405,14 +411,12 @@ Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
 It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
 
 === Software
-While the computer level remains intact, its software loses function.
-Ship software has both hardware and software components representing a tight integration with the ship.
+Software includes any Crew or Operations programmes that the spacecraft uses to control itself.
+For example, if Astrogation is damaged the spacecraft will need an Astrogator.
+Software damage does not impair the Computer Level, but computer's ability to use the software.
+So if Astrogation is reduced by 50% all the benefits of the astrogation software is reduced by 50%.
+A piece of software is disabled if it's capacity drops to 10%, or less.
 
-The decrease in function is not only programming data but essential peripherals and sensors as well.
-Software damage does not affect the computer level or ECM.
-Only the extra software packages are damaged.
-For example, crew replacement software damage may remove the ship’s galley and cook.
-The software packages can be reduced in effectiveness or simply disabled.
 Players should be able to choose which software packages are lost.
 They may wish to preserve astrogation or gunnery over the entertainment system.
 
@@ -424,7 +428,7 @@ Contents includes actual stored cargo and possibly crew in cargo storage.
 Let's consider a spacecraft with 50 Tonnes of storage capacity, with 100k worth of Profulcinating Hygromodulators (TM), and Cargo Airlock.
 If it were to be reduced to 25% capacity by a
 
-If Storage is reduced to 30% capacity it's storage capacity would be reduced to 15 tonnes, cargo value to 30K and the Cargo Airlock could only open 1/3 of previous.
+If Storage is reduced to 30% capacity it's storage capacity would be reduced to 15 tonnes, cargo value to 30K and the Cargo Airlock could only open 30% of its previous opening.
 Personas hiding out in the cargo hold should not be damaged if the Life Support Onion is in place.
 They may find themselves covered in debris and severely rattled.
 Cold storage is unaffacted by Cargo Storage damage.

@@ -1,7 +1,7 @@
 .*Defensive Systems Table*
 [width="75%",cols="<,^",frame="all", stripes="even"]
 |===
-2+<|Roll less than Chance * Computer Level on 1d100.
+2+<|Roll-low target = Chance * Computer Level on 1d100.
 
 s|Defence
 s|Chance

@@ -18,7 +18,7 @@ CON vs toxins. MND vs psionics.
 
 [discrete]
 === Intensity
-The attribute roll above must meet or beat this number.
+This number is the target for the saving roll above.
 A typical poison, or radiation, toxin intensity is 18.
 A typical psionic intensity is 12
 Usually the referee has a prepared intensity from the item, persona, or alien info.
@@ -103,7 +103,7 @@ Players that intentionally expose themselves to radiation cannot mutate.
 .*Radiation Mutation Exploitation*
 . Involuntary damaging radiation exposure.
 . A compelling story from the player why she should mutate.
-. 1d1000 roll less than the damage inflicted by the exposure
+. Win a roll-low 1d1000 check against the damage inflicted by the exposure
 . If step 3 is a win, then a chance to mutate as per persona type.
 .. Robots do not mutate
 .. Anthros jump to xref:anthros:mutation_check.adoc[Anthro Mutations].
@@ -140,7 +140,7 @@ The persona may have her mind-controlled, muscles manipulated or lifted against 
 
 == Attack Intensity
 The more dangerous the attack, the higher the intensity and the higher the target value.
-The player must roll higher than, or equal to, the target value or suffer the effects of the attack.
+The player must win a saving roll against the attack’s intensity or suffer its effects.
 Most attacks have a designated attack intensity. 
 A typical poison has an intensity of 18.
 A psionic attack has an intensity equal to the attacker’s MND.
@@ -158,7 +158,7 @@ intensity of 15 indicates a target value of 15
 ****
 
 == Make the Roll
-The player must roll equal to or higher than the target value (intensity).
+The player makes a saving roll against the target value (intensity).
 The player rolls a 1d20 and adds her EXPS Level and attribute type to the roll.
 
 === Saving Roll 

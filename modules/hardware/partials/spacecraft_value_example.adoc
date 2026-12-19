@@ -13,7 +13,7 @@ s|Hull Metal
 
 s|Exatmo
 |100000 per tonne times level squared
-|100000*100*(100*100) = 100B
+|100000*100*(10*10) = 1B
 
 s|Fuel
 |25000 per tonne times months
@@ -29,10 +29,10 @@ s|Armour
 
 s|Cargo Space
 |25000 per tonne
-|25000*63 = 1.5M
+|25000*67 = 1.675M
 
 s|Total
 |nearest billion
-s|100B
+s|1B
 
 |===

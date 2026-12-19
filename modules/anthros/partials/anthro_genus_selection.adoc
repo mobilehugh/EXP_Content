@@ -44,6 +44,6 @@ s|Attribute Minimums
 
 s|Genus
 s|Attribute Minimums
-2+<|Must meet or beat the minimum.
+2+<|Minimum scores are required.
 
 |===

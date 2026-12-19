@@ -387,13 +387,13 @@ The range takes into account the vessel size and all fuel necessary for the task
 Choosing time to measure fuel burn proved to be the easiest way to keep track of fuel consumption.
 
 Consider a special drive jump as an example.
-A special drive jump uses 1 month of fuel and moves the ship as many light-years as the special drive level indicates.
+A special drive jump uses 1 month of fuel and moves the ship 20 light-years per special drive level.
 A 10 tonne or a 100-tonne vessel would use 1 month of their fuel storage to make the jump.
 This method allows the ship to make several jumps before refuelling but does not bog the players down with astronomical calculations.
 
 include::hardware:partial$spacecraft_fuel_consumption.adoc[]
 
-So a spacecraft with 15 months of fuel could make 15 special drive jumps or compete in 60 turns of space combat or 90 minutes of inatmo flight.
+So a spacecraft with 15 months of fuel could make 15 special drive jumps, perform 64 complete turns of space combat maneuvers, or travel inatmo for 450 minutes.
 A spacecraft drops out of combat if there is less than 1 week of fuel onboard.
 Depleting an opponent of fuel is a victory condition.
 A spacecraft cannot jump if there is less than 1 month of fuel onboard.
@@ -728,7 +728,7 @@ The Armour protects the hull and makes its appearance as the hull strength durin
 NOTE: Armour is hull strength is defence.
 
 The Armour of the hull determines the structural resilience of the hull during combat.
-Attack rolls must be higher than the hull’s Armour to damage the vessel.
+The player must win an attack roll against the spacecraft’s Defence to damage the vessel.
 Damage reduces Defence.
 Once the Armour drops to 420, it no longer protects the hull.
 
@@ -864,7 +864,7 @@ In space, bombs are an area of effect weapon.
 Bombs need only explode near the ship’s hull to inflict damage to the contents within.
 A bomb is guaranteed to damage a target with a successful attack roll.
 Every bomb gets a second chance to damage a vessel just by getting close enough.
-If the raw attack roll of a missile or mine meets or beats 442, the target is still damaged.
+Even on a miss, a missile or mine damages the target if its raw attack roll succeeds against a target of 442.
 
 include::hardware:partial$spacecraft_bombs.adoc[]
 
@@ -1166,7 +1166,7 @@ Computer level 4.
 There are 20 passengers, 16 in cold storage and 4 in Cabins.
 The crew consists of a pilot, engineer, doctor, and steward.
 There are no robots and no crew replacement software.
-After all deductions, there are leaves 63 tonnes of cargo space in the vessel.
+After all deductions, 67 tonnes of cargo space remain in the vessel.
 The remaining cargo space allows for a cargo lock and multiple airlocks.
 The cargo lock does not work exatmo, so its inclusion is a mystery.
 60 tonnes is the capacity of two mundane terran dump trucks.

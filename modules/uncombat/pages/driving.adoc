@@ -31,10 +31,10 @@ include::ROOT:partial$articulate.adoc[]
 
 [discrete]
 == TLDR
-.Handling + Expertise * 2 + Level > Difficulty (maneuver + speed)= Success
+.Handling + Expertise * 2 + Level &ge; Difficulty (maneuver + speed)= Success
 ****
 3rd level nomad (DEX 10) with driving 3 is driving a handling class of 7 is driving straight at 100 kmh +
-1d100 plus 16 competency must beat 30 (maneuver 12 and speed 18) or lose control 
+1d100 plus 16 competency against difficulty 30 (maneuver 12 and speed 18); failure means loss of control
 ****
 
 == When to Check?
@@ -58,7 +58,7 @@ When to make a control check is usually the referee’s decision.
 
 
 == How to Check
-In short the player must roll higher than the difficulty on the 1d100 roll.
+The player makes a 1d100 driving roll against the difficulty.
 If they fail the persona has lost control of the vehicle.
 
 .*Steps of a Task Rolls*
@@ -133,7 +133,7 @@ Some computers give task roll bonuses.
 Many referees will offer task roll bonuses for good role-playing descriptions.
 
 == Success 
-If the difficulty of the task is exceeded, or equalled, the persona reaps the reward of the successful task.
+If the player wins the driving roll, the persona reaps the reward of the successful task.
 In the case of a driving check the expedition continues on their reckless (literally) way.
 
 

@@ -64,6 +64,14 @@ There are exceptions to embracing the high roll, but the higher number the bette
 The gory details of all the possible rolls are discussed in xref:uncombat:all_those_rolls.adoc[All Those Rolls, window=_blank, rel="noopener noreferrer"].
 A quick overview of significant rolls is covered below.
 
+== Target Rolls
+The target number is always included in a successful target roll.
+When rolling high, the adjusted result must equal or exceed the target.
+When rolling low, the adjusted result must equal or fall below the target.
+Apply all relevant adjustments before comparing the result with the target.
+Target rolls favour high results unless a rule specifies rolling low.
+Opposed rolls use their own rules for ties.
+
 == Adjusting Rolls
 In the Roll-Playing System, dice rolls can are subject to many adjustments.
 In keeping with embracing the high roll, positive adjustments help the persona, and negative adjustments hinder the persona.
@@ -85,7 +93,7 @@ Penalty::
 A penalty is any adjustment that impairs the player’s dice roll by changing its value.
 Usually, a negative number is added to the die roll to decrease the chance of success.
 In heavy fog, the player adds a negative number to her attack roll.
-Sometimes a penalty will increase the target number that the player needs to beat.
+Sometimes a penalty will increase the target number for the roll.
 For example, a task difficulty may double and therefore decrease the chance of success.
 
 === Attributes
@@ -125,7 +133,7 @@ NOTE: All your rolls are belong to us.
 Attack rolls are the most common rolls made by players.
 An attack roll is made every time the persona tries to harm another persona.
 The player will roll the kilodie and compare that value to the target’s Defence.
-If the attack roll plus adjustments are greater than the target’s Defence, the player usually inflicts damage on the target.
+If the player wins the attack roll against the target’s Defence, she usually inflicts damage on the target.
 A damage roll follows a successful attack roll.
 The higher the number the player rolls, the more likely her persona will be victorious in combat.
 There are more than 15 sections under the heading of xref:combat:a_introduction.adoc[Tactical Combat, window=_blank, rel="noopener noreferrer"] that cover the finer details.
@@ -165,7 +173,7 @@ An excellent artifact roll for the persona could be 6 on 1 table but 56 on anoth
 
 ==== Chance Rolls
 Chance rolls determine if a specific event occurs.
-The lower the roll, the more likely the event will occur.
+Roll 1d100 against a roll-low target equal to the percentage chance of the event.
 Sometimes the event is beneficial to the persona, and sometimes it is not.
 For example, there may be a 15% chance of a fire starting.
 The persona may, or may not, want the fire to start.

@@ -40,7 +40,7 @@ Robots may attack non-lethally, but non-lethal combat has no emotional impact on
 
 == Attack Rolls
 Non-lethal combat is part of the tactical combat rules and attack rolls and attack types function the same.
-Players make attack rolls with kilodie and must beat the target’s Defence.
+Players make kilodie attack rolls against the target’s Defence.
 Proficiency in hand-to-hand combat is required to use one’s Skilled Bonus.
 
 == Non-Lethal Damage

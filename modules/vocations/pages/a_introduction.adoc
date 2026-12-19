@@ -198,7 +198,7 @@ For example, assassination can only be attempted by a spie, and a mercenary woul
 NOTE: A task can be skill, a procedure, a concept, or an action.
 
 The persona’s interests, expertise and experience level determine how well the persona performs at a task.
-Initially some tasks will be out of reach as the player could not beat the listed difficulty.
+Initially some tasks will be out of reach because the player cannot win a roll against the listed difficulty.
 For the intricate details of how to resolve tasks in EXP jump to xref:uncombat:task_rolls.adoc[Task Rolls].
 
 === Compendium

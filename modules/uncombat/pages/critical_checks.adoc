@@ -123,7 +123,7 @@ If the player rolls 42 and tells a good story, she may find her persona is succe
 There is a corollary otto check for failure as well.
 The referee may ask the player to make a task roll under circumstances where she cannot fail.
 
-If a player needs to roll higher than -6 on the 1d100, she may want to skip making the task roll. 
+If the required die roll has a target of -6 on the 1d100, the player may want to skip making the task roll.
 The referee may ask players to make a task roll regardless.
 Under these circumstances, the player should not fail even if she rolls 01 on the deci-die.
 However, with otto checks, if she rolls 42, she must tell a good story of why she succeeded.

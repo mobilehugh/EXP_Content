@@ -28,12 +28,12 @@ Referee and players decide appropriate attribute to test.
 === Attribute Roll
 .1d20 + Attribute + Level
 ****
-The roll must be greater that the target below.
+Compare the result with the target below.
 ****
 
 [discrete]
 === Target
-The attribute roll above must meet or beat this number.
+This number is the target for the attribute roll above.
 The referee and players decide the difficulty.
 The referee may have a pre determined difficulty and target roll. 
 
@@ -91,7 +91,7 @@ The majority of the time, the player will be rolling against a normal difficulty
 The bizarre difficulty task is for impossible tasks that the player still wants to try.
 
 === Make the Roll
-The player must roll equal to or higher than the target value.
+The player makes an attribute roll against the target value.
 The player rolls a 1d20 and adds her EXPS Level and attribute score to the roll.
 
 === Attribute Roll 
@@ -104,7 +104,7 @@ Strength roll = 4 (1d20) + 9 (STR score) + 5 (5th level Veterinarian) = 18
 == Attribute Challenge
 Attribute rolls and attribute challenges are slightly different.
 An attribute challenge pits 2 personas against each other in a contest of 1d20 rolls and attributes.
-In an attribute roll the player makes an attribute roll trying to beat a specific target that is related to difficulty.
+In an attribute roll the player rolls against a specific target determined by difficulty.
 In an attribute challenge the player is simultaneously rolling against against another player.
 The other player is typically the referee but could be another player from the expedition.
 The higher roll wins.

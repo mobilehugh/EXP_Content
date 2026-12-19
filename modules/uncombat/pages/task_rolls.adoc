@@ -33,14 +33,14 @@ A task roll is used if the consequence has an impact on the story.
 There are player conditions, such as inebriation or concussion, where __everything__ will require a task roll. 
 
 == How to Task 
-In short, the player must roll equal to, or higher than, the difficulty of the task on a 1d100.
+The player makes a 1d100 task roll against the task’s difficulty.
 
 A task roll has a few steps. 
 The first is to determine the Difficulty (DD) of the task.
 The second is to determine the task roll bonus of the persona.
 The third is to check for any adjustments that can be applied.
 The last step is to make a roll on a 1d100. 
-Rolling higher than, or equal to, the DD means the task is a success.
+Winning the roll means the task is a success.
 Simple in theory, a tad crunchier in practice.
 
 [discrete]
@@ -48,7 +48,7 @@ Simple in theory, a tad crunchier in practice.
 .1d100 + Level Bonus + Interest Bonus + Expert Bonus &ge; Difficulty
 ****
 3rd level, Interest 1, Expertise 2: Level Bonus = 3, Interest Bonus = 1, Expert Bonus = 6 +
-1d100 + (3 + 1 + 6) must beat, or equal, 42 to win the task roll
+1d100 + (3 + 1 + 6) against difficulty 42
 ****
 
 
@@ -66,7 +66,7 @@ Simple in theory, a tad crunchier in practice.
 == Difficulty
 The more complex something is the greater the Difficulty (DD).
 If a task roll is indicated there will be a difficulty associated with it.
-The difficulty of the task is the number that the player must roll higher than (or equal to) on a 1d100.
+The difficulty is the target number for the 1d100 task roll.
 In the vocation section there are many common tasks that have assigned difficulties.
 
 NOTE: *Difficulty is shortened to DD for historical reasons (Degree of Difficulty).*
@@ -86,7 +86,7 @@ So the referee and players agree that this task has a trivial difficulty.
 If there is no freezer, and the expedition is on a hot planet where the water is full of sediment, the difficulty could be impossible or bizarre.
 
 For tasks that have an enormously high difficulty the players may find success by us teamwork or create a project. 
-Teamwork allows a few personas to work together to improve the chance of beating the difficulty.
+Teamwork allows a few personas to work together to improve the chance of winning the task roll.
 A project enlists a research team for complex tasks that take a long time. 
 For more information, jump to xref:uncombat:task_rolls_projects.adoc[Projects,window=_blank, rel="noopener noreferrer"], or <<_teamwork, Teamwork>>.
 
@@ -201,8 +201,8 @@ A description that rocks all the players may get a 1d10 bonus.
 Small bonuses that lead to success generate quite a bit of excitement.
 
 == Task Roll Examples
-The player rolls the 1d100, adds their Bonuses and applicable adjustments and hopes to beat the task difficulty.
-Any roll equal to or higher than the difficulty is a success.
+The player rolls the 1d100, adds their Bonuses and applicable adjustments, and compares the result with the task difficulty.
+Winning the roll means the task is a success.
 Any roll less than the difficulty is a failure.
 
 :art: performance_roll_mecha_hammer.png
@@ -236,7 +236,7 @@ include::ROOT:partial$articulate.adoc[]
 * 1d100 + 62 vs ambidextrous pistols, difficulty of 24 (Easy). Can overcome negative adjustments.
 
 === Success 
-If the difficulty of the task is exceeded, or equalled, the persona reaps the reward of the successful task. 
+If the player wins the task roll, the persona reaps the reward of the successful task.
 
 === Failure
 EXP does not have partial successes.
@@ -294,7 +294,7 @@ A biologist and a nomad may work together to find a warren.
 
 Teamwork can improve the chance of success by combining the 2 lowest total task roll bonuses, and up to 3 players can roll.
 Consider a mercenary with a task roll bonus of 11 and a mechanic with a task roll bonus of 16 trying to breach a door.
-Both players can try and beat the difficulty with a 1d100 roll plus 27. 
+Both players can attempt the task with a 1d100 roll plus 27.
 That means 2 rolls with an improved bonus.
 If a spie with task roll bonus 21 decided to help out the merc and mech the bonus would remain 27.
 However, 3 players can roll, but the bonus is still only 27.

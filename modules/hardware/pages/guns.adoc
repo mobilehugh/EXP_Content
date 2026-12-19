@@ -449,10 +449,10 @@ There is a 1% chance per kg of matter that the attack will fail.
 
 So an attack that is affecting 42 kgs of a target has a 42 percent chance of failing.
 Basically the player immediately rolls the 1d100 again. 
-If the second roll is greater than the amount of wate things disintegrate.
+The second roll uses the amount of wate in kgs as its target.
 Using the above example of a 42 kg cascade the player immediately rolls again.
-If the roll is 42 or higher, the cascade is successful and 42 kgs disappears.
-If the roll is 41 or lower the cascade fails and the weapon inflicts 8-64 hit points.
+Winning the roll against a target of 42 makes the cascade succeed, and 42 kgs disappears.
+If the roll fails, the cascade fails and the weapon inflicts 8-64 hit points.
 
 .*Disintegration Damage*
 If the target has a wate less than the amount of matter disintegrated it disappears.

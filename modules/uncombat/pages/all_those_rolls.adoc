@@ -44,17 +44,17 @@ include::ROOT:partial$articulate.adoc[]
 * <<_yummy_rolls,Yummy Rolls>> (Tasty Treats)
 
 == Target Rolls
-Target rolls require the player to make a dice roll higher than a specific number.
-If the player rolls higher or equal to the target number, she wins the roll.
+Target rolls compare an adjusted dice roll with a specific number.
+Use the xref:roll_playing_system:a_introduction.adoc#_target_rolls[Target Rolls convention,window=_blank, rel="noopener noreferrer"].
 Most often, the target number is known to the player.
-For example, for a player to win an attack roll, she needs to roll higher than the target’s Defence.
+For example, an attack roll uses the target’s Defence as its target number.
 
 === Attack Rolls
 *Roll a 1d1000*
 
 Attack rolls are made by the player when her persona is attempting to harm another persona.
 The attack may be a punch, gunshot, sword swing, claw, bite, or energy blast.
-The player needs to roll higher than, or equal to, the target’s Defence to win her attack roll.
+The player makes an attack roll against the target’s Defence.
 If she wins the roll, she moves on to damaging the target.
 The tactical combat rules are devoted to calculating all aspects of the attack roll.
 For more info about rolling 1d1000 jump here xref:combat:kilo_die_mechanic.adoc[Jump here.,window=_blank, rel="noopener noreferrer"]
@@ -68,7 +68,7 @@ If the player is making a task roll to open a fridge door then you are doing thi
 
 ==== Doing Things
 These tasks are vocation-related skills, abilities, tricks or gifts.
-The player needs to roll higher than, or equal to, the target roll to win her task roll.
+The player makes a task roll against the task’s difficulty.
 The target roll gets higher the more complex the task.
 Jump to xref:uncombat:task_rolls.adoc[Task Rolls,window=_blank, rel="noopener noreferrer"]
 
@@ -95,13 +95,13 @@ The weight is fixed and it is a pure test of strength.
 Unlike an arm wrestle which would be a <<_challenge_rolls,Challenge Roll>>
 
 ==== Saving Throw
-A saving roll involves the player trying to roll higher than a floating target to protect her persona from harm.
+A saving roll involves the player rolling against an attack’s intensity to protect her persona from harm.
 Saving rolls pit a specific attribute against an environmental or psionic nastiness.
 The player makes saving rolls against attacks like poison, radiation, and mental attacks.
 The persona’s most appropriate attribute modifies the player’s diced roll.
 For example, the persona’s Constitution fights against poison and radiation attacks, while Mind fights against psionic attacks.
 
-The saving roll tries to beat the intensity of the attack.
+The saving roll uses the attack’s intensity as its target.
 The referee generates the intensity randomly, and that is what makes saving rolls challenge rolls.
 For more about saving rolls jump here xref:uncombat:saving_rolls.adoc[Saving Rolls,window=_blank, rel="noopener noreferrer"]
 

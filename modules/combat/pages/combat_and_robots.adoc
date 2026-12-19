@@ -110,7 +110,7 @@ include::combat:partial$robot_ramming_tables_web.adoc[]
 
 === Attack Roll
 If the robot and the target cross each other’s paths on the hex mat, the player may attempt to ram.
-If a ram attempt is allowed the player must meet, or beat, the target's Defence to score a hit.
+If a ram attempt is allowed, the player must win an attack roll against the target’s Defence to score a hit.
 This means that if the target is faster than, and can avoid, the robot the persona cannot ram the target.
 If this cannot be resolved on the playing mat a xref:uncombat:sphincter_rolls.adoc[Sphincter Roll,window=_blank, rel="noopener noreferrer"] may be required.
 

@@ -11,7 +11,7 @@ Defence is a collection of hide thickness, Dexterity, armour and luck.
 Defence represents a single number that determines how difficult a target is to hit and damage.
 The higher the Defence, the more difficult it is to damage the persona.
 
-An attack roll must be greater than, or equal to, the target’s Defence to do damage.
+The player must win an attack roll against the target’s Defence to do damage.
 
 :art: armour_rating_burning_tail.png
 :width: 250px

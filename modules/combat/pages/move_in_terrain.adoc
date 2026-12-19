@@ -134,7 +134,7 @@ The player cannot combine free climbing with attack rolls or unrelated task roll
 Attack rolls made on a free climbing persona enjoy an attack roll bonus of +666.
 
 .*Free Climbing*
-* must beat 18 on each attribute roll.
+* each attribute roll has a target of 18.
 * failure of DEX or STR indicates a fall.
 
 The consequences of falling are up to the referee.
@@ -150,7 +150,7 @@ Attack rolls made on a roped climbing persona enjoy an attack roll bonus of +333
 Attack rolls made by a roped climbing persona suffer an attack roll penalty of -160
 
 .*Rope Climbing*
-* must beat 10 on each attribute roll.
+* each attribute roll has a target of 10.
 * failure indicates no movement, not a fall.
 
 === Ropes
@@ -180,6 +180,6 @@ If the persona's movement rate is less than 1 h/u the persona stays still on the
 
 .*Descending*
 To safely descend a hill the player suffers the same movement penalty of -1d2 h/u.
-If a persona wants to scamper down a hill they earn a descent bonus  +1d2 h/u, but must beat 10 on a DEX roll.
+If a persona wants to scamper down a hill they earn a descent bonus +1d2 h/u, but must win a DEX roll against a target of 10.
 If they fail the roll, they face-plant.
 A face-plant leaves the persona unable to move or act that unit.

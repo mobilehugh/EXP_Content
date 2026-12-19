@@ -858,7 +858,7 @@ The mutant is unaffected by her sonar attack.
 
 In addition to damaging the targets, there is a chance of deafening audio sensors.
 Laryngoclasia can shut down organic and inorganic sensors.
-A percentile roll less than or equal to the damage will deafen the target.
+The percentage chance of deafening the target equals the damage inflicted.
 Organic systems remain deaf for 1-8 (1d8) hours, but inorganic audio systems must await repair.
 
 === Launchable Quills

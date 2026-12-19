@@ -72,7 +72,7 @@ Simple tool usage does not allow an alien to pick up a fusion pistol and attack 
 == Language
 The language section determines if the alien species has a natural language or not.
 All aliens get to check for language and rudimentary tool use.
-For the alien species to have language, the player must roll less than or equal to 3 times her persona’s Intelligence attribute.
+The percentage chance of the alien species having language is 3 times her persona’s Intelligence attribute.
 To get a sense of what the language sounds like jump to xref:aliens:biology.adoc#_sounds[Alien Sounds,window=_blank,rel="noopener noreferrer"].
 
 :art: cunning_charisma.png
@@ -96,13 +96,11 @@ It is recommended that alien player personas either automatically have language 
 .*Language Check*
 * *chance = INT x 3*
 ** INT 12 would have a 36% chance of language
-** player needs to roll 36% or less for language
 ** a missed roll ends this process
 
 .*Tool Check*
 * *chance = DEX x 2*
 ** DEX 12 would have a 24% chance of +1 tool score
-** player needs to roll 24% or less
 ** increases tool score from 0 to 1
 ** all aliens make this initial tool check
 
@@ -115,7 +113,7 @@ Language negative, tool positive aliens have no tool memory, and cannot use arti
 
 This section determines if the alien species has a cultural structure or not.
 An alien species cannot evolve a culture without language.
-For the alien species to have culture, the player must roll less than or equal to 3 times her persona’s Charisma score.
+The percentage chance of the alien species having culture is 3 times her persona’s Charisma score.
 
 If there is no culture, the alien species *cannot have education or vocation*.
 If the alien species has no organized culture, it may still have a hierarchy within its grouping.
@@ -132,14 +130,12 @@ A failed religion check has no impact on the alien species advancing to an educa
 .*Culture Check*
 * *chance = CHA x 3*
 ** CHA 12 would have a 36% chance of culture
-** player needs to roll 36% or less for culture
 ** a missed roll ends this process
 *** No Religion Check, make a Tool Check and exit
 
 .*Religion Check*
 * *chance = (INT x 2) - MND*
 ** INT 12, MND 12 would have a 24% chance of religion
-** player needs to roll 24% or less for religion
 ** Missed religion check has no effect on progression
 
 include::personas:partial$beliefs_religion.adoc[]
@@ -147,7 +143,6 @@ include::personas:partial$beliefs_religion.adoc[]
 .*Tool Check*
 * *chance = INT x 3*
 ** INT 12 would have a 36% chance
-** player needs to roll 36% or less
 ** increases tool score by +1
 
 == Education
@@ -155,7 +150,7 @@ include::personas:partial$beliefs_religion.adoc[]
 
 This section determines if the alien species has an educational system or not.
 An alien species will not evolve education without culture and language.
-For the alien species to have culture, the player must roll less than or equal to 3 times her persona’s Awareness score.
+The percentage chance of the alien species having education is 3 times her persona’s Awareness score.
 
 If the alien species has no education system, they tend to learn by trial and error.
 While individual aliens may be bright, the culture will seem less so.
@@ -169,14 +164,12 @@ A failed politics check has no impact on the alien species evolving vocations.
 .*Education Check*
 * *chance = AWE x 3*
 ** AWE 12 would have a 36% chance of education
-** player needs to roll 36% or less for education
 ** a missed roll ends this process
 *** No Politics Check, make a Tool Check and exit
 
 .*Politics Check*
 * *chance = INT + CHA*
 ** INT 12, CHA 12 would have a 24% chance of politics
-** player needs to roll 24% or less for politics
 ** Missed politics check has no effect on progression
 
 include::personas:partial$beliefs_politics.adoc[]
@@ -184,7 +177,6 @@ include::personas:partial$beliefs_politics.adoc[]
 .*Tool Check*
 * *chance = INT x 4*
 ** INT 12 would have a 48% chance
-** player needs to roll 48% or less
 ** increases tool score by +1
 
 
@@ -193,7 +185,7 @@ include::personas:partial$beliefs_politics.adoc[]
 
 This section determines if the alien species can pursue vocations or not.
 An alien species will not develop vocations with education, culture and language.
-For the alien species to have vocations, the player must roll less than or equal to the total of her persona’s Awareness, Dexterity and Intelligence scores.
+The percentage chance of the alien species having vocations is the total of her persona’s Awareness, Dexterity and Intelligence scores.
 
 If the alien species do not have vocations, they lack specialization in their culture.
 There may be all kinds of Nothing jobs, but there will be no mercenaries, mechanics, or veterinarians.
@@ -212,14 +204,12 @@ If the alien species has both religion and philosophy, the referee can decide if
 .*Vocation Check*
 * *chance = AWE + DEX + INT*
 ** AWE, DEX and INT of 12 would have a 36% chance of vocations
-** player needs to roll 36% or less for vocations
 ** a missed roll ends this process
 *** No Philosophy Check, make a Tool Check and exit
 
 .*Philosophy Check*
 * *chance = INT + AWE*
 ** INT 12, Awe 12 would have a 24% chance of philosophy
-** player needs to roll 24% or less for philosophy
 ** Missed philosophy check has no effect on progression
 
 include::personas:partial$beliefs_philosophical.adoc[]
@@ -227,7 +217,6 @@ include::personas:partial$beliefs_philosophical.adoc[]
 .*Tool Check*
 * *chance = INT x 5*
 ** INT 12 would have a 60% chance
-** player needs to roll 60% or less
 ** increases tool score by +1
 
 include::aliens:partial$alien_society_flowchart_web.adoc[]

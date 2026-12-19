@@ -60,7 +60,7 @@ Only when ramming and boarding do spacecraft come close to each other.
 
 The speeds are entirely unrealistic.
 Spacecraft use their exatmo drives to maneuver during combat.
-Exatmo drives move at up to 0.9 the speed of light.
+Exatmo drives can move a spacecraft at speeds up to, but not beyond, the speed of light.
 Spacecraft must be traveling at almost the same speed to engage.
 
 == Computers
@@ -179,7 +179,10 @@ The rules for forming a research team are xref:uncombat:task_rolls_projects.adoc
 === Repairing
 There is enough time during combat turns to accomplish ship repairs.
 The goal of ship repairs is to return percentage points of efficiency and restore functionality.
-Ship repairs are entirely under the purvey of the mechanic vocation.
+Mechanics can attempt spacecraft repairs without Engineering software.
+A mechanic using Engineering software gains +5 per computer level on spacecraft repair task rolls.
+Engineering software also allows other personas to attempt spacecraft repairs under the software’s direction.
+All repairs use the applicable task difficulty and repair restrictions.
 The personas can form research teams depending on which system they are repairing.
 
 NOTE: *Personas cannot repair destroyed systems during combat.*
@@ -211,14 +214,14 @@ Attack Rolls and Success Rolls.
 === Attack Rolls
 The first kind of roll is an attack roll.
 Attack rolls are the same as attack rolls in tactical combat.
-Exatmo combat attack rolls use a kilodie and the player must roll over a Defence.
+Exatmo combat attack rolls use a kilodie against the target’s Defence.
 Attack Rolls are used with physical attacks like mini-missiles, mines and Ship Guns.
 Win an attack roll and damage the target.
 
 === Success Rolls
 The second kind of roll a success roll.
 Success rolls are most similar to task rolls.
-The player must roll over a calculated number using 1d100.
+The player makes a 1d100 roll against a calculated target.
 Success rolls are used with electronic attacks like ECM, and navigation attacks like ramming and boarding.
 Win a success roll and something happens to the target.
 

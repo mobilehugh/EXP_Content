@@ -20,7 +20,7 @@ Mercs are valuable for the clutter of combat tasks that they possess.
 They represent the raw meat that is essential to the survival of an expedition in combat. 
 Mercs do not personally regard themselves as dog meat.
 
-If your game requires attribute thresholds for vocations, a mercenary’s HPM must meet, orbeat, 40.
+If your game requires attribute thresholds for vocations, a mercenary requires a minimum HPM of 40.
 
 Mercenary knowledge is concerned with inflicting damage on organic and inorganic objects.
 Interests are broad areas in which the mercenary excels, such as combat or tactics.

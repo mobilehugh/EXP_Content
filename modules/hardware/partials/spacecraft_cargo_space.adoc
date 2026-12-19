@@ -40,35 +40,35 @@ OSHA
 3+^s|Accessories
 
 |Cold Storage (16)
-|8 tonnes
-|71
+|4 tonnes
+|75
 
 |Cabins, Guests (4)
 |4 tonnes
-|67
+|71
 
 
 
 |Cabins, Crew (2)
 |2 tonnes
-|65
+|69
 
 |Corridor, 10 hexes 
 |2 tonnes
-|63
+|67
 
 |Airlocks (3) 
 |0 tonnes
-|63
+|67
 
 |Cargolock 
 |0 tonnes
-|63
+|67
 
 s|Space Occupier
 s|Tonnage Occupied
 s|Cargo Space
 
-3+<|This spacecraft has 63 tonnes of cargo space. 
+3+<|This spacecraft has 67 tonnes of cargo space.
 
 |===

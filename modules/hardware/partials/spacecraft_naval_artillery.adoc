@@ -10,19 +10,19 @@
 
 s|Reload
 |Same
-|6 turns
+|6 units (12 seconds)
 
 
 s|Range
 |Maximum 100 times range. +
 Minimum 1/10 Max range 
 |Maximum 120000 hex +
-Minimum 1200 hex
+Minimum 12000 hex
 
 s|Area of Effect
 |30 times area of effect +
 Minimum 50 hex radius.
-|50 h radius.
+|60-360 h radius (2d6 times 30).
 
 s|Damage
 |3 times damage

@@ -1,7 +1,7 @@
 .*Offensive Systems Table*
 [width="75%",cols="<,^",frame="all", stripes="even"]
 |===
-2+<|Roll less than Chance * Exatmo Drive Level using 1d100.
+2+<|Roll-low target = Chance * Exatmo Drive Level using 1d100.
 
 s|Attack
 s|Chance (per Comp level)

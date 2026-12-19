@@ -49,7 +49,7 @@ Legacy term replaced by Defence.
 Attack roll::
 The dice roll that is used to see if a target was successfully attacked.
 The higher the to hit roll the better.
-Usually the to attack roll generated must be higher than a Defence to indicate success.
+The player makes an attack roll against the target’s Defence to determine success.
 A successful attack roll indicates the target has been has been hit.
 A win on the attack roll does not always indicate damage will be inflicted on the target
 

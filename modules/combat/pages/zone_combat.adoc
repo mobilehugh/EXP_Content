@@ -102,9 +102,8 @@ For a grenade to land in the desired target hex the player must win an attack ro
 If they miss, the grenade may land elsewhere.
 This would be called a miss, but the grenade still goes off and hits every persona in the zone of effect.
 
-The target hex has a Defence that the player must meet, or beat, to have the grenade land in it.
-That arbitrary number is 542.
-So the player must make an attack roll 542, or higher, to have the grenade detonate in the target hex.
+The target hex has a Defence of 542.
+Winning an attack roll against this Defence makes the grenade detonate in the target hex.
 
 .*Target Hex Defence*
 * Target Hex Defence = 542

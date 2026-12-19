@@ -69,7 +69,7 @@ The pilot can choose to use control attacks until something clicks.
 .*Offensive ECM Target*
 * *100 - (8% per Comp Level)*
 ** target = 100 - 24 (comp level 3) = 76.
-** Player must meet, or beat, 76.
+** The Attack Control target is 76.
 
 If ECM Attack Control succeeds, the targeted component’s capacity decreases.
 An ECM unit cannot do anything else while controlling the target ship’s components.
@@ -157,11 +157,11 @@ This can lead to damage, boarding opportunities or mutual assured destruction.
 * *100 - (12% + pilot level) x computer level*
 ** success = (12 + pilot 3) x comp 6 = 15 x 6 = 90
 ** target = 100 - success = 10.
-** Player must roll 10 or higher to ram.
+** The Ramming Pilot Roll target is 10.
 
 If the target ship is using ECM defensively they add their ECM bonus to the target.
 So if the target ship had an ECM defensive bonus of +12 target would be 112, not 100.
-So the above rammer would have to meet, or beat, 22 to successfully ram.
+The Ramming Pilot Roll target therefore increases to 22.
 
 An attacker can add their offensive ECM using attack assist as a counter to the defensive ECM.
 
@@ -202,7 +202,7 @@ Once the spacecraft is inatmo, the players can use the Ship Gun as usual.
 === Attack Roll
 A Ship Gun requires a successful attack roll to inflict damage.
 The player must win an attack roll against the target spaceship’s Defence.
-The attacker must make a kilodie roll higher than her target’s Defence.
+The attacker makes a kilodie attack roll against her target’s Defence.
 The target ship’s Defence, including hull strength and ECM, may prove impenetrable to many Ship Gun attacks.
 
 The attacking ship’s computer level adjusts the Ship Gun’s attack roll.
@@ -259,11 +259,11 @@ Therefore the chance of success is lower.
 * *100 - (8% + pilot level) x computer level*
 ** success = (8 + pilot 3) x comp 6 = 11 x 6 = 66
 ** target = 100 - success = 34.
-** Player must roll 34 or higher to board.
+** The Boarding Pilot Roll target is 34.
 
 If the target ship is using ECM defensively they add their ECM bonus to the target.
 So if the target ship had an ECM defensive bonus of +12 target would be 112, not 100.
-So the above boarder would have to meet, or beat, 46 to successfully board.
+The Boarding Pilot Roll target therefore increases to 46.
 
 An attacker can add their offensive ECM using attack assist as a counter to the defensive ECM.
 
@@ -341,7 +341,7 @@ The optional prefix naval does not change the function of the mine or missile, b
 Bombs need only explode near the ship’s hull to inflict damage to the contents within.
 A bomb is guaranteed to damage a target with a successful attack roll.
 Every bomb gets a second chance to damage a vessel just by getting close enough.
-If the raw roll of a missile or mine meets or beats 442, the target is still damaged.
+Even on a miss, a missile or mine damages the target if its raw roll succeeds against a target of 442.
 Dangerous, destructive weapons.
 
 === Missile
@@ -370,7 +370,7 @@ NOTE: Time to impact is a plot device
 
 An attack roll is still required to damage the target.
 However even a miss can still damage the target.
-If the raw roll of the kilodie meets or beats 442, the bomb still damages the target.
+Even on a miss, the bomb damages the target if the raw kilodie roll succeeds against a target of 442.
 
 Missiles cannot function inatmo.
 A target vessel may escape a missile by diving inatmo or by jumping with the special drives.
@@ -410,7 +410,7 @@ The player must win an attack roll to damage the target.
 However, a miss with a Heavy Gun may still inflict damage on the target vessel.
 A successful attack roll is considered a direct hit and inflicts *2* damage rolls on the target.
 A near miss still does 1 damage roll on the target.
-A near miss is a raw attack roll greater than 442.
+A near miss has a raw attack roll that succeeds against a target of 442.
 
 Shields can only absorb damage from 1 damage roll in the case of a direct hit.
 
@@ -552,7 +552,7 @@ The chance of success is 15% per computer level.
 * *100 - 15 x (computer + skills)*
 ** success = 15 x (comp 3 + engineer 2) = 75
 ** target = 100 - success = 100 - 75 = 25.
-** Player must roll 25 or higher to break control.
+** The Break Control target is 25.
 
 === ECM Camouflage
 Defensive ECM can be used to hide the ship electromagnetically.
@@ -564,7 +564,7 @@ This aspect of ECM will not hide the ship from a visual inspection, but it will 
 * *success = 100 - 9 x (computer + skills)*
 ** success = 9 x (comp 3 + engineer 2) = 45
 ** target = 100 - success = 100 - 45 = 55.
-** Player must roll 55 or higher to hide from sensors.
+** The ECM Camouflage target is 55.
 
 === Damaged ECM
 Damaged ECM drops its effectiveness by the percentage indicated on the Extent of Damage table.
@@ -631,7 +631,7 @@ Actives cannot stop boarding, ramming, ECM, or Heavy Gun attacks.
 * *success = 100 - 9 * (computer + exatmo drive + skill levels)*
 ** success = 9 times (comp 5 + drive 3 + skill 0) = 72
 ** target = 100 - success = 100 - 72 = 28.
-** Player must meet or beat 28 to intercept the attack.
+** The Actives interception target is 28.
 
 A ship can attempt to thwart 1 attack per level of computer per turn.
 

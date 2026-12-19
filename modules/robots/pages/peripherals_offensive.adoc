@@ -368,5 +368,6 @@ Robots have a 0 Mind score.
 The player uses the robot’s Intelligence score for mutations that depend on Mind.
 
 The mutation type can be a Psionic Mutation or a Phenomic Mutation.
-If the player rolls less than her constitution score on 1d100, the attack has a xref:mutations:mutating.adoc#_combat[Phenomic Mutation,window=_blank, rel="noopener noreferrer"] effect.
-If the 1d100 roll is greater than her constitution score, the attack has a xref:mutations:mutating.adoc#_combat_2[Psionic Mutation,window=_blank, rel="noopener noreferrer"] effect.
+The player makes a roll-low 1d100 check against her Constitution score.
+A successful roll gives the attack a xref:mutations:mutating.adoc#_combat[Phenomic Mutation,window=_blank, rel="noopener noreferrer"] effect.
+A failed roll gives the attack a xref:mutations:mutating.adoc#_combat_2[Psionic Mutation,window=_blank, rel="noopener noreferrer"] effect.

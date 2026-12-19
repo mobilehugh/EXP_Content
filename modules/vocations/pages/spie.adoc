@@ -26,7 +26,7 @@ Spies are often members of secret guilds or naughty lodges dedicated to the clan
 How deeply involved the expedition gets with a spie’s source depends on the milieu of the campaign.
 
 For campaigns using vocation attribute requirements:
-Total of the following attributes--AWE, CHA, CON, DEX, INT, MND and STR--must meet or beat 92.
+The minimum combined total of AWE, CHA, CON, DEX, INT, MND and STR is 92.
 
 Spie knowledge is broken down into interests, expertise and martial arts.
 Interests are broad areas of interest.

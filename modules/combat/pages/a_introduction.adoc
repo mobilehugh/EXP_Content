@@ -66,9 +66,10 @@ When the player wants her persona to attack another persona, she makes an attack
 The higher the attack roll, the better.
 Many elements influence attack rolls, including weapon type, weapon skills roll bonuses, EXPS levels, and luck.
 
-The attack roll must meet or beat the target’s Defence (DEF).
+The attack roll uses the target’s Defence (DEF) as its target number.
+Use the xref:roll_playing_system:a_introduction.adoc#_target_rolls[Target Rolls convention,window=_blank, rel="noopener noreferrer"].
 A target’s Defence is composed of armour, dexterity, size, and luck.
-If the player meets, or beats, her target’s Defence (DEF), she has won the attack roll and gets to damage her target.
+If the player wins the attack roll, she gets to damage her target.
 
 In the Roll-Playing System’s tactical combat rules, the players use a kilo-die to make attack rolls.
 The kilo-die is a 1000-sided die, or 1d1000.

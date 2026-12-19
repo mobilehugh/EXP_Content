@@ -30,7 +30,7 @@ There is a percent chance equal to the artifact’s tech level that it will beco
 
 == Generation
 This determination is entirely optional but works as follows.
-If a deci-die roll is less than the toy’s tech level, then another piece of equipment is added to the first one.
+If the player wins a roll-low 1d100 check against the toy’s tech level, another piece of equipment is added to the first one.
 The player generates another random piece of equipment and adds it to the first one.
 The player generates a new toy in the same manner as any other toy.
 To determine the additional TOY at random, see xref:hardware:a_introduction.adoc#_toy_types[Toy Types,window=_blank, rel="noopener noreferrer"].
@@ -44,7 +44,7 @@ Tech level 10 device has a 10% chance of adding a new device. Maximum 3 devices.
 ****
 
 The additional artifact will have the same tech level as the original toy.
-Adding new toys can continue until the player rolls higher than the tech level of the device.
+Adding new toys can continue until the player fails this chance roll.
 Even a dice rolling purist referee will limit a multi-toy to 3 seamlessly combined artifacts.
 
 == Parameters

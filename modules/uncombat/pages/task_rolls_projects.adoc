@@ -91,7 +91,7 @@ Every player rolls with the same bonus.
 
 A team working to make a faster engine for an all terrain vehicle have a research team.
 There is are 2 mechanics with competencies of 14 and 12, a mercenary with a competency 16, and a nothing with competency 4.
-All 4 players get to roll with a project competency of 30 (mechanic’s 14 and mercenary’s 16) to try and beat the difficulty.
+All 4 players make task rolls against the difficulty with a project competency of 30 (mechanic’s 14 and mercenary’s 16).
 It is possible that the mechanics and the merccenary fail their rolls, but the nothing wins the roll.
 This would be a successful project, and a storyful outcome.  
 
@@ -110,7 +110,7 @@ For example, working on a vehicle upgrade in a full garage could give a bonus to
 
 == Make the Roll
 Every player gets to roll 1d100 plus the research team’s competency.
-If any payer beats the difficulty the project is a success
+If any player wins the task roll, the project is a success.
 
 === Success 
 A success should be success for projects that are not altering the plot or milieu of the campaign.
@@ -177,7 +177,7 @@ The spacecraft has a mechanical room with special drive tools giving a bonus of 
 The nomad has a little golden book about special drives giving her a +10 on her roll.
 
 All 5 players would get to roll 1d100 plus 47 and the player with the nomad would have plus 57.
-They cannot succeed as they need to roll 200 or more. 
+They cannot succeed because the required die roll has a target of 200.
 The nothing has project management, so the team can roll for success in quartiles.
 This means that they can fail at 3 months, improve the Difficulty and try again. 
 Upgrading the special drives could become a campaign motor with side quests and other tribulations. 

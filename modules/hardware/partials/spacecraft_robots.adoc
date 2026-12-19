@@ -1,7 +1,7 @@
 .*Spacer Robots Table*
 [width="75%",cols="<2,^1,<2",frame="all", stripes="even"]
 |===
-3+<|Check for each robot type. Chance plus computer level. Roll under with 1d100.
+3+<|Check for each robot type. Roll-low target = chance plus computer level using 1d100.
 
 s|Robot Series
 s|Chance

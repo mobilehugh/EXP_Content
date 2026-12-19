@@ -2,7 +2,7 @@
 [width="85%",cols="4*",frame="all"]
 |===
 
-4+<s|Player roll must beat the intensity.
+4+<s|Roll against the attack’s intensity.
 
 4+<s|Exposed to cloud of knock out gas. 
 |Attribute Type

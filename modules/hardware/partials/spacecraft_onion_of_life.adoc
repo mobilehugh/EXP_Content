@@ -22,7 +22,7 @@ s|Layer Fails
 
 |4
 |Gravity Control
-|<1%
+|10% or less
 
 |5
 |Life Support
