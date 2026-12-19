@@ -9,7 +9,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 * *HULL*
 ** Size: 10 tonnes
 ** Comp: Alloy
-** Strength: 1100
+** Hull Armour: 1100
 * *DRIVES* - spaceship
 ** Exatmo level 6 (Gravetics)
 ** Inatmo level 9 (Antigrav)
@@ -67,7 +67,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 * *HULL*
 ** Size: 5 tonnes
 ** Comp: Smart Metal
-** Strength: 1100
+** Hull Armour: 1100
 * *DRIVES* - starship
 ** Exatmo level 6 (Gravetics)
 ** Inatmo level 3 (Antigrav)
@@ -144,7 +144,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 * *HULL*
 ** Size: 4300 tonnes
 ** Comp: Alloy
-** Strength: 1500
+** Hull Armour: 1500
 * *DRIVES* - starship
 ** Exatmo level 7 (Gravetics)
 ** Inatmo level 7 (Propellers)
@@ -242,7 +242,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 * *HULL*
 ** Size: 3600 tonnes
 ** Comp: Alloy
-** Strength: 2500
+** Hull Armour: 2500
 * *DRIVES* - spacecruiser
 ** Exatmo level 8 (Fusion)
 * *FUEL*
@@ -314,7 +314,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 * *HULL*
 ** Size: 300 tonnes
 ** Comp: Alloy
-** Strength: 1100
+** Hull Armour: 1100
 * *DRIVES* - starcruiser
 ** Exatmo level 6 (Fusion)
 ** Special level 6 (Time Slip)

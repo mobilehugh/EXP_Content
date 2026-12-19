@@ -132,13 +132,13 @@ The Actives system gets 1 chance to stop an attack from damaging it.
 This self-defence is an automatic Defend regardless of recent activity.
 
 === Armour
-The armour of the spacecraft is protected afforded it beyong the Hull.
-Consider Hull the chassis and the armour is attached to, and integrated with.
+Hull Armour is the protective system integrated with the spacecraft’s Hull.
+The Hull is the spacecraft’s chassis.
 Armour is part of the Life Support Onion and cannot be damaged until Shields are disabled.
 
-Damage to Armour reduces it Defence.
-So Armour with a Defence of 900 that suffers Minor Severity Damage (10%) would now have a Defence of 810.
-When Armour is reduced to 420 it is disabled and the Hull is exposed to damage.
+Damage to Hull Armour reduces Hull DEF.
+Hull Armour with Hull DEF 900 that suffers Minor Severity Damage (10%) now has Hull DEF 810.
+When Hull DEF is reduced to 420, Hull Armour is disabled and the Hull is exposed to damage.
 
 === Boarding
 When boarding is damaged the specialized equipment that allows the spacecraft to connect has been damaged.
@@ -269,8 +269,9 @@ Until the Hull is disabled, damage to the Gravity system moves to the highest le
 
 The effectiveness of gravity control drops by the percentage indicated by the extent of damage roll.
 A 50% decrease in function of the Gravity System can lead to inconvenient ZOG, space sickness, and difficulty performing tasks.
-At 30% function or less, gravity can no longer compensate for exatmo combat maneuvers.
-The spacecraft must cease combat maneuvers, but the exatmo drives are not themselves disabled.
+At 30% function or higher, gravity can compensate for exatmo combat maneuvers.
+Below 30% function, the spacecraft must cease combat maneuvers.
+The exatmo drives are not themselves disabled.
 Gravity remains functional until its effectiveness reaches 10% or less.
 At that point, gravity is disabled and no longer protects Life Support from damage.
 The inability to perform combat maneuvers is a victory condition.
@@ -331,8 +332,8 @@ If a spacecraft has both Missiles (bombs) and Mini-missiles (grenades) the bomb 
 
 Missiles and Mini-missiles suffer damage in the same fashion.
 The decrease in efficiency decreases the number deployed and value of the Attack Roll made by the player.
-So 50% damage to a Mini-mine System that could deploy 8 mini-missiles would drop to 4 mini-missiles and 1/2 the Attack Roll.
-A Mine or Mini-mine system is disabled at 10% or less function.
+So 50% damage to a Mini-missile System that could deploy 8 mini-missiles would drop to 4 mini-missiles and 1/2 the Attack Roll.
+A Missile or Mini-missile system is disabled at 10% or less function.
 However they may become useless long before they are disabled.
 
 Missiles do not detonate if they are destroyed in 1 attack.

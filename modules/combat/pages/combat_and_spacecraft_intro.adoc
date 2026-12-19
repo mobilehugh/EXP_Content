@@ -116,8 +116,10 @@ The Sciency Fiction spacecraft combat system involves vessels flipping, twirling
 These maneuvers would obliterate all life without a gravity system, and the ship would tear itself apart.
 Doing a barrel roll at 500 million km/h is not compatible with physics, let alone life.
 
-Combat is over if the gravity system is functioning at less than 30%.
-The spacecraft cannot use exatmo drives if the gravity system functions at 10% or less.
+Gravity functioning at 30% or higher can support exatmo combat maneuvers.
+Below 30% function, the spacecraft must cease combat maneuvers.
+The exatmo drives are not themselves disabled.
+Gravity is disabled at 10% function or less, exposing Life Support to damage.
 
 A ship out of gravity safely stops spinning and hurtles off in a predictable trajectory.
 This predictable trajectory makes the vessel vulnerable to boarding, ramming and targeted attacks.
@@ -252,16 +254,19 @@ All of these attacks are possible in each combat turn.
 
 include::combat:partial$spacecraft_turn_order_web.adoc[]
 
-
 === Defend
 Defend are Defensive and Offensive systems that can be used against that attack type.
+There are some Offensive Systems that can be used to defend against other Offensive Systems.
+For example, a Heavy Gun could Defend against a missile, but not a mini-missile or any mine.
 So a spacecraft can use ECM against ECM.
 There are specific rules for this interaction.
 The defending ship can use ECM, Shields and Actives against a Ship Gun attack.
 These could dampen or defeat the actual attack.
 
-There are some Offensive Systems that can be used to defend against other Offensive Systems.
-For example, a Heavy Gun could Defend against a missile, but not a mini-missile or any mine.
+The system must have the resources available for the attack, and must not be in a recharging, or reloading, mode.
+A disabled system cannot be used as a Defend.
+A Defend is an attack on the attacking attack.
+A Counter is an attack on the attacking ship.
 
 === Counter
 Counterattacks are opportunities offered to a defending ship.
@@ -270,7 +275,13 @@ Counters are detailed on the the Attack Defend Counter Attack Table.
 A Counter is an attack on the attacking ship.
 A Defend is an attack on the attacking attack.
 
+A counter attack is optional unless specified by the Offensive System.
+Shields and Actives will protect themselves automatically.
 
+The system must have the resources available for the attack, and must not be in a recharging, or reloading, mode.
+A disabled system cannot be used as a Counter.
+A Counter is an attack on the attacking ship.
+A Defend is an attack on the attacking attack.
 
 
 

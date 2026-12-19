@@ -64,7 +64,7 @@ Spacecraft shaped like pirate ships are acceptable if this fits the referee’s 
 .*Hull Checklist*
 . <<_size,Size>>
 . <<_composition,Composition>>
-. <<_strength,Strength>>
+. <<_hull_armour,Hull Armour>>
 
 :art: danger_in_deep_space_ships.png
 :width: 250px
@@ -93,12 +93,12 @@ They allow the expedition to avoid the expenses of hull refitting.
 
 include::hardware:partial$spacecraft_hull_composition.adoc[]
 
-=== Strength
-Hull strength determines the hull’s ability to prevent damage to the ship’s interior components.
-It is a mix of composition strength, shape and redundancy.
-The hull strength is also the hull Defence (DEF).
-The hull cannot be damaged before depleting the hull’s Defence.
-This depletion can happen fast in spacecraft combat.
+=== Hull Armour
+Hull Armour provides the spacecraft’s base Defence (DEF).
+It represents protective materials, shape and structural reinforcement.
+Hull DEF measures the protection provided by Hull Armour.
+The Hull cannot be damaged until Hull Armour is disabled.
+Damage can reduce Hull DEF without compromising the Hull itself.
 
 include::hardware:partial$spacecraft_hull_defence.adoc[]
 
@@ -698,6 +698,9 @@ Life support, gravity, Defence, hull and shield (if present) are all part of the
 Gravity maintains a safe, comfortable and convenient gravitational force throughout the space vessel.
 The gravity system allows the personas to work in comfort and protects them from extreme maneuvering gravities.
 A spacecraft’s exatmo drives generate gravities that would kill any organic or delicate inorganic persona.
+Gravity must function at 30% or higher to support exatmo combat maneuvers.
+Below 30% function, the spacecraft must cease combat maneuvers.
+Gravity is disabled at 10% function or less, exposing Life Support to damage.
 
 Gravity works on walkways, workspaces, cargo holds, cabins, and the exterior hull.
 The ship’s computer controls gravity at a constant attraction of 1g with local adjustments between 0.5  and 1.5 gravities.
@@ -720,17 +723,18 @@ The hull is the structure that maintains the ship’s gravity and life support.
 Life support, gravity, Defence, hull and shield (if present) are all part of the <<_life_support_onion,Life Support Onion>>.
 
 === Armour
-Armour indicates the strength of the spacecraft’s hull.
+Hull Armour is the protective system integrated with the spacecraft’s Hull.
 Armour is in addition to the shape and structure that the hull offers.
 The hull and Armour have an intimate relationship.
-The Armour protects the hull and makes its appearance as the hull strength during hull creation.
+Hull Armour is generated during hull creation and recorded as Hull DEF.
 
-NOTE: Armour is hull strength is defence.
+NOTE: Hull Armour is represented by Hull DEF.
+The spacecraft’s Defence against attack rolls includes Hull DEF and applicable modifiers.
 
 The Armour of the hull determines the structural resilience of the hull during combat.
 The player must win an attack roll against the spacecraft’s Defence to damage the vessel.
-Damage reduces Defence.
-Once the Armour drops to 420, it no longer protects the hull.
+Damage to Hull Armour reduces Hull DEF.
+Once Hull DEF drops to 420, Hull Armour no longer protects the Hull.
 
 The Armour is a component of the life support system.
 Life support, gravity, Defence, hull and shield (if present) are all part of the <<_life_support_onion,Life Support Onion>>.
@@ -1081,6 +1085,7 @@ Special drives are delicate and can never be external.
 Gravity couches are specialized chairs designed to save delicate life forms from damage during the lethal maneuvers of combat.
 They are composed of force-absorbing materials and restraining belts.
 Grav couches allow a spacecraft to maneuver even with a damage gravity system.
+Gravity couches do not permit combat maneuvers when gravity function is below 30%.
 Passengers and crew not in gravity couches during high-g combat maneuvers are dead.
 
 These are military devices and are only found on military craft (pirate, corpo, or government).

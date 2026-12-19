@@ -33,7 +33,9 @@ ECM only applies to the turn it is utilized for.
 
 Keep in mind that ECM goes both ways.
 ECM can be used offensively or defensively.
-The particulars are divided between the Attacks and Defences sections for organizational reasons.
+However, one ECM System cannot be used for both in the same turn.
+To use Offensive and Defensive ECM in the same turn would require 2 ECM Systems.
+The particulars are divided between the Offensive and Defensive sections for organizational reasons.
 For details of defensive ECM, jump to xref:combat:combat_and_spacecraft_weapons.adoc#_ecm_defensive["ECM, Defensive",window=_blank, rel="noopener noreferrer"].
 
 .*ECM Choices*
@@ -203,7 +205,7 @@ Once the spacecraft is inatmo, the players can use the Ship Gun as usual.
 A Ship Gun requires a successful attack roll to inflict damage.
 The player must win an attack roll against the target spaceship’s Defence.
 The attacker makes a kilodie attack roll against her target’s Defence.
-The target ship’s Defence, including hull strength and ECM, may prove impenetrable to many Ship Gun attacks.
+The target ship’s Defence, including Hull DEF and ECM, may prove impenetrable to many Ship Gun attacks.
 
 The attacking ship’s computer level adjusts the Ship Gun’s attack roll.
 A gunnery program will fire the Ship Gun automatically, with a bonus of +50 per level of ship’s computer.
@@ -476,16 +478,17 @@ However, ECM Attack Control cannot turn off gravity or make life dangerous for t
 ECM Attack Control attempts manipulate gravity to confound, not kill, the crew.
 
 .*Damage to Gravity System*
-. Gravity at <30% No combat
-. Gravity at 10% or less No exatmo or inatmo movement
-. Gravity at <1% No gravity
-. Life Support vulnerable
+. Gravity at 30% function or higher: combat maneuvers possible
+. Gravity below 30% function: combat maneuvers must stop
+. Gravity at 10% function or less: disabled; Life Support vulnerable
+. Gravity below 1% function: destroyed
 
-At less than 30% function, gravity control cannot maintain safety during combat maneuvers.
-Without the protection of gravity control, the vessel must drop out of combat.
+At 30% function or higher, gravity control can compensate for exatmo combat maneuvers.
+Below 30% function, the spacecraft must cease combat maneuvers.
+The exatmo drives are not themselves disabled.
 Loss of gravity control is a victory condition.
 
-At 10% function or less, gravity control cannot maintain safety during standard exatmo drive maneuvers.
+At 10% function or less, gravity control is disabled and Life Support becomes vulnerable to damage.
 Without the protection of gravity control, the vessel must crawl through space with limited acceleration.
 
 == Hull
@@ -496,15 +499,15 @@ The hull is the containment and physical defence system of the ship.
 The hull also defends against both hostile environments and attacks.
 The star cruiser’s hull is the last line of defence.
 
-The hull supplies the spacecraft’s Defence used in combat.
-The hull and Defence have an intimate relationship.
-In combat, the hull absorbs damage decreasing Defence.
+Hull Armour supplies the spacecraft’s base Defence used in combat.
+The Hull and Hull Armour are closely integrated.
+In combat, damage to Hull Armour reduces Hull DEF.
 
-The Defence value of the hull can be destroyed while the hull continues to protect the craft from exatmo.
+Hull Armour can be disabled while the Hull continues to protect the craft from exatmo.
 
 == Armour
-Armour is the protection offered by a spacecraft's hull above and beyond that of the life support onion.
-This is characterized in spacecraft creation as xref:hardware:spacecraft.adoc#_strength[Hull Strength,window=_blank, rel="noopener noreferrer"].
+Hull Armour is the protective system integrated with the spacecraft’s Hull.
+For spacecraft armour generation, jump to xref:hardware:spacecraft.adoc#_hull_armour[Hull Armour,window=_blank, rel="noopener noreferrer"].
 
 NOTE: *The Hull Defence (DEF) protects the Hull. Once Hull DEF reaches 420, its armour is disabled and the hull becomes vulnerable to damage.*
 
@@ -522,7 +525,9 @@ Electronic countermeasures can be offensive or defensive.
 An ECM unit cannot operate offensively and defensively at the same time.
 If the spacecraft has only 1 ECM unit, the players must decide how to use it each combat turn.
 
-ECM can be used offensively or defensively.
+ECM can be used defensively or offensively.
+However, one ECM System cannot be used for both in the same turn.
+To use Offensive and Defensive ECM in the same turn would require 2 ECM Systems.
 For more info about offensive ECM, jump to xref:combat:combat_and_spacecraft_weapons.adoc#_ecm_offensive["ECM, Offensive",window=_blank, rel="noopener noreferrer"].
 
 === Defence Assist
