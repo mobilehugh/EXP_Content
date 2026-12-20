@@ -240,7 +240,7 @@ Each turn has a cycle of attack, defend and counter-attack.
 The first strike is the goal, and initiative is essential.
 
 The combat turn cycle goes from fastest to slowest attacks.
-ECM will always act before a Heavy Gun.
+ECM will always act before a Naval Gun.
 Defences are automatically activated unless the player chooses not to defend.
 Defends and Counters happen simultaneously to the attacks that trigger them.
 They must be activated the crew.
@@ -248,8 +248,9 @@ They must be activated the crew.
 Each spacecraft is randomly created and has a different weapon configuration.
 The attack order only applies to attacks that the spacecraft has.
 1 spacecraft may only have ECM, while another may have ECM and bombs.
-Heavy Guns are very rare.
-All spacecraft can ram or board.
+Naval Guns are very rare.
+All spacecraft can ram.
+Boarding requires a functioning Boarding system.
 All of these attacks are possible in each combat turn.
 
 include::combat:partial$spacecraft_turn_order_web.adoc[]
@@ -257,7 +258,7 @@ include::combat:partial$spacecraft_turn_order_web.adoc[]
 === Defend
 Defend are Defensive and Offensive systems that can be used against that attack type.
 There are some Offensive Systems that can be used to defend against other Offensive Systems.
-For example, a Heavy Gun could Defend against a missile, but not a mini-missile or any mine.
+For example, a Naval Gun could Defend against a missile, but not a mini-missile or any mine.
 So a spacecraft can use ECM against ECM.
 There are specific rules for this interaction.
 The defending ship can use ECM, Shields and Actives against a Ship Gun attack.
@@ -269,7 +270,8 @@ A Defend is an attack on the attacking attack.
 A Counter is an attack on the attacking ship.
 
 === Counter
-Counterattacks are opportunities offered to a defending ship.
+Counters are attack opportunities offered to a defending ship.
+If a Counter is listed for an attack the target ship may make one counter attack.
 For example, a ship being rammed or boarded gets to counterattack with mines or Ship Guns.
 Counters are detailed on the the Attack Defend Counter Attack Table.
 A Counter is an attack on the attacking ship.
@@ -326,23 +328,23 @@ Each ship has 1 ECM unit, and each crew chooses how to use it for the turn.
 * Ship Gun
 * Mini-missiles
 
-Ship One has a level 2 computer, and its crew chooses defensive ECM using Defence Assist.
-Ship Two has a level 4 computer, and its crew chooses offensive ECM using Attack Assist.
+Ship One has a level 2 computer, and its crew chooses Defend ECM using Defence Assist.
+Ship Two has a level 4 computer, and its crew chooses Attack ECM using Attack Assist.
 Neither ECM unit can switch modes during this turn.
 
 .*Attack, Defend and Counter*
 . *ECM is turn order 1.*
 .. Ship Two uses Attack Assist to support its attacks rather than attempting Attack Control against Ship One.
-.. Ship One uses Defence Assist to protect itself rather than making an offensive ECM attack.
+.. Ship One uses Defence Assist to protect itself rather than making an Attack ECM attack.
 .. Ship Two gains +600 on its attack rolls, while Ship One gains +400 Defence against eligible attack rolls.
 .. These choices do not require an initiative roll because the ships are not making competing ECM attacks.
 . *Ramming is turn order 2.*
 .. Ship Two makes a ramming attempt.
 .. Ship One chooses not to ram, so no initiative roll is needed for ramming.
-.. Ship Two’s offensive ECM assists its Ramming Pilot Roll, while Ship One’s defensive ECM makes the ram harder.
+.. Ship Two’s Attack ECM assists its Ramming Pilot Roll, while Ship One’s Defend ECM makes the ram harder.
 .. Ship One dumps mines as a Counter against Ship Two, resolving the counter simultaneously with the ramming attack.
 .. A Ship Gun or mini-mines would also be permitted counters if available, but missiles and mini-missiles would not.
-.. The mine counter attacks Ship Two, while defensive ECM opposes the ramming attack itself.
+.. The mine counter attacks Ship Two, while Defend ECM opposes the ramming attack itself.
 .. For this example, the ram fails and neither ship is disabled by the mine counter.
 . *Ship Gun is turn order 3.*
 .. Both fire their Ship Guns.
@@ -354,7 +356,7 @@ Neither ECM unit can switch modes during this turn.
 .. Neither ship attempts boarding.
 . *Grenades is turn order 5.*
 .. Ship Two attacks with mini-missiles.
-.. Ship Two’s offensive ECM assists the attack roll.
+.. Ship Two’s Attack ECM assists the attack roll.
 .. Ship One can defend with ECM, Shields and Actives.
 .. Ship One’s crew chooses not to make a counterattack.
 .. Mines cannot counter a mini-missile attack, even though they could counter the earlier ramming attack.

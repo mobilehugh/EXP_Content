@@ -131,11 +131,11 @@ The data table indicates None, Auto, or a percent chance.
 The Datalyzer has a 5% chance of having an offensive system from the level 1 Offensive Peripherals Table. 
 
 === Defensive
-Defensive systems are peripherals that the robot can use in combat to defend itself from damage. 
+Defensive systems are peripherals that the robot can use in combat to defend itself from damage.
 The defence may be a baked-in device or a malfunctioning peripheral.
 The data table indicates None, Auto, or a percent chance. 
 The Datalyzer automatically gets 1 roll on the defensive peripheral table.
-There is a 24% chance that the datalyzer will get a second defensive system. 
+There is a 24% chance that the datalyzer will get a second defensive system.
 
 === Peripheral 
 Peripheral systems are random peripherals that assist the robot in carrying out its tasks. 

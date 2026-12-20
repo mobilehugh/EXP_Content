@@ -864,7 +864,7 @@ are common language for a shared imagination experience.
 
 .*ARMOUR*
 ====
-Personal body armour is a perverse form of self-defense.
+Personal body armour is a perverse form of self-defence.
 It is designed to protect someone who cannot, or will not, avoid combat situations.
 It is as much an instrument of violence as any weapon.
 The best way to avoid taking damage from combat is to avoid combat,

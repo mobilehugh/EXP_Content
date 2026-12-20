@@ -110,7 +110,7 @@ s|Type
 s|DEF Bonus
 s|Wate
 s|Value
-5+<|DEF Bonus: Add 3d4 * 10 to Defence Bonus. 
+5+<|DEF Bonus: Add 3d4 * 10 to Defence Bonus.
 5+<|Wate % in brackets is for aliens and big personas.
 5+<|Value per kg in brackets is value based on wate of armour  
 

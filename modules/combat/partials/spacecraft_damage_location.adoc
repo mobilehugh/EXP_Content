@@ -113,7 +113,7 @@ s|Externals
 
 |98-99
 |
-|Heavy Gun
+|Naval Gun
 
 |00
 s|Ref’s Own Table

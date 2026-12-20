@@ -129,16 +129,16 @@
 :defences: none
 :defence_type: Defensive
 
-:defence_1: 
-:defence_1_xref: 
-:defence_1_desc: 
+:defence_1:
+:defence_1_xref:
+:defence_1_desc:
 
-:defence_2: 
-:defence_2_xref: 
-:defence_2_desc: 
+:defence_2:
+:defence_2_xref:
+:defence_2_desc:
 
-:defence_3: 
-:defence_3_xref: 
+:defence_3:
+:defence_3_xref:
 :defence_3_desc:
 
 :defence_4:

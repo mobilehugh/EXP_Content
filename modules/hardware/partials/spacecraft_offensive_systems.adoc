@@ -1,16 +1,18 @@
 .*Offensive Systems Table*
 [width="75%",cols="<,^",frame="all", stripes="even"]
 |===
-2+<|Roll-low target = Chance * Exatmo Drive Level using 1d100.
+2+<|Roll-low target = Chance * Computer Level using 1d100.
 
 s|Attack
-s|Chance (per Comp level)
-
-|Boarding
-|Auto
+s|Chance
 
 |Ramming
+|Auto
+
+|Boarding
 |5
+
+
 
 |ECM
 |4
@@ -24,9 +26,9 @@ s|Chance (per Comp level)
 |Ship Gun
 |1
 
-|Heavy Gun
+|Naval Gun
 |1/2
 
 s|Attack
-s|Chance
+s|Per Computer Level
 |===

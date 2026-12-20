@@ -473,7 +473,7 @@ Crew replacement software is limited by the computer’s level.
 A spacecraft is limited to using 1 software title per level of computer at once.
 A low-level ship’s computer may always require a persona crew member to function.
 
-The player rolls decidice (1d100) for each programme, and there is a chance of having it.
+The player rolls percentile dice (1d100) for each programme, and there is a chance of having it.
 A level 3 computer has a 60% chance of an astrogation programme and a 15% chance of a piloting programme.
 The player rolls once for every item on the chance table, i.e., she makes a separate roll for astrogation, navigation etc.
 
@@ -595,7 +595,7 @@ A spacecraft requires an extra engineer for every 9000 tonnes of hull displaceme
 . Maintenance robot
 
 === Gunner
-Gunners operate Ship Guns, Heavy Guns, mines, Actives, missiles and shields.
+Gunners operate Ship Guns, Naval Guns, mines, Actives, missiles and shields.
 None of the listed equipment will function without a gunner or a software replacement.
 Combat robots can replace a gunner without the need for a gunnery program.
 Combat robots can operate one active combat device for every 4 points of Intelligence.
@@ -661,7 +661,7 @@ Life support, gravity and hull are considered defensive systems.
 Life support works together to defend against the harshness of exatmo.
 Intentional defences, like ECM and shields, are designed to protect the ship in combat.
 
-The player rolls decidice (1d100) for every defence on the list.
+The player rolls percentile dice (1d100) for every defence on the list.
 A level 3 computer has a 30% chance of electronic countermeasures and a 6% chance of Actives.
 The player rolls once for every item on the chance table, i.e., she makes a separate roll for ECM, Shields etc.
 
@@ -780,8 +780,7 @@ Sentry Guns are not part of the life support onion.
 * can be controlled by personas or ship’s computer
 * have unlimited ammo to defend against boarding
 ** ammo may deplete for game balance and fun
-* have a DEF equal to the ship’s hull
-* damaged by Hull DEF damage or airlock damage
+* if needed their Defence equals the initial Hull Armour Defence
 
 === Actives
 Actives are fancy mechanisms that attack incoming attacks.
@@ -789,7 +788,7 @@ They can eject missiles, shrapnel, energy blasts, lazer matrices, or crystalline
 All Actives function equally, and the description is the player’s choice.
 Their goal is to dissipate, prematurely detonate, or destroy incoming attacks.
 Actives work against grenades, mines, or Ship Gun attacks.
-Actives do not work against boarding, ramming, ECM, or Heavy Gun attacks.
+Actives do not work against boarding, ramming, ECM, or Naval Gun attacks.
 
 .*Notes about Actives*
 * Actives are automated
@@ -806,30 +805,42 @@ The offensive systems are tools for weakening a vessel in preparation for boardi
 A spacecraft may have offensive systems because they are pirate scum.
 A spacecraft may have offensive systems to fight pirate scum.
 There is no official EXP military spacecraft.
-A vessel that has a Heavy Gun, mines, or missiles becomes a military spacecraft.
+A vessel that has a Naval Gun, mines, or missiles becomes a military spacecraft.
 
 To learn how offensive systems work in combat jump to
 xref:combat:combat_and_spacecraft_intro.adoc[Spacecraft Combat,window=_blank, rel="noopener noreferrer"].
 
-The player rolls decidice (1d100) for every attack on the list.
+The player rolls percentile dice (1d100) for every attack on the list.
 The referee goes down the list rolling once for each attack type.
-So a spacecraft with exatmo drive level 4 would have a 20% chance of ramming, a 16% chance of ECM, and a 2 percent chance of a Heavy Gun.
+All spacecraft can ram.
+So a spacecraft with Computer level 4 would have a 20% chance of Boarding, a 16% chance of ECM, and a 2 percent chance of a Naval Gun.
 
 include::hardware:partial$spacecraft_offensive_systems.adoc[]
 
 === Boarding
-Boarding lines up airlocks to prepare for a breach and boarding of the target vessel.
-All spacecraft can attempt to dock with another vessel forcibly.
-Boarding is congenial ramming.
-Boarding only works exatmo (exterior to atmosphere).
-Once connected, the attacking crew will breach the airlock of the target ship and then board.
-This method of attack preserves the target spacecraft, generating hostages, free cargo, and is a lot more fun.
+Boarding forcefully connects two spacecraft so personas can gain access to the target spacecraft.
+Boarding is the most fun, and profitable, offensive system.
+It is fun because the personas are immediately involved in the violent take over of the target ship.
+It is profitable because it leaves the target ship intact and more valuable.
+Boarding preserves the target spacecraft, generates hostages, free cargo, and is a lot more fun.
+
+There is one caveat to boarding.
+There is nothing to keep the target ship from boarding right back.
+Once connected the close quarters combat can go both ways.
+
+Typical boarding is called Dock and Lock.
+The attacking vessel expends fuel and maneuvers to line up the airlocks, one of which is usually breached.
+There is a more violent version of boarding where the attacking spacecraft rams the target spacecraft and cuts a hole through the hull.
+The former is called Smash and Lash.
+This is in opposition to Ramming, which is Smash and Dash.
 
 === Ramming
-Ramming is aggressive boarding casting caution to the solar wind.
-A ramming spacecraft has a specialized airlock that can attach to any part of the target ship’s hull.
-Once attached, the attacking party must breach the hull or airlock to enter the ship.
-Ramming is similar to boarding, except that ramming has lots of crunching and scraping noises.
+Ramming is just as it sounds, the attack spacecraft rams into the target spacecraft in an attempt to damage it.
+All spacecraft can ram.
+Ramming cannot be disabled as an offensive system, but its effectiveness decreases with Drive and Computer damage.
+The ship's computer decides what is the best part of it's spacecraft for ramming and protects itself.
+Ramming does not damage the attacking spacecraft but it does make for lots of crunching and scraping noises.
+Ramming is Smash and Dash.
 
 === ECM
 ECM is the acronym for electronic countermeasures.
@@ -877,7 +888,7 @@ include::hardware:partial$spacecraft_bombs.adoc[]
 A Ship Gun damages the target ship so that it ceases to function.
 It wears down shields and armour and damages the hull if necessary.
 In space combat terms, a Ship Gun is very tiny and is only in range when vessels are boarding or ramming.
-Do not confuse a Ship Gun with a <<_heavy_gun,Heavy Gun>>.
+Do not confuse a Ship Gun with a <<_naval_gun,Naval Gun>>.
 
 In space combat (exatmo), a Ship Gun must win an attack roll to damage the target vessel.
 While inside the atmosphere (inatmo), a Ship Gun functions as an area of effect weapon on terrestrial targets.
@@ -888,20 +899,20 @@ Energy-based Ship Guns can fire as long as the ship has fuel, and Ship Guns requ
 
 include::hardware:partial$spacecraft_artillery.adoc[]
 
-=== Heavy Gun
+=== Naval Gun
 [[_naval_artillery]]
-A Heavy Gun is for destroying the target ship.
-A Heavy Gun is not for softening the target vessel.
-The sheer force of a Heavy Gun leads to the target’s destruction.
-1 use of a Heavy Gun exhausts a whole day’s worth of fuel.
-A Heavy Gun requires a gunnery program and a gunner.
-Without this complement, the ship cannot fire its Heavy Gun.
+A Naval Gun is for destroying the target ship.
+A Naval Gun is not for softening the target vessel.
+The sheer force of a Naval Gun leads to the target’s destruction.
+1 use of a Naval Gun exhausts a whole day’s worth of fuel.
+A Naval Gun requires a gunnery program and a gunner.
+Without this complement, the ship cannot fire its Naval Gun.
 
-NOTE: *Ship Guns are big guns. Heavy Guns are big big big guns.*
+NOTE: *Ship Guns are big guns. Naval Guns are big big big guns.*
 
-A Heavy Gun is more deadly than a regular deadly Ship Gun.
-A Heavy Gun inflicts 3 times the damage and has 100 times the range of the Ship Gun it is modelled after.
-A Heavy Gun only works exatmo and its attacks cannot cross into an atmosphere.
+A Naval Gun is more deadly than a regular deadly Ship Gun.
+A Naval Gun inflicts 3 times the damage and has 100 times the range of the Ship Gun it is modelled after.
+A Naval Gun only works exatmo and its attacks cannot cross into an atmosphere.
 
 The player rolls on the <<_ship_gun,Ship Gun Type Table>> above and then does arithmetic as directed below.
 
@@ -987,7 +998,7 @@ They usually employ pictograms and may even have language assist.
 Airlocks are secure.
 The ship will only allow the identified crew to enter the spacecraft.
 Airlocks are safe.
-It would be nearly impossible to eject a life form from a functioning airlock.
+It would be nearly impossible to eject a persona from a functioning airlock.
 
 An airlock takes up no space __inside__ the spacecraft.
 However, an airlock requires at least 5 tonnes of hull space.
@@ -1129,7 +1140,7 @@ The robots can be on board to replace crew, to aid crew, or as paying guests.
 The chance of a ship sporting a particular robot has many factors.
 The depth of persona fabrication that goes into spacer robots depends on the referee’s resources and story needs.
 
-The player rolls decidice (1d100) for every robot type.
+The player rolls percentile dice (1d100) for every robot type.
 A level 3 computer has a 6% chance of having a maintenance robot on board.
 The player rolls once for every item on the chance table, i.e., she makes a separate roll for combots, social robots etc.
 

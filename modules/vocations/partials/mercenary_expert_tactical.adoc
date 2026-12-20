@@ -12,7 +12,7 @@ s|Expertise
 |Artillery
 
 |11-15
-|Heavy Gun
+|Naval Gun
 
 |16-20
 |Biome

@@ -33,7 +33,7 @@ s|Description
 
 |Bolster 
 |36
-|Move attack bonus points to defence (DEF). 
+|Move attack bonus points to defence (DEF).
 
 |Breach, Civilian 
 |24

@@ -176,7 +176,7 @@ An expendable combot may resemble her fabricator type, but there is no question 
 * To read the complete owner’s manual, jump to xref:robots:series_combot.adoc#_expendable_c_e[Expendable Combot,window=_blank, rel="noopener noreferrer"].
 
 === Combot Defensive
-Defensive combots defend positions from enemy attack. 
+Defensive combots defend positions from enemy attack.
 They are naturally protective of geographical spaces and fellow personas.
 
 * Size: Large

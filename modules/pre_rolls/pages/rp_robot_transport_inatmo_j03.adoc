@@ -133,12 +133,12 @@
 :defence_1_xref: peripherals_utility.adoc#_fancy
 :defence_1_desc: Can reset if overridden by mechanic
 
-:defence_2: 
-:defence_2_xref: 
-:defence_2_desc: 
+:defence_2:
+:defence_2_xref:
+:defence_2_desc:
 
-:defence_3: 
-:defence_3_xref: 
+:defence_3:
+:defence_3_xref:
 :defence_3_desc:
 
 :defence_4:

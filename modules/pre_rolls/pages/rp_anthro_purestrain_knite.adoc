@@ -116,7 +116,7 @@
 :interest_3: Culturum 1
 
 //SKILLs in a list ["Mimic", "Militarization", "Languages"] needs to be calculated
-:skill_1: Kirlian Defence 
+:skill_1: Kirlian Defence
 :skill_2: Pressure-2
 :skill_3: Telekinesis
 :skill_4: Psionic Defence

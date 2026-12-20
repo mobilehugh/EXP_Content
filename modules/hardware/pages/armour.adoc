@@ -388,7 +388,7 @@ A flexion shied like an umbrella made of <<_flexion_covering,Flexion>> armour.
 The shield gives a Defence bonus of +125.
 
 Force Shield::
-A force field shield a defensive wall projected from a wrist band. 
+A force field shield a defensive wall projected from a wrist band.
 It does not encompass the persona’s body like a regular <<_force_field,Force Field>>.
 The force shield absorbs 10-100 (1d10 x 10) hit points per battery.
 

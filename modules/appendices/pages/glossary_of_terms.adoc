@@ -120,10 +120,6 @@ Defence (DEF)::
 The amour rating of the persona indicates how well she is protected from damage in combat.
 The higher the Defence value the less likely she is to be damaged.
 
-Decidie::
-See Percentile Dice.
-A way to generate 1 to 100 by rolling 2d10s.
-
 Dice::
 * 1d1 - A 1 sided die. Looks like a mobius strip.
 * 1d2 - A 2 sided die. Looks like a coin
@@ -138,7 +134,7 @@ Dice::
 * 1d1000 - Three (hundreds, tens and digits) 1d10 are rolled to create a 1d1000.
 * Kilodie - Another name for a 1d1000
 * Percents - Another name for a 1d100
-* Decidie - Another name for a 1d100
+* Percentile dice - Another name for a 1d100
 
 include::appendices:partial$gravity_powered_randomizers.adoc[]
 
@@ -326,7 +322,7 @@ Phenotype is the physical appearance of an organism. In EXP life forms are arran
 
 Percentile Dice::
 A percentile generates a random number between 1 and 100.
-A percentile die is also called a 1d100, or deci-die.
+Percentile dice generate a 1d100 roll.
 A roll of 0, 0, would indicate 100.
 The percentile is composed of 2 10 sided dice:
 * 1d10 is the 10s

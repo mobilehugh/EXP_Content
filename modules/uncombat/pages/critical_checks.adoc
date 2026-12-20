@@ -80,8 +80,8 @@ TIP: Some tables allow the player to max the DMG roll. So a 1d8 weapon would do 
 NOTE: *Referees do not use critical checks against player personas.*
 
 === 1d100
-The deci-die only has critical checks when making a task roll.
-A 1d100, also called a deci-die, has 3 critical checks.
+Percentile dice only have critical checks when making a task roll.
+A 1d100 roll using percentile dice has 3 critical checks.
 There are 2 critical values and 1 critical range.
 The critical range is 95-00 (100), and the critical checks are 01 and 42.
 
@@ -108,7 +108,7 @@ The critical check is 20.
 == Otto Checks
 Otto checks are when a player rolls the dice for a task roll even if the outcome is predetermined.
 Otto checks are optional, and no one has any idea how the name came to be.
-If the player rolls a 42 on the deci-die, she can redeem her persona with a dramatic description.
+If the player rolls a 42 on the percentile dice, she can redeem her persona with a dramatic description.
 
 If the player needs to roll 156 on the 1d100, she may feel the roll is futile.
 The player should always roll under these circumstances because she may roll 00 on 1d100 and enjoy a critical success. 
@@ -125,7 +125,7 @@ The referee may ask the player to make a task roll under circumstances where she
 
 If the required die roll has a target of -6 on the 1d100, the player may want to skip making the task roll.
 The referee may ask players to make a task roll regardless.
-Under these circumstances, the player should not fail even if she rolls 01 on the deci-die.
+Under these circumstances, the player should not fail even if she rolls 01 on the percentile dice.
 However, with otto checks, if she rolls 42, she must tell a good story of why she succeeded.
 
 :art: critical_hit_head_bot.png

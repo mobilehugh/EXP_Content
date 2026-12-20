@@ -58,7 +58,7 @@ Ship Gun
 |ECM +
 Actives +
 Shields +
-Heavy Gun
+Naval Gun
 |--
 
 |
@@ -68,10 +68,10 @@ Heavy Gun
 
 
 |7
-|Heavy Gun
+|Naval Gun
 |ECM +
 Shields
-|Heavy Gun +
+|Naval Gun +
 Missiles
 
 s|Order

@@ -22,11 +22,11 @@ If both actions have the same order, use initiative.
 ** Counter: Missiles, Ship Gun
 . *Bombs*
 * *Missile*
-** Defend: ECM, Actives, Shields, Heavy Gun
+** Defend: ECM, Actives, Shields, Naval Gun
 ** Counter: --
 * *Mine*
 ** Defend: Actives
 ** Counter: --
-. *Heavy Gun*
+. *Naval Gun*
 * Defend: ECM, Shields
-* Counter: Heavy Gun, Missiles
+* Counter: Naval Gun, Missiles

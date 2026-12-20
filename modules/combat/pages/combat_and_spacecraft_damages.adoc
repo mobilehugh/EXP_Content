@@ -1,12 +1,17 @@
 = Spacecraft Damage
 
 Spacecraft combat is about running away, ramming, boarding and ECM.
-Sometimes it also involves the kinetic destruction of a spacecraft in outerspace battles.
+ECM can impair a spacecraft system without damaging it.
+For example, Attack ECM can cut a target's Exatmo Drive to half power.
+A spacecraft could also be boarded without damaging it as well.
+
+Except for the exceptions above, this section is dedicated to the kinetic, destruction of target spacecraft.
 This section is devoted to what happens to spacecraft after the attack has been resolved.
 Sometimes these effects are literal damage, like from an exploding mine or missile.
-Other times these effects are from Offensive ECM impairing a targeted system.
+Other times these effects are from Attack ECM impairing a targeted system.
 
-By the time you are here the attack roll, ECM roll, Defend actions, and systems like Shields or Actives have been decided.
+By the time you are here the Attack Rolls, the Defend and Counter actions are completed.
+This is where the entropy hits the hull.
 
 == Damage
 Every successful attack will damage a specific part of the Spacecraft (System) a certain amount (Severity).
@@ -14,8 +19,8 @@ As these damages accrue the spacecraft becomes weaker, and must eventually withd
 It would be unusual for a spacecraft to be destroyed outright, like in the movies, but it is not impossible.
 
 .*Spacecraft Damage*
-. xref:_severity[Damage Severity]
-. xref:_system[Damaged System]
+. xref:_severity[Severity]
+. xref:_system[System]
 
 === Severity
 The Extent of Damage Table determines how badly the system is damaged.
@@ -69,7 +74,7 @@ include::combat:partial$exatmo_system_dysfunction.adoc[]
 
 === Reports
 The ship’s computer generates damage reports about the spacecraft’s system.
-For an accurate damage report, the ship must have intact defensive ECM or a specialized program.
+For an accurate damage report, the ship must have intact Defend ECM or a specialized program.
 ECM attacks can deceive a ship’s computer to give false damage reports.
 Without automated damage reports, personas need to run around the ship, figuring ship damage themselves.
 They may notice that the exatmo drives suck or that the computer is now dumber.
@@ -110,12 +115,14 @@ Armour, Hull, Gravity and Life Support are inexorably connected and layered to p
 This will include Shields if the spacecraft has shields.
 
 Any damage that lands within the life Support Onion is protected to the working layer above it.
-For example, major damgage to Life Support would move all the way up to Armour if Armour is still is still intact.
+For example, major damage to Life Support would move all the way up to Armour if Armour is still is still intact.
 Only once the layer above is disabled can the layer below be damaged.
 This is the only spacecraft system that functions like this.
 
-The Life Support Onion does __not__ protect the entire spacecraft from damage.
-If the Drives are hit for damage and the Life Support Onion is intact then the drives are damage, and Life Support remains intact around that system.
+The Life Support Onion does not protect the ship from Ramming or Boarding.
+The Life Support Onion does __not__ protect other spacecraft systems from damage.
+Damage to a drive affects the drive even if the Life Support Onion is intact.
+Conversely system damage does not compromise the Life Support within that system.
 
 include::combat:partial$life_support_onion.adoc[]
 
@@ -147,6 +154,8 @@ The success portion of the roll is determined by Pilot Skill and Computer Level,
 This would give the player a target roll of 34 to successfully connect for Boarding.
 At 50% damage to the Boarding system the success portion would be reduced to 33, and the target roll would increase to 67.
 
+Damage to Boarding reduces both Dock and Lock, and Smash and Lash boarding approaches.
+Damage to Boarding does not reduce Ramming attacks.
 Boarding is disabled when it is at 10%, or less, effectiveness.
 At this point the spacecraft can no longer use Boarding as an offensive system.
 The airlock used for boarding will likely still function, and congenial connections are still possible.
@@ -221,7 +230,7 @@ Exatmo is very unhealthy for a special drive.
 
 === ECM
 Any damage to ECM reduces it's function by the percentage of damage.
-So ECM at 50% will have 50% of the ECM benefits whether it is offensive or defensive ECM.
+So ECM at 50% will have 50% of the ECM benefits whether it is Attack ECM or Defend ECM.
 There is a differentiation between External and Computer ECM damage.
 
 If the ECM is damaged via a Computer ECM roll it may be repaired from within the spacecraft.
@@ -276,17 +285,17 @@ Gravity remains functional until its effectiveness reaches 10% or less.
 At that point, gravity is disabled and no longer protects Life Support from damage.
 The inability to perform combat maneuvers is a victory condition.
 
-=== Heavy Gun
+=== Naval Gun
 [[_naval_artillery]]
-For spacecraft combat purposes the Heavy Gun drops in Targeting (Attack Roll) and Lethality (Damage) with damage.
-At 25% efficiency, the Heavy Gun retains 1/4 of its Attack Roll and Damage.
+For spacecraft combat purposes the Naval Gun drops in Targeting (Attack Roll) and Lethality (Damage) with damage.
+At 25% efficiency, the Naval Gun retains 1/4 of its Attack Roll and Damage.
 So an Attack Roll of 800 would be 200 and 200 HPS of Damage would be reduced to 50 HPS.
-Remember that a Heavy Gun, previously called Naval Artillery, can damage its target even on a miss, using a raw roll target of 442.
-The Heavy Gun is disabled at 10% effectiveness or less.
-A disabled Heavy Gun cannot fire.
+Remember that a Naval Gun, previously called Naval Artillery, can damage its target even on a miss, using a raw roll target of 442.
+The Naval Gun is disabled at 10% effectiveness or less.
+A disabled Naval Gun cannot fire.
 
-If a Heavy Gun is destroyed in a single attack, the player manning it must make a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
-If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], the Heavy Gun auto-detonates inside the spacecraft.
+If a Naval Gun is destroyed in a single attack, the player manning it must make a xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"].
+If the player loses the xref:uncombat:sphincter_rolls.adoc[Sphincter Die Roll,window=_blank, rel="noopener noreferrer"], the Naval Gun auto-detonates inside the spacecraft.
 Auto-detonation inflicts 1 additional Damage Roll on the spacecraft.
 It is considered plot positive for enemy spacecraft controlled by the referee to always suffer auto-detonation.
 
@@ -309,7 +318,7 @@ If you want an exciting case of Explosive Decompression see Life Support below.
 Life Support keeps the personas comfy and alive within the spacecraft.
 Life Support is part of the Life Support Onion and only after the Gravity System is disabled (10%, or less) can Life Support be damaged.
 In almost all cases victory conditions are met before Life Support is damaged.
-If the Hull, Gravity and Life Support are simultaneously Destroyed (as in a Heavy Gun attack) Explosive Decompression could be on the menu.
+If the Hull, Gravity and Life Support are simultaneously Destroyed (as in a Naval Gun attack) Explosive Decompression could be on the menu.
 
 === Mines
 Both Mines and Mini-mines are kept externally and damage to the Externals can damage either system.

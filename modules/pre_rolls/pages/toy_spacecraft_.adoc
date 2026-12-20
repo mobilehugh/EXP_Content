@@ -360,7 +360,7 @@ include::pre_rolls:partial$format_toy.adoc[]
 . Grenades
 . Bombs
 . Ship Gun
-. Heavy Gun
+. Naval Gun
 * *CREW*
 ** Pilot
 ** Astrogator

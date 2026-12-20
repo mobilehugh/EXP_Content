@@ -130,12 +130,12 @@
 :defence_1_xref: peripherals_defensive.adoc#_camouflage
 :defence_1_desc: hide inside buildings and rooms
 
-:defence_2: 
-:defence_2_xref: 
-:defence_2_desc: 
+:defence_2:
+:defence_2_xref:
+:defence_2_desc:
 
-:defence_3: 
-:defence_3_xref: 
+:defence_3:
+:defence_3_xref:
 :defence_3_desc:
 
 :defence_4:

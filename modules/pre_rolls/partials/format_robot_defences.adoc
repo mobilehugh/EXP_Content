@@ -1,4 +1,4 @@
-// formats all the stuff for robot defences 
+// formats all the stuff for robot defences
 // gets the data from the persona record attributes 
 
 === Defensive Peripherals

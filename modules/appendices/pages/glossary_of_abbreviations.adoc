@@ -52,7 +52,7 @@ s|Explanation
 |1d100 / 2, or re-roll if >50
 
 |1d100
-|100 sider, deci-die, percents, percentiles
+|100 sider, percentile dice, percents, percentiles
 
 |1d1000
 |1000 sider, kilo-die, kill oh die

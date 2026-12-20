@@ -109,7 +109,7 @@ For example, 15 HPS of non-lethal damage has a 15% chance of becoming 15 HPS of 
 Angry pugilist’s 20 HPS of Non-Lethal Damage has a 20% of converting to 20 HPS full damage.
 ****
 
-If the player running the angry pugilist rolls 20 or less on deci-die Socmob would take 20 HPS of damage.
+If the player running the angry pugilist rolls 20 or less on percentile dice, Socmob would take 20 HPS of damage.
 This would drop her HPS to 20.
 Socmob would be very softened by this blow.
 Later in the brawl such a blow could be lethal.

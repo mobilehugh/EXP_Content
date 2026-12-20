@@ -12,7 +12,7 @@ Does the store have any tents in stock?
 No efficiently prepared campaign could include the answers to such questions.
 The Sphincter Roll determines if the minutiae fall in the persona’s favour or not.
 
-Sphincter Rolls are made on deci-dice (1d100).
+Sphincter Rolls are made on percentile dice (1d100).
 The referee and player roll simultaneously. 
 
 .*Sphincter Roll Results*

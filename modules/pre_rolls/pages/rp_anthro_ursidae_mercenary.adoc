@@ -107,7 +107,7 @@
 //GIFTs, presently calculated by level
 :gift_title: Actions
 :gift_1: Proficiency
-:gift_2: Defence 
+:gift_2: Defence
 :gift_3: Multiple
 
 // INTERESTs in a list ["Think Space", "Physical Space"] needs to be summed

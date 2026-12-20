@@ -67,7 +67,7 @@ s|Computer
 |per HPS damage
 |100 000
 
-|Heavy Gun
+|Naval Gun
 |per HPS damage
 |1 000 000
 
